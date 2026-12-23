@@ -80,7 +80,7 @@ import { openDemoRequestModal } from '../utils/demoModalEvent';
 import '../styles/pages/featurespage.scss';
 
 const ICON_SIZE = { fontSize: 24 };
-const FEATURE_COLOR = 'var(--primary-color, #10b981)';
+const FEATURE_COLOR = 'var(--primary-color, #6200EA)';
 
 const CATEGORIES = [
   { id: 'all', label: 'All Modules & Features' },

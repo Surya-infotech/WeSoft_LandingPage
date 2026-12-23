@@ -52,7 +52,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Instant audible sound chimes and persistent notification center across Owner Web, Customer Website, Employee App, and Diner App.',
     link: '/features/push-notifications',
     icon: <PushNotificationIcon sx={{ fontSize: 24 }} />,
-    color: '#10b981'
+    color: '#6200EA'
   },
   {
     title: 'Phone Number OTP Login',
@@ -116,7 +116,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Station-wise shift openings, Cash In/Out drawer movements, blind counted cash closeouts, discrepancy tracking, and printable Z-Report slips.',
     link: '/features/pos-register-shifts',
     icon: <RegisterShiftIcon sx={{ fontSize: 24 }} />,
-    color: '#10b981'
+    color: '#6200EA'
   },
   {
     title: 'Multi-Station & Public POS',
@@ -220,7 +220,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Branch stock count sessions with blind-count permissions, variance approvals, USB scanning, and offline mobile camera counting in Employee App.',
     link: '/features/physical-stock-counts',
     icon: <StockCountIcon sx={{ fontSize: 24 }} />,
-    color: '#10b981'
+    color: '#6200EA'
   },
   {
     title: 'Customer 360° & Guest Insights',

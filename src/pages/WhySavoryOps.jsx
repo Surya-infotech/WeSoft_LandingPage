@@ -596,12 +596,12 @@ const WhySavoryOps = () => {
                   to="/pricing"
                   variant="contained"
                   sx={{
-                    background: '#22c55e',
+                    background: '#6200EA',
                     color: '#ffffff',
                     fontWeight: 700,
                     borderRadius: '50px',
                     padding: '12px 28px',
-                    '&:hover': { background: '#16a34a' }
+                    '&:hover': { background: '#4B00B5' }
                   }}
                   endIcon={<ArrowForwardIcon />}
                 >

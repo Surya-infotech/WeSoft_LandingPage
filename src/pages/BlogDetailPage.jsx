@@ -297,8 +297,8 @@ const BlogDetailPage = () => {
                 variant="contained"
                 fullWidth
                 sx={{
-                  bgcolor: 'var(--primary-color, #059669)',
-                  '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #059669) 85%, #000)' },
+                  bgcolor: 'var(--primary-color, #6200EA)',
+                  '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #6200EA) 85%, #000)' },
                   textTransform: 'none',
                   fontWeight: 700,
                   borderRadius: '50px',
@@ -316,7 +316,7 @@ const BlogDetailPage = () => {
             {post.keyTakeaways && post.keyTakeaways.length > 0 && (
               <div className="key-takeaways-card">
                 <div className="takeaways-heading">
-                  <CheckCircleIcon sx={{ fontSize: 20, color: 'var(--primary-color, #059669)' }} />
+                  <CheckCircleIcon sx={{ fontSize: 20, color: 'var(--primary-color, #6200EA)' }} />
                   Executive Summary & Key Takeaways
                 </div>
                 <ul>
@@ -395,7 +395,7 @@ const BlogDetailPage = () => {
             {post.faqs && post.faqs.length > 0 && (
               <section id="frequently-asked-questions" className="article-section blog-faq-section">
                 <h2>
-                  <HelpOutlineIcon sx={{ mr: 1, verticalAlign: 'middle', color: 'var(--primary-color, #059669)' }} />
+                  <HelpOutlineIcon sx={{ mr: 1, verticalAlign: 'middle', color: 'var(--primary-color, #6200EA)' }} />
                   Frequently Asked Questions (KOT FAQ)
                 </h2>
                 <div className="blog-faq-accordion-wrap">
@@ -407,7 +407,7 @@ const BlogDetailPage = () => {
                       disableGutters
                     >
                       <AccordionSummary
-                        expandIcon={<ExpandMoreIcon sx={{ color: 'var(--primary-color, #059669)' }} />}
+                        expandIcon={<ExpandMoreIcon sx={{ color: 'var(--primary-color, #6200EA)' }} />}
                         className="blog-faq-summary"
                       >
                         <Typography component="h3" sx={{ fontWeight: 700, fontSize: '1.05rem', color: '#0f172a' }}>
@@ -462,7 +462,7 @@ const BlogDetailPage = () => {
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: '6px',
-                      color: 'var(--primary-color, #059669)',
+                      color: 'var(--primary-color, #6200EA)',
                       fontWeight: 600,
                       fontSize: '0.875rem',
                       textDecoration: 'none'
@@ -550,7 +550,7 @@ const BlogDetailPage = () => {
         <Alert
           onClose={() => setCopiedToastOpen(false)}
           severity="success"
-          sx={{ width: '100%', bgcolor: '#065f46', color: '#ffffff' }}
+          sx={{ width: '100%', bgcolor: '#4B00B5', color: '#ffffff' }}
         >
           Article link copied to clipboard!
         </Alert>

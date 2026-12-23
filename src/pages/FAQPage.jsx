@@ -158,8 +158,8 @@ const FAQPage = () => {
             mt: 8,
             p: 4,
             borderRadius: 4,
-            background: 'linear-gradient(135deg, rgba(138, 177, 125, 0.12) 0%, rgba(85, 139, 75, 0.18) 100%)',
-            border: '1px solid rgba(138, 177, 125, 0.3)',
+            background: 'linear-gradient(135deg, rgba(98, 0, 234, 0.08) 0%, rgba(167, 139, 250, 0.15) 100%)',
+            border: '1px solid rgba(98, 0, 234, 0.22)',
             textAlign: 'center'
           }}
         >
@@ -177,15 +177,15 @@ const FAQPage = () => {
               startIcon={<SupportAgentIcon />}
               sx={{
                 borderRadius: 50,
-                borderColor: '#558b4b',
-                color: '#2e5924',
+                borderColor: '#6200EA',
+                color: '#6200EA',
                 px: 3,
                 py: 1.2,
                 textTransform: 'none',
                 fontWeight: 600,
                 '&:hover': {
-                  borderColor: '#3e6d33',
-                  background: 'rgba(138, 177, 125, 0.15)'
+                  borderColor: '#4B00B5',
+                  background: 'rgba(98, 0, 234, 0.08)'
                 }
               }}
             >

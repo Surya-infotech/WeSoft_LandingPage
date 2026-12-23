@@ -613,8 +613,8 @@ const Navigation = () => {
                   width: 8,
                   height: 8,
                   borderRadius: '50%',
-                  backgroundColor: '#10b981',
-                  boxShadow: '0 0 0 3px rgba(16, 185, 129, 0.2)'
+                  backgroundColor: '#16794B',
+                  boxShadow: '0 0 0 3px rgba(22, 121, 75, 0.2)'
                 }}
               />
               <Typography sx={{ fontSize: '0.74rem', color: '#475569', fontWeight: 550 }}>
@@ -788,8 +788,8 @@ const Navigation = () => {
                   mt: 2.2,
                   p: '13px 18px',
                   borderRadius: '14px',
-                  background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(59, 130, 246, 0.08))',
-                  border: '1px solid rgba(16, 185, 129, 0.2)',
+                  background: 'linear-gradient(135deg, rgba(98, 0, 234, 0.08), rgba(167, 139, 250, 0.14))',
+                  border: '1px solid rgba(98, 0, 234, 0.2)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',

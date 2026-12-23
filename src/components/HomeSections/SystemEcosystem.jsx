@@ -508,7 +508,7 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                       gap: 0.6
                     }}
                   >
-                    <Box sx={{ width: 6, height: 6, borderRadius: '50%', background: '#34d399' }} />
+                    <Box sx={{ width: 6, height: 6, borderRadius: '50%', background: '#A78BFA' }} />
                     <Typography variant="caption" sx={{ color: '#ffffff', fontWeight: 700, fontSize: '0.72rem' }}>
                       Active Module
                     </Typography>
@@ -526,8 +526,8 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                   }}
                 >
                   <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.8, mb: 0.8 }}>
-                    <SpeedIcon sx={{ fontSize: 18, color: '#34d399' }} />
-                    <Typography variant="subtitle2" sx={{ fontWeight: 700, color: '#34d399', fontSize: '0.85rem' }}>
+                    <SpeedIcon sx={{ fontSize: 18, color: '#C8B6FF' }} />
+                    <Typography variant="subtitle2" sx={{ fontWeight: 700, color: '#C8B6FF', fontSize: '0.85rem' }}>
                       Enterprise Advantage
                     </Typography>
                   </Box>

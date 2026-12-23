@@ -186,7 +186,7 @@ const BlogPage = () => {
                 setSelectedCategory('All');
                 setSearchQuery('');
               }}
-              sx={{ color: 'var(--primary-color, #059669)', fontWeight: 600, textTransform: 'none' }}
+              sx={{ color: 'var(--primary-color, #6200EA)', fontWeight: 600, textTransform: 'none' }}
             >
               Reset Filters
             </Button>
@@ -259,8 +259,8 @@ const BlogPage = () => {
                 setSearchQuery('');
               }}
               sx={{
-                bgcolor: 'var(--primary-color, #059669)',
-                '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #059669) 85%, #000)' },
+                bgcolor: 'var(--primary-color, #6200EA)',
+                '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #6200EA) 85%, #000)' },
                 textTransform: 'none',
                 borderRadius: '50px',
                 px: 3
