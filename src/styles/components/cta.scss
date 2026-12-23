@@ -1,0 +1,142 @@
+.cta-component {
+  padding: 3rem 1rem;
+  text-align: center;
+  margin: 2rem auto 0 auto;
+  min-width: 100px !important;
+  max-width: 1000px !important;
+  border-radius: 18px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &.cta-default {
+    background: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--primary-color) 70%, #000) 0%,
+      var(--primary-color) 50%,
+      var(--secondary-color) 100%
+    );
+    color: white;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, rgba(255, 255, 255, 0.1) 0%, transparent 50%, rgba(255, 255, 255, 0.05) 100%);
+      pointer-events: none;
+    }
+
+    .cta-title {
+      color: white;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-description {
+      color: rgba(255, 255, 255, 0.95);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 1;
+    }
+  }
+
+  .cta-container {
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .cta-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .cta-description {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+  }
+
+  .coming-soon-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 0.8rem 1.5rem;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 1rem;
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: var(--primary-color);
+    text-shadow: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+    backdrop-filter: blur(10px);
+
+    &:hover {
+      background: white;
+      color: color-mix(in srgb, var(--primary-color) 70%, #000);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+  }
+
+  // Mobile responsive styles
+  @media (max-width: 768px) {
+    padding: 2rem 1rem;
+    max-width: 800px !important;
+
+    .cta-container {
+      max-width: 700px;
+    }
+
+    .cta-title {
+      font-size: 1.8rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .cta-description {
+      font-size: 0.9rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .coming-soon-text {
+      font-size: 1rem;
+      padding: 0.7rem 1.2rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding: 1.5rem 1rem;
+    max-width: 600px !important;
+
+    .cta-container {
+      max-width: 550px;
+    }
+
+    .cta-title {
+      font-size: 1.6rem;
+    }
+
+    .cta-description {
+      font-size: 0.85rem;
+    }
+
+    .coming-soon-text {
+      font-size: 0.9rem;
+      padding: 0.6rem 1rem;
+    }
+  }
+}

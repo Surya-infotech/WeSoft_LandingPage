@@ -1,0 +1,234 @@
+.features-section {
+  background-color: transparent;
+  padding: 60px 0;
+  position: relative;
+
+  @media (max-width: 768px) {
+    padding: 60px 0;
+  }
+
+  .features-header {
+    text-align: center;
+    margin-bottom: 3rem;
+
+    .features-badge {
+      margin-bottom: 1.5rem;
+
+      .MuiChip-root {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: white;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 8px 16px;
+
+        .MuiChip-icon {
+          color: white;
+        }
+      }
+    }
+
+    .features-title {
+      font-weight: 800;
+      font-size: clamp(2rem, 4.2vw, 3.4rem);
+      color: #1a1a1a;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, color-mix(in srgb, var(--primary-color) 70%, #000), var(--primary-color), var(--secondary-color));
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      position: relative;
+
+      @media (max-width: 768px) {
+        font-size: 2.5rem;
+      }
+
+      @media (max-width: 480px) {
+        font-size: 1.75rem;
+      }
+    }
+
+    .features-subtitle {
+      color: #666666;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      max-width: 720px;
+      margin: 0 auto;
+      line-height: 1.6;
+      font-weight: 500;
+    }
+    }
+
+  .features-grid-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .features-cards-grid {
+      margin-top: 0.5rem;
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 24px;
+
+      @media (min-width: 640px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      @media (min-width: 960px) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      @media (min-width: 1200px) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .feature-grid-item {
+      display: flex;
+      align-items: stretch;
+    }
+
+    .feature-card {
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 18px;
+      width: 100%;
+      min-height: 252px;
+      height: auto;
+      transition: all 0.35s ease;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      text-decoration: none;
+      display: flex;
+      height: 100%;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 44px rgba(15, 23, 42, 0.17);
+      border-color: color-mix(in srgb, var(--primary-color) 24%, transparent);
+    }
+
+    .feature-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(
+        90deg,
+        var(--secondary-color),
+        color-mix(in srgb, var(--secondary-color) 53%, transparent)
+      );
+      transform: scaleX(0);
+      transition: transform 0.35s ease;
+    }
+
+    .feature-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .feature-card .card-content {
+      padding: 24px 20px;
+      text-align: center;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 6px;
+      min-height: 100%;
+    }
+
+    .feature-card .feature-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      color: white;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .feature-card:hover .feature-icon {
+      transform: scale(1.08);
+    }
+
+    .feature-card .feature-icon .MuiSvgIcon-root {
+      font-size: 28px;
+    }
+
+    .feature-card .feature-title {
+      color: #111827;
+      font-weight: 700;
+      margin-bottom: 8px;
+      font-size: 1.06rem;
+      line-height: 1.3;
+      min-height: 2.6em;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .feature-card .feature-description {
+      color: #5f6b7a;
+      line-height: 1.6;
+      font-size: 0.9rem;
+      margin-top: 0;
+      min-height: 4.8em;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  }
+
+  .features-action {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+
+    .features-action-button {
+      background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--primary-color) 86%, #000),
+        var(--primary-color)
+      );
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 12px 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 24px color-mix(in srgb, var(--primary-color) 30%, transparent);
+      transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+      &:hover {
+        background: linear-gradient(
+          135deg,
+          color-mix(in srgb, var(--primary-color) 70%, #000),
+          var(--primary-color)
+        );
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px color-mix(in srgb, var(--primary-color) 40%, transparent);
+      }
+    }
+  }
+}
+
+// Responsive Features - Additional mobile styles
+@media (max-width: 480px) {
+  .features-section {
+    padding: 40px 0;
+
+    .features-header {
+      .features-title {
+        font-size: 1.75rem;
+      }
+    }
+  }
+}

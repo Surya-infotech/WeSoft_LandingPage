@@ -1,0 +1,16 @@
+// Benefits Section Styles
+
+.benefits-section {
+  background-color: $white;
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+
+  @media (max-width: $breakpoint-md) {
+    padding: 60px 0;
+  }
+
+  @media (max-width: $breakpoint-sm) {
+    padding: 40px 0;
+  }
+}

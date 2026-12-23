@@ -1,0 +1,309 @@
+// SavoryOps Marketing Website - Main Styles
+// This file imports all other SCSS files and contains global variables
+
+// ============================================================================
+// VARIABLES
+// ============================================================================
+
+// Color Variables
+$primary-green: var(--primary-color);
+$primary-green-light: var(--secondary-color);
+$primary-green-hover: color-mix(in srgb, var(--primary-color) 70%, #000);
+$white: #ffffff;
+$light-gray: #fafafa;
+$text-primary: #111827;
+$text-secondary: #6b7280;
+
+// Typography
+$font-family-primary: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$font-weight-bold: 700;
+
+// Breakpoints
+$breakpoint-sm: 600px;
+$breakpoint-md: 960px;
+$breakpoint-lg: 1280px;
+
+// Spacing
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2rem;
+
+// Border Radius
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+
+// Shadows
+$shadow-primary: 0 4px 12px color-mix(in srgb, var(--primary-color) 30%, transparent);
+
+// Transitions
+$transition-normal: 0.3s ease;
+
+// ============================================================================
+// GLOBAL STYLES
+// ============================================================================
+
+// Reset and Base Styles
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  overflow-x: hidden;
+  max-width: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: $font-family-primary;
+  line-height: 1.6;
+  color: $text-primary;
+  background:
+    radial-gradient(circle at 8% 6%, rgba(59, 130, 246, 0.05), transparent 34%),
+    radial-gradient(circle at 92% 8%, rgba(16, 185, 129, 0.06), transparent 30%),
+    #f4f7fb;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  max-width: 100%;
+  width: 100%;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  max-width: 100%;
+  width: 100%;
+}
+
+.App>* {
+  margin: 0;
+  padding: 0;
+}
+
+// Premium layout rhythm for landing sections/pages
+.hero-section,
+.features-section,
+.order-types-section,
+.reports-section,
+.employee-roles-section,
+.benefits-section,
+.languages-section,
+.app-downloads-section,
+.free-software-section,
+.contact-us-section {
+  position: relative;
+  z-index: 1;
+}
+
+.features-page,
+.upcoming-features-page,
+.pricing-page,
+.privacy-policy-page {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(59, 130, 246, 0.05), transparent 28%),
+    radial-gradient(circle at 88% 14%, rgba(16, 185, 129, 0.07), transparent 30%),
+    #f4f7fb;
+}
+
+.features-page main,
+.upcoming-features-page main,
+.pricing-page main,
+.privacy-policy-page main {
+  max-width: 1320px;
+  margin-inline: auto;
+}
+
+.section-title,
+.main-heading,
+.features-title,
+.app-downloads-title {
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+// Custom Scrollbar
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: $light-gray;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $primary-green;
+  border-radius: $border-radius-sm;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: $primary-green-hover;
+}
+
+// Focus Styles for Accessibility
+*:focus-visible {
+  outline: 2px solid $primary-green;
+  outline-offset: 2px;
+}
+
+// Keep transitions only on interactive elements
+a,
+button,
+input,
+textarea,
+select,
+.MuiButton-root,
+.MuiCard-root {
+  transition: all $transition-normal;
+}
+
+// ============================================================================
+// TYPOGRAPHY
+// ============================================================================
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  margin-bottom: $spacing-md;
+}
+
+h1 {
+  font-size: 3.5rem;
+
+  @media (max-width: $breakpoint-md) {
+    font-size: 2.5rem;
+  }
+
+  @media (max-width: $breakpoint-sm) {
+    font-size: 2rem;
+  }
+}
+
+h2 {
+  font-size: 2.5rem;
+
+  @media (max-width: $breakpoint-md) {
+    font-size: 2rem;
+  }
+
+  @media (max-width: $breakpoint-sm) {
+    font-size: 1.75rem;
+  }
+}
+
+h3 {
+  font-size: 2rem;
+
+  @media (max-width: $breakpoint-md) {
+    font-size: 1.75rem;
+  }
+
+  @media (max-width: $breakpoint-sm) {
+    font-size: 1.5rem;
+  }
+}
+
+// ============================================================================
+// UTILITY CLASSES & KEYFRAMES
+// ============================================================================
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid $primary-green;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+}
+
+// ============================================================================
+// IMPORT COMPONENT STYLES
+// ============================================================================
+
+// Layout Components
+@import './layout/navigation';
+@import './layout/footer';
+
+// Home Section Styles
+@import './sections/hero';
+@import './sections/home-premium';
+@import './sections/features';
+@import './sections/order-types';
+@import './sections/reports';
+@import './sections/employee-roles';
+@import './sections/benefits';
+@import './sections/app-downloads';
+@import './sections/reviews';
+@import './sections/free-software';
+@import './sections/languages';
+
+// Route Page Styles
+@import './pages/privacy-policy';
+@import './pages/upcoming-features';
+@import './pages/seo-landing';
+@import './pages/feature-detail';
+@import './pages/faq';
+@import './pages/why-savoryops';
+@import './pages/blog';
+
+// UI Components
+@import './components/buttons';
+@import './components/cards';
+
+// ============================================================================
+// RTL (RIGHT-TO-LEFT) ARABIC LANGUAGE SUPPORT
+// ============================================================================
+
+[dir="rtl"], body.rtl-mode {
+  direction: rtl;
+  text-align: right;
+
+  .MuiButton-startIcon {
+    margin-left: 8px;
+    margin-right: -4px;
+  }
+
+  .MuiButton-endIcon {
+    margin-left: -4px;
+    margin-right: 8px;
+  }
+}

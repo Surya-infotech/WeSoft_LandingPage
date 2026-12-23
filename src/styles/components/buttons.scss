@@ -1,0 +1,39 @@
+// Button Component Styles
+
+.btn-primary {
+  background-color: $primary-green !important;
+  border-color: $primary-green !important;
+  color: $white !important;
+  font-weight: $font-weight-bold;
+  padding: 12px 32px;
+  border-radius: $border-radius-md;
+  transition: all $transition-normal;
+
+  &:hover {
+    background-color: $primary-green-hover !important;
+    border-color: $primary-green-hover !important;
+    transform: translateY(-2px);
+    box-shadow: $shadow-primary;
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.btn-secondary {
+  background-color: $primary-green-light !important;
+  border-color: $primary-green-light !important;
+  color: $white !important;
+  font-weight: $font-weight-bold;
+  padding: 12px 32px;
+  border-radius: $border-radius-md;
+  transition: all $transition-normal;
+
+  &:hover {
+    background-color: $primary-green !important;
+    border-color: $primary-green !important;
+    transform: translateY(-2px);
+    box-shadow: $shadow-primary;
+  }
+}

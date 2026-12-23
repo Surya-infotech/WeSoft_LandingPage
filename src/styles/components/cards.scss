@@ -1,0 +1,58 @@
+// Feature Card Styles
+.feature-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  padding: 1.75rem;
+  text-align: center;
+  height: 100%;
+  transition: all $transition-normal;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(8px);
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 24px 48px rgba(15, 23, 42, 0.14);
+    border-color: color-mix(in srgb, var(--primary-color) 28%, transparent);
+  }
+
+  .feature-icon {
+    width: 72px;
+    height: 72px;
+    background: linear-gradient(135deg,
+        color-mix(in srgb, var(--primary-color) 88%, #000),
+        color-mix(in srgb, var(--secondary-color) 75%, var(--primary-color)));
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto $spacing-lg;
+    color: $white;
+    font-size: 1.8rem;
+    transition: all $transition-normal;
+
+    &:hover {
+      transform: scale(1.1);
+      box-shadow: $shadow-primary;
+    }
+  }
+
+  .feature-title {
+    color: #111827;
+    font-weight: $font-weight-bold;
+    margin-bottom: $spacing-md;
+    font-size: 1.25rem;
+  }
+
+  .feature-description {
+    color: $text-secondary;
+    line-height: 1.6;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: $breakpoint-sm) {
+  .feature-card {
+    margin-bottom: $spacing-xl;
+  }
+}

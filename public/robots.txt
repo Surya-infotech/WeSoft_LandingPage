@@ -1,0 +1,26 @@
+# Robots.txt for SavoryOps Landing Page
+User-agent: *
+Allow: /
+Allow: /rss.xml
+
+# Explicit AI Search & LLM Crawlers Permissions (ChatGPT, Gemini, Perplexity, Claude)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Directives
+Sitemap: https://website.savoryops.com/sitemap.xml

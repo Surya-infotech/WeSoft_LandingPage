@@ -1,0 +1,133 @@
+.employee-roles-section {
+  padding: 60px 0;
+  position: relative;
+
+  @media (max-width: 768px) {
+    padding: 48px 0;
+  }
+
+  .employee-roles-header {
+    text-align: center;
+    margin-bottom: 3rem;
+
+    .employee-roles-badge {
+      margin-bottom: 1.5rem;
+
+      .MuiChip-root {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: white;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 8px 16px;
+
+        .MuiChip-icon {
+          color: white;
+        }
+      }
+    }
+
+    .employee-roles-title {
+      font-weight: 800;
+      font-size: clamp(2rem, 4.2vw, 3.4rem);
+      color: #1a1a1a;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg,
+          color-mix(in srgb, var(--primary-color) 70%, #000),
+          var(--primary-color),
+          var(--secondary-color));
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+      @media (max-width: 480px) {
+        font-size: 1.75rem;
+      }
+    }
+
+    .employee-roles-subtitle {
+      color: #666666;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      max-width: 720px;
+      margin: 0 auto;
+      line-height: 1.6;
+      font-weight: 500;
+    }
+  }
+
+  .employee-roles-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 24px;
+
+    @media (min-width: 600px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 960px) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    @media (min-width: 1200px) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .employee-role-grid-item {
+    display: flex;
+    align-items: stretch;
+  }
+
+  .employee-role-card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 18px;
+    width: 100%;
+    min-height: 220px;
+    transition: all 0.35s ease;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+    cursor: default;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.14);
+      border-color: color-mix(in srgb, var(--primary-color) 24%, transparent);
+    }
+
+    .card-content {
+      padding: 24px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      height: 100%;
+    }
+
+    .employee-role-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      margin-bottom: 4px;
+
+      .MuiSvgIcon-root {
+        font-size: 1.75rem;
+      }
+    }
+
+    .employee-role-title {
+      font-weight: 700;
+      color: #1a1a1a;
+      font-size: 1.05rem;
+    }
+
+    .employee-role-description {
+      color: #6b7280;
+      line-height: 1.55;
+      font-size: 0.9rem;
+    }
+  }
+}

@@ -1,0 +1,233 @@
+.reports-section {
+  padding: 60px 0;
+  position: relative;
+
+  @media (max-width: 768px) {
+    padding: 48px 0;
+  }
+
+  .reports-header {
+    text-align: center;
+    margin-bottom: 3rem;
+
+    .reports-badge {
+      margin-bottom: 1.5rem;
+
+      .MuiChip-root {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: white;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 8px 16px;
+
+        .MuiChip-icon {
+          color: white;
+        }
+      }
+    }
+
+    .reports-title {
+      font-weight: 800;
+      font-size: clamp(2rem, 4.2vw, 3.4rem);
+      color: #1a1a1a;
+      margin-bottom: 1rem;
+      background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--primary-color) 70%, #000),
+        var(--primary-color),
+        var(--secondary-color)
+      );
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+      @media (max-width: 480px) {
+        font-size: 1.75rem;
+      }
+    }
+
+    .reports-subtitle {
+      color: #666666;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      max-width: 760px;
+      margin: 0 auto;
+      line-height: 1.6;
+      font-weight: 500;
+    }
+
+    .reports-category-filter {
+      margin-top: 2.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+
+      @media (max-width: 600px) {
+        gap: 8px;
+      }
+
+      .report-filter-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 18px;
+        border-radius: 9999px;
+        font-size: 0.925rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 1px solid rgba(15, 23, 42, 0.1);
+        background: #ffffff;
+        color: #334155;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+        outline: none;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+
+        .filter-icon {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          color: #64748b;
+          transition: color 0.2s ease;
+
+          .MuiSvgIcon-root {
+            font-size: 1.1rem;
+          }
+        }
+
+        .filter-label {
+          line-height: 1.2;
+          white-space: nowrap;
+        }
+
+        .filter-count {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          padding: 2px 8px;
+          border-radius: 9999px;
+          font-size: 0.775rem;
+          font-weight: 700;
+          background: #f1f5f9;
+          color: #64748b;
+          min-width: 22px;
+          line-height: 1.3;
+          transition: all 0.2s ease;
+        }
+
+        &:hover:not(.active) {
+          background: #f8fafc;
+          color: #0f172a;
+          border-color: color-mix(in srgb, var(--primary-color) 45%, #cbd5e1);
+          transform: translateY(-2px);
+          box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+
+          .filter-icon {
+            color: var(--primary-color);
+          }
+
+          .filter-count {
+            background: color-mix(in srgb, var(--primary-color) 12%, #f1f5f9);
+            color: var(--primary-color);
+          }
+        }
+
+        &.active {
+          background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+          color: #ffffff;
+          border-color: transparent;
+          box-shadow: 0 8px 20px color-mix(in srgb, var(--primary-color) 35%, transparent);
+          transform: translateY(-2px);
+
+          .filter-icon {
+            color: #ffffff;
+          }
+
+          .filter-count {
+            background: rgba(255, 255, 255, 0.25);
+            color: #ffffff;
+          }
+        }
+      }
+    }
+  }
+
+  .reports-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 24px;
+
+    @media (min-width: 600px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 960px) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    @media (min-width: 1280px) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .report-grid-item {
+    display: flex;
+    align-items: stretch;
+  }
+
+  .report-card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 18px;
+    width: 100%;
+    min-height: 220px;
+    transition: all 0.35s ease;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+    cursor: default;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.14);
+      border-color: color-mix(in srgb, var(--primary-color) 24%, transparent);
+    }
+
+    .card-content {
+      padding: 24px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      height: 100%;
+    }
+
+    .report-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      margin-bottom: 4px;
+
+      .MuiSvgIcon-root {
+        font-size: 1.75rem;
+      }
+    }
+
+    .report-title {
+      font-weight: 700;
+      color: #1a1a1a;
+      font-size: 1.05rem;
+    }
+
+    .report-description {
+      color: #6b7280;
+      line-height: 1.55;
+      font-size: 0.9rem;
+    }
+  }
+}
