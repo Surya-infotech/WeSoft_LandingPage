@@ -243,7 +243,7 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <PhoneIcon sx={ICON_SIZE} />,
     title: '6-in-1 Employee Mobile App',
-    subtitle: 'Universal Role-Adaptive App (v4.0.8)',
+    subtitle: 'Universal Role-Adaptive App (v1.0.0)',
     description:
       '6 staff modes with AI Upsell Strip, Camera Barcode & Stock Count scanning (offline queue), Weight Entry, Pay-by-QR Links, Coupons, Rewards, Gift Cards, Guest Insights & HRMS Time Clock.'
   },
@@ -253,7 +253,7 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <MobileFriendlyIcon sx={ICON_SIZE} />,
     title: 'Customer Mobile App',
-    subtitle: 'AI Search, Ordering & Wallets (v4.0.8)',
+    subtitle: 'AI Search, Ordering & Wallets (v1.0.0)',
     description:
       'Commission-free ordering with AI Smart Dish Search, AI Cart Recommendations, HomeMenuShowcase, Weight Selector, Coupons, Membership Cards, Rewards, Gift Card QR & Cashback Wallet, and post-order Bill Pay.'
   },

@@ -79,7 +79,7 @@ const SYSTEM_MODULES = [
   },
   {
     id: 'employee-app',
-    name: '6-in-1 Adaptive Staff Mobile App (v4.0.8)',
+    name: '6-in-1 Adaptive Staff Mobile App (v1.0.0)',
     tabLabel: 'Employee App',
     badge: 'Multi-Role Staff Terminal',
     icon: <PhoneIphoneIcon />,
@@ -103,7 +103,7 @@ const SYSTEM_MODULES = [
   },
   {
     id: 'user-app',
-    name: 'Customer & Diner Mobile App (v4.0.8)',
+    name: 'Customer & Diner Mobile App (v1.0.0)',
     tabLabel: 'Customer App',
     badge: 'Native Diner Experience',
     icon: <QrCodeScannerIcon />,

@@ -276,7 +276,7 @@ const UpcomingFeatures = () => {
     <Box className="upcoming-features-page">
       <SEOHead
         title="Product Roadmap & Recently Shipped Features | WeSoft SaaS"
-        description="Discover what's new in WeSoft v4.0: WhatsApp notifications, real-time push alerts, phone OTP login, payment gateways, and our upcoming AI and HRM roadmap."
+        description="Discover what's new in WeSoft v1.0.0: WhatsApp notifications, real-time push alerts, phone OTP login, payment gateways, and our upcoming AI and HRM roadmap."
         canonicalUrl="https://website.savoryops.com/upcoming-features"
         keywords={[
           "restaurant software roadmap",
@@ -304,7 +304,7 @@ const UpcomingFeatures = () => {
           </Typography>
 
           <Typography variant="body1" className="why-hero-subtitle">
-            We are constantly engineering powerful capabilities for {softwareName || 'WeSoft'}. Explore newly released features live in v4.0 and our upcoming product innovations.
+            We are constantly engineering powerful capabilities for {softwareName || 'WeSoft'}. Explore newly released features live in v1.0.0 and our upcoming product innovations.
           </Typography>
         </Container>
       </Box>
@@ -327,7 +327,7 @@ const UpcomingFeatures = () => {
             }}
           >
             <Tab
-              label="Recently Shipped in v4.0 (Live Now)"
+              label="Recently Shipped in v1.0.0 (Live Now)"
               icon={<CheckCircleIcon sx={{ fontSize: 18 }} />}
               iconPosition="start"
               sx={{
@@ -406,7 +406,7 @@ const UpcomingFeatures = () => {
 
                     <Box className="coming-soon-label">
                       <Chip
-                        label="Live in v4.0"
+                        label="Live in v1.0.0"
                         size="small"
                         sx={{
                           background: 'linear-gradient(135deg, #6200EA, #4B00B5)',

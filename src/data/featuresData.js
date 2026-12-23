@@ -1463,7 +1463,7 @@ export const FEATURES_DATA = {
     features: [
       'Role-Adaptive UI Morphing: Dynamic interface rendering based on JWT authenticated staff role permissions.',
       'Waiter Mode & Guest Insights: Visual floor plan table selector, digital catalog ordering, sold-by-weight item entry (kg, g, lb), AI Upsell Strip pairings, Waiter Call alert banners, and Customer 360° Guest Insight Strip & Customer Search.',
-      'Cashier Mode & Mobile Stock Counts (v4.0.8): Portable billing terminal with AI Upsell Strip item recommendations, Camera Barcode Scanner, Quick-Assign unmapped barcodes, Physical Stock Count List & Camera Scan with offline sync queue, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
+      'Cashier Mode & Mobile Stock Counts (v1.0.0): Portable billing terminal with AI Upsell Strip item recommendations, Camera Barcode Scanner, Quick-Assign unmapped barcodes, Physical Stock Count List & Camera Scan with offline sync queue, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
       'Built-In Employee HRMS: Mobile Time Clock check-in/out, My Schedule & Shift Swaps, and downloadable My Payslips.',
       'Head Chef & Line Chef Modes: Kitchen queue management with preparation timing alerts, station bottleneck tracking, and 1-tap item bumping to "Ready" status.',
       'Host / Greeter Mode: Create and manage table reservations with visual Floor Plan Picker, reservation deposit tracking, and seating allocation.',
@@ -1505,7 +1505,7 @@ export const FEATURES_DATA = {
       { title: 'Direct Customer Reviews & Feedback', desc: 'Collect verified star ratings and photo feedback directly to safeguard your online reputation.' }
     ],
     features: [
-      'Multi-Channel Ordering & AI Smart Search (v4.0.8): Unified support for Dine-In QR ordering (via built-in QR Scanner), Curbside Takeaway, Scheduled Home Delivery with Weight Selector (kg/g/lb), and natural-language AI Smart Dish Search.',
+      'Multi-Channel Ordering & AI Smart Search (v1.0.0): Unified support for Dine-In QR ordering (via built-in QR Scanner), Curbside Takeaway, Scheduled Home Delivery with Weight Selector (kg/g/lb), and natural-language AI Smart Dish Search.',
       'HomeMenuShowcase & Showcase Details: Curated homepage carousels for featured menus, categories, dishes, combos, and deals.',
       'Dedicated CartScreen, AI Pairings & Checkout: Floating cart bar, AI Cart Recommendations ("Frequently Paired"), operating status banners, centralized tax breakdown, Coupons, Membership Perks, Loyalty Redemptions, Gift Cards, Cashback Wallet, and online Gateway Checkout.',
       'Post-Order Bill Settlement & Wallets: Settle unpaid active dine-in/QR bills anytime via OrderPayBillModal, view Gift Card QR details, Digital Membership Cards, and Cashback Wallet ledgers.',
@@ -2546,14 +2546,14 @@ export const FEATURES_DATA = {
       'AI Insights Hub covering Reorder Forecasts, Demand Forecasts, Anomaly Alerts, Menu Optimization, and Staffing Plans with severity & status tracking',
       '1-Click Draft Purchase Order creation directly from AI Reorder Suggestion cards',
       'Generative AI Menu Content Writer (Add/Edit Item) and AI Campaign Copywriter (promo headlines, SMS, WhatsApp & email copy)',
-      'Zero-latency AI Item Pairing & Upsell Strip inside Owner POS Cart Sidebar and WeSoft Employee App (v4.0.8) Waiter & Cashier carts',
-      'Natural-language AI Smart Dish Search ("veg starters under 250") and AI Cart Recommendations on Dedicated Customer Website and Customer Mobile App (v4.0.8)',
+      'Zero-latency AI Item Pairing & Upsell Strip inside Owner POS Cart Sidebar and WeSoft Employee App (v1.0.0) Waiter & Cashier carts',
+      'Natural-language AI Smart Dish Search ("veg starters under 250") and AI Cart Recommendations on Dedicated Customer Website and Customer Mobile App (v1.0.0)',
       'Included as a modular capability in WeSoft subscription plans and add-ons with per-plan AI controls'
     ],
     faqs: [
       { question: 'What can the WeSoft AI Copilot Drawer answer?', answer: 'The AI Copilot answers branch- and fiscal-year-scoped questions across daily sales performance, top/low-margin dishes, inventory restock priorities, kitchen speeds, ratings, and operational anomalies, while saving your chat history.' },
       { question: 'How do AI Reorder Forecasts connect to purchasing?', answer: 'Inside the AI Insights Hub, Reorder Suggestion cards include a 1-click action that drafts a prefilled supplier Purchase Order with suggested quantities right in Owner Web.' },
-      { question: 'How do diners and cashiers experience AI features?', answer: 'Diners can search menus using conversational queries via AI Smart Dish Search and view AI Cart Recommendations on the Website and Customer App (v4.0.8), while cashiers and waiters see Frequently Paired AI Upsell chips in POS and Employee App (v4.0.8).' }
+      { question: 'How do diners and cashiers experience AI features?', answer: 'Diners can search menus using conversational queries via AI Smart Dish Search and view AI Cart Recommendations on the Website and Customer App (v1.0.0), while cashiers and waiters see Frequently Paired AI Upsell chips in POS and Employee App (v1.0.0).' }
     ],
     ctaText: 'View Pricing & Plans',
     ctaLink: '/pricing'
