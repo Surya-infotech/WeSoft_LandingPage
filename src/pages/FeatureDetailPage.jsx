@@ -498,7 +498,7 @@ const FeatureDetailPage = () => {
             Explore Connected Restaurant Modules
           </Typography>
           <Typography variant="body2" className="related-desc">
-            Discover how other SavoryOps components integrate seamlessly with {feature.title}.
+            Discover how other WeSoft components integrate seamlessly with {feature.title}.
           </Typography>
           <div className="related-grid">
             {otherFeatureKeys.map((key) => {
@@ -520,7 +520,7 @@ const FeatureDetailPage = () => {
         <section className="bottom-cta-banner">
           <h2>Ready to Accelerate Your Kitchen & Dining Operations?</h2>
           <p>
-            Join modern restaurants using {softwareName || 'SavoryOps'} to eliminate order mistakes, speed up dining room turns, and maximize gross margins.
+            Join modern restaurants using {softwareName || 'WeSoft'} to eliminate order mistakes, speed up dining room turns, and maximize gross margins.
           </p>
           <div className="bottom-cta-buttons">
             <Button

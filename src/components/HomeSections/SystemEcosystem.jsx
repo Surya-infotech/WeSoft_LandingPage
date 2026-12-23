@@ -228,7 +228,7 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
             }}
           >
             {subtitle ||
-              `${softwareName || 'SavoryOps'} delivers an all-inclusive SaaS ecosystem: Owner Operations, Staff Mobile App, Customer Dining App, Dedicated Web Portal, Zero-Login Kitchen Screens, and WhatsApp & Push Notifications.`}
+              `${softwareName || 'WeSoft'} delivers an all-inclusive SaaS ecosystem: Owner Operations, Staff Mobile App, Customer Dining App, Dedicated Web Portal, Zero-Login Kitchen Screens, and WhatsApp & Push Notifications.`}
           </Typography>
         </Box>
 
@@ -240,7 +240,7 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
             variant="scrollable"
             scrollButtons="auto"
             allowScrollButtonsMobile
-            aria-label="SavoryOps System Modules"
+            aria-label="WeSoft System Modules"
             className="ecosystem-tabs"
             sx={{
               background: 'rgba(255, 255, 255, 0.9)',

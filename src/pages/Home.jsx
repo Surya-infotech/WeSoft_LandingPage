@@ -22,8 +22,8 @@ const Home = () => {
   return (
     <Box className="home-page">
       <SEOHead
-        title="SavoryOps — Complete Restaurant Management System & POS SaaS"
-        description="Streamline your restaurant operations with SavoryOps. All-in-one POS, kitchen order tickets (KOT), ingredient inventory, multi-branch reporting, and staff scheduling."
+        title="WeSoft — Complete Restaurant Management System & POS SaaS"
+        description="Streamline your restaurant operations with WeSoft. All-in-one POS, kitchen order tickets (KOT), ingredient inventory, multi-branch reporting, and staff scheduling."
         keywords={[
           "restaurant management system",
           "restaurant POS software",

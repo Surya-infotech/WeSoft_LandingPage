@@ -62,7 +62,7 @@ const reviewPlatforms = [
     ratingLabel: 'Excellent Rating',
     stars: 5,
     tagline: '100% Verified Community Feedback',
-    description: 'Leave an authentic review about your day-to-day restaurant management experience with SavoryOps.',
+    description: 'Leave an authentic review about your day-to-day restaurant management experience with WeSoft.',
     highlight: '“Exceptional Customer Support & Fast Order Processing”',
     url: 'https://www.trustpilot.com/review/savoryops.com',
     buttonText: 'Review on Trustpilot',
@@ -89,7 +89,7 @@ const reviewPlatforms = [
 
 const customerTestimonials = [
   {
-    quote: "SavoryOps cut our order handling time by half. The KOT sync between our kitchen and POS is flawless across 3 branches.",
+    quote: "WeSoft cut our order handling time by half. The KOT sync between our kitchen and POS is flawless across 3 branches.",
     author: "Chef Marco R.",
     role: "Multi-Unit Restaurant Owner",
     rating: 5,

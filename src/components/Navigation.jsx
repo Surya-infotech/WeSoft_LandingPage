@@ -278,7 +278,7 @@ const Navigation = () => {
 
   const resourcesMenuItems = [
     {
-      title: 'Why SavoryOps',
+      title: 'Why WeSoft',
       description: 'Enterprise speed, open hardware & zero locked-in fees',
       path: '/why-savoryops',
       icon: <InfoOutlinedIcon fontSize="small" />,
@@ -886,7 +886,7 @@ const Navigation = () => {
                 overflow: 'hidden'
               }}
             >
-              <strong style={{ color: '#0f172a' }}>SavoryOps Global Platform:</strong> Built for multi-branch restaurants, cafes, and enterprise dining.
+              <strong style={{ color: '#0f172a' }}>WeSoft Global Platform:</strong> Built for multi-branch restaurants, cafes, and enterprise dining.
             </Typography>
           </Box>
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, flexShrink: 0 }}>

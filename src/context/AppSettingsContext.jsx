@@ -3,23 +3,23 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 const AppSettingsContext = createContext(null);
 
 const emptyGeneralSetting = {
-  description: 'SavoryOps is an all-in-one, cloud-based system to streamline multi-location restaurant operations.',
+  description: 'WeSoft is an all-in-one, cloud-based system to streamline multi-location restaurant operations.',
   email: 'info@savoryops.com',
   phone: '+91 7621908664',
   version: '3.1.0',
   copyright: '@2026 All Rights reserved',
-  maintainedby: 'SavoryOps',
+  maintainedby: 'WeSoft',
   address: '',
   cityname: 'Surat',
   statename: 'Gujarat',
   countryname: 'India',
   postalcode: '394107',
-  softwarename: 'SavoryOps',
+  softwarename: 'WeSoft',
 };
 
 export const AppSettingsProvider = ({ children }) => {
   const backendPath = import.meta.env.VITE_BACKEND_URL;
-  const softwareName = 'SavoryOps';
+  const softwareName = 'WeSoft';
   const [logoUrl, setLogoUrl] = useState('/logo.png');
   const [generalSetting, setGeneralSetting] = useState(emptyGeneralSetting);
   const [socialMedia, setSocialMedia] = useState([]);
@@ -39,7 +39,7 @@ export const AppSettingsProvider = ({ children }) => {
         if (!response.ok || !data) return;
 
         const gs = data?.generalSetting || {};
-        const cleanGs = { ...gs, softwarename: 'SavoryOps' };
+        const cleanGs = { ...gs, softwarename: 'WeSoft' };
         setGeneralSetting({ ...emptyGeneralSetting, ...cleanGs });
         setSocialMedia(Array.isArray(data?.socialMedia) ? data.socialMedia : []);
       } catch {

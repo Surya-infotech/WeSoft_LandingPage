@@ -46,17 +46,17 @@ const FAQPage = () => {
   return (
     <div className="faq-page-container">
       <SEOHead
-        title="Frequently Asked Questions (FAQ) | SavoryOps Restaurant POS"
-        description="Have questions about SavoryOps? Read answers on restaurant POS billing, KDS kitchen screens, real-time cloud sync, QR menus, inventory costing, and pricing."
+        title="Frequently Asked Questions (FAQ) | WeSoft Restaurant POS"
+        description="Have questions about WeSoft? Read answers on restaurant POS billing, KDS kitchen screens, real-time cloud sync, QR menus, inventory costing, and pricing."
         keywords={[
-          "SavoryOps FAQ",
+          "WeSoft FAQ",
           "restaurant POS questions",
-          "how SavoryOps POS works",
+          "how WeSoft POS works",
           "kitchen display system FAQ",
           "cloud restaurant billing FAQ",
           "restaurant inventory software FAQ"
         ]}
-        primaryKeyword="SavoryOps FAQ"
+        primaryKeyword="WeSoft FAQ"
         faqs={faqsData}
       />
 
@@ -74,7 +74,7 @@ const FAQPage = () => {
           </Typography>
 
           <Typography variant="body1" className="why-hero-subtitle">
-            Everything you need to know about {softwareName || 'SavoryOps'} cloud POS, kitchen display workflows, table QR menus, and multi-branch management.
+            Everything you need to know about {softwareName || 'WeSoft'} cloud POS, kitchen display workflows, table QR menus, and multi-branch management.
           </Typography>
 
           {/* Search Input */}

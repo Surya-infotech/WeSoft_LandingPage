@@ -38,10 +38,10 @@ const PrivacyPolicy = () => {
   return (
     <Box className="privacy-policy-page">
       <SEOHead
-        title="Privacy Policy | SavoryOps Cloud POS & Restaurant OS"
-        description="SavoryOps Privacy Policy. Learn how we safeguard merchant data, diner orders, employee shifts, and secure payment processing with Razorpay under global data protection and AWS cloud security standards."
+        title="Privacy Policy | WeSoft Cloud POS & Restaurant OS"
+        description="WeSoft Privacy Policy. Learn how we safeguard merchant data, diner orders, employee shifts, and secure payment processing with Razorpay under global data protection and AWS cloud security standards."
         keywords={[
-          "SavoryOps privacy policy",
+          "WeSoft privacy policy",
           "restaurant POS data protection",
           "cloud POS privacy",
           "restaurant SaaS data security",
@@ -62,7 +62,7 @@ const PrivacyPolicy = () => {
             Privacy <span className="highlight">Policy</span>
           </Typography>
           <Typography variant="body1" className="header-subtitle">
-            SavoryOps is committed to uncompromising transparency, robust multi-tenant data isolation, secure payment gateway processing, and adherence to modern privacy regulations across our Cloud POS and Restaurant OS platform.
+            WeSoft is committed to uncompromising transparency, robust multi-tenant data isolation, secure payment gateway processing, and adherence to modern privacy regulations across our Cloud POS and Restaurant OS platform.
           </Typography>
 
           <Box className="header-meta-row">
@@ -110,10 +110,10 @@ const PrivacyPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              SavoryOps (&ldquo;SavoryOps&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) operates an advanced, 100% hardware-agnostic Cloud Operating System (OS) and Point of Sale (POS) software engine accessible at <strong>https://website.savoryops.com</strong>, companion mobile applications, and connected kitchen endpoints. Engineered specifically for food and beverage enterprises—including fine dining, quick-service restaurants (QSR), cafes, food courts, and multi-branch franchises—our multi-tenant platform orchestrates end-to-end restaurant management.
+              WeSoft (&ldquo;WeSoft&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) operates an advanced, 100% hardware-agnostic Cloud Operating System (OS) and Point of Sale (POS) software engine accessible at <strong>https://website.savoryops.com</strong>, companion mobile applications, and connected kitchen endpoints. Engineered specifically for food and beverage enterprises—including fine dining, quick-service restaurants (QSR), cafes, food courts, and multi-branch franchises—our multi-tenant platform orchestrates end-to-end restaurant management.
             </Typography>
             <Typography variant="body1" className="section-content">
-              This comprehensive Privacy Policy governs the collection, processing, storage, and protection of data across all components of the SavoryOps ecosystem:
+              This comprehensive Privacy Policy governs the collection, processing, storage, and protection of data across all components of the WeSoft ecosystem:
             </Typography>
 
             <Box className="feature-cards-grid cards-4">
@@ -175,14 +175,14 @@ const PrivacyPolicy = () => {
 
             <Box className="subsection">
               <Typography variant="h3" className="subsection-title">
-                A. SavoryOps as a Data Controller
+                A. WeSoft as a Data Controller
                 <span className="badge-tag">Direct Relationships</span>
               </Typography>
               <Typography variant="body2" className="subsection-text">
                 We act as a Data Controller for personal data directly collected from:
               </Typography>
               <ul>
-                <li>Restaurant business owners, authorized corporate signatories, and billing contacts who register for SavoryOps subscriptions.</li>
+                <li>Restaurant business owners, authorized corporate signatories, and billing contacts who register for WeSoft subscriptions.</li>
                 <li>Registered diners and employees who establish personal user profiles in our native mobile apps.</li>
                 <li>Visitors browsing our marketing landing page, documentation, and customer support channels.</li>
               </ul>
@@ -190,11 +190,11 @@ const PrivacyPolicy = () => {
 
             <Box className="subsection">
               <Typography variant="h3" className="subsection-title">
-                B. SavoryOps as a Data Processor (Service Provider)
+                B. WeSoft as a Data Processor (Service Provider)
                 <span className="badge-tag">Merchant Operations</span>
               </Typography>
               <Typography variant="body2" className="subsection-text">
-                When a restaurant merchant uses SavoryOps to take counter orders, dispatch KOT tickets, generate tax receipts, or manage employee schedules, the merchant is the primary <strong>Data Controller</strong>. SavoryOps processes such transactional data solely as a <strong>Data Processor</strong> pursuant to the merchant’s instructions and our SaaS Subscription Agreement.
+                When a restaurant merchant uses WeSoft to take counter orders, dispatch KOT tickets, generate tax receipts, or manage employee schedules, the merchant is the primary <strong>Data Controller</strong>. WeSoft processes such transactional data solely as a <strong>Data Processor</strong> pursuant to the merchant’s instructions and our SaaS Subscription Agreement.
               </Typography>
             </Box>
           </Box>
@@ -319,7 +319,7 @@ const PrivacyPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              To eradicate account hijacking, credential stuffing, and weak password vulnerabilities, SavoryOps uses a <strong>100% passwordless, cryptographic authentication protocol</strong> for customer and employee accounts:
+              To eradicate account hijacking, credential stuffing, and weak password vulnerabilities, WeSoft uses a <strong>100% passwordless, cryptographic authentication protocol</strong> for customer and employee accounts:
             </Typography>
 
             <Box className="steps-flow">
@@ -388,7 +388,7 @@ const PrivacyPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              SavoryOps utilizes high-throughput, non-blocking <strong>WebSockets alongside RESTful microservices</strong> to deliver sub-200ms synchronization across restaurant floor maps, POS cash registers, and kitchen display terminals:
+              WeSoft utilizes high-throughput, non-blocking <strong>WebSockets alongside RESTful microservices</strong> to deliver sub-200ms synchronization across restaurant floor maps, POS cash registers, and kitchen display terminals:
             </Typography>
             <ul>
               <li>When a customer places or modifies an order via QR menu, the event routes directly to designated kitchen preparation stations (e.g., Grill, Beverage, Dessert).</li>
@@ -408,7 +408,7 @@ const PrivacyPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              SavoryOps is built to meet strict statutory commercial accounting and tax regulations across all operational jurisdictions:
+              WeSoft is built to meet strict statutory commercial accounting and tax regulations across all operational jurisdictions:
             </Typography>
 
             <Box className="policy-alert alert-info">
@@ -455,7 +455,7 @@ const PrivacyPolicy = () => {
                   <span className="card-title">Razorpay Software Pvt. Ltd.</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
-                  Our trusted PCI-DSS Level 1 compliant payment processing partner. Handles secure subscription billing, renewals, and refunds via UPI, Cards, and Netbanking. SavoryOps never stores raw payment card credentials on its servers.
+                  Our trusted PCI-DSS Level 1 compliant payment processing partner. Handles secure subscription billing, renewals, and refunds via UPI, Cards, and Netbanking. WeSoft never stores raw payment card credentials on its servers.
                 </Typography>
               </Box>
 
@@ -492,7 +492,7 @@ const PrivacyPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              SavoryOps incorporates defense-in-depth security controls across all architectural layers:
+              WeSoft incorporates defense-in-depth security controls across all architectural layers:
             </Typography>
 
             <Box className="subsection">
@@ -500,7 +500,7 @@ const PrivacyPolicy = () => {
                 Multi-Tenant Architecture & Data Segregation
               </Typography>
               <Typography variant="body2" className="subsection-text">
-                Every restaurant tenant operating on SavoryOps is assigned unique tenant identifiers and dedicated database collections or isolated subdomains. Strict query-level access gates ensure that no restaurant merchant can view, query, or access data belonging to another tenant.
+                Every restaurant tenant operating on WeSoft is assigned unique tenant identifiers and dedicated database collections or isolated subdomains. Strict query-level access gates ensure that no restaurant merchant can view, query, or access data belonging to another tenant.
               </Typography>
             </Box>
 
@@ -630,7 +630,7 @@ const PrivacyPolicy = () => {
               <Box className="contact-box">
                 <LocationOnIcon className="contact-icon" />
                 <Box className="contact-label">Headquarters</Box>
-                <Box className="contact-value">SavoryOps Technologies</Box>
+                <Box className="contact-value">WeSoft Technologies</Box>
                 <Box className="contact-desc">Surat, Gujarat, India</Box>
               </Box>
             </Box>

@@ -517,10 +517,10 @@ const OwnerLogin = () => {
             description={`Sign in to ${softwareName} Cloud Management Portal. Access your restaurant POS billing, kitchen orders, inventory, staff shifts, and branch analytics.`}
             canonicalUrl="https://website.savoryops.com/signin"
             keywords={[
-                "SavoryOps signin",
+                "WeSoft signin",
                 "restaurant POS login",
                 "cloud POS sign in",
-                "SavoryOps owner login",
+                "WeSoft owner login",
                 "restaurant management system login"
             ]}
             primaryKeyword="Sign In"

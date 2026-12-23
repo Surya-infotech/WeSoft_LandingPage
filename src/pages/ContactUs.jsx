@@ -239,15 +239,15 @@ const ContactUs = () => {
     >
       {isStandalonePage && (
         <SEOHead
-          title="Contact SavoryOps Sales & 24/7 Restaurant Support | SavoryOps"
-          description="Get in touch with the SavoryOps team. Schedule a personalized restaurant management software walkthrough, inquire about enterprise plans, or receive 24/7 technical assistance."
+          title="Contact WeSoft Sales & 24/7 Restaurant Support | WeSoft"
+          description="Get in touch with the WeSoft team. Schedule a personalized restaurant management software walkthrough, inquire about enterprise plans, or receive 24/7 technical assistance."
           keywords={[
-            "contact SavoryOps",
+            "contact WeSoft",
             "restaurant POS support",
-            "SavoryOps sales",
+            "WeSoft sales",
             "restaurant software demo"
           ]}
-          primaryKeyword="Contact SavoryOps"
+          primaryKeyword="Contact WeSoft"
         />
       )}
       {/* Hero Header */}
@@ -260,7 +260,7 @@ const ContactUs = () => {
 
           <Typography variant={isStandalonePage ? 'h1' : 'h2'} className="why-hero-title">
             Get in Touch with{' '}
-            <span className="highlight-text">{softwareName || 'SavoryOps'}</span>
+            <span className="highlight-text">{softwareName || 'WeSoft'}</span>
           </Typography>
 
           <Typography variant="body1" className="why-hero-subtitle">

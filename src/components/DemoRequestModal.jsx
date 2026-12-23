@@ -138,7 +138,7 @@ const DemoRequestModal = () => {
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.2 }}>
           <CalendarTodayOutlinedIcon sx={{ color: 'var(--primary-color, #028802)' }} />
           <Typography variant="h6" sx={{ fontWeight: 700, fontSize: '1.1rem', color: '#0f172a' }}>
-            Book a 1-on-1 SavoryOps Demo
+            Book a 1-on-1 WeSoft Demo
           </Typography>
         </Box>
         <IconButton onClick={handleClose} size="small" aria-label="Close" disabled={submitting}>

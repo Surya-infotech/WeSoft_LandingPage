@@ -82,7 +82,7 @@ const AppContent = () => {
   }, []);
 
   useEffect(() => {
-    const baseTitle = softwareName || 'SavoryOps';
+    const baseTitle = softwareName || 'WeSoft';
     const path = location.pathname.toLowerCase();
 
     // Pages that manage their own rich SEO titles via SEOHead are preserved

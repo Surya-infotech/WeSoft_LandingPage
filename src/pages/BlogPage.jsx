@@ -22,7 +22,7 @@ import { useAppSettings } from '../context/AppSettingsContext.jsx';
 
 const BlogPage = () => {
   const { softwareName } = useAppSettings();
-  const name = softwareName || 'SavoryOps';
+  const name = softwareName || 'WeSoft';
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
 

@@ -235,16 +235,16 @@ const SEOLandingPage = ({ clusterId }) => {
               <CompareArrowsIcon sx={{ fontSize: 16 }} />
               <span>COMPETITIVE BENCHMARK</span>
             </div>
-            <h2>{cluster.comparisonTitle || 'How SavoryOps Compares'}</h2>
+            <h2>{cluster.comparisonTitle || 'How WeSoft Compares'}</h2>
             <p className="table-subtitle">
-              See why independent operators and multi-unit franchises switch to SavoryOps.
+              See why independent operators and multi-unit franchises switch to WeSoft.
             </p>
             <div className="table-wrapper">
               <table className="comparison-table">
                 <thead>
                   <tr>
                     <th>Operational Factor</th>
-                    <th className="highlight-col">SavoryOps Platform</th>
+                    <th className="highlight-col">WeSoft Platform</th>
                     <th>Legacy / Alternative Systems</th>
                   </tr>
                 </thead>
@@ -342,7 +342,7 @@ const SEOLandingPage = ({ clusterId }) => {
               Explore More Restaurant Solutions
             </Typography>
             <Typography variant="body2" className="related-desc">
-              Discover connected modules in the SavoryOps ecosystem to elevate your hospitality business.
+              Discover connected modules in the WeSoft ecosystem to elevate your hospitality business.
             </Typography>
             <div className="related-grid">
               {relatedClusters.map((rel) => (

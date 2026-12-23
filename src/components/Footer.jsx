@@ -136,7 +136,7 @@ const Footer = () => {
   ];
 
   const companyLinks = [
-    { name: `Why ${softwareName || 'SavoryOps'}`, icon: <StarIcon />, href: '/why-savoryops' },
+    { name: `Why ${softwareName || 'WeSoft'}`, icon: <StarIcon />, href: '/why-savoryops' },
     { name: 'Buy White Label License', icon: <LicenseIcon sx={{ color: '#818cf8' }} />, href: whiteLabelUrl, isExternal: true },
     { name: 'About Us', icon: <InfoOutlinedIcon />, href: '/about-us' },
     { name: 'Blog & Articles', icon: <MenuBookIcon />, href: '/blog' },

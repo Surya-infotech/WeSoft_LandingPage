@@ -31,11 +31,11 @@ const DataDeletionPolicy = () => {
   return (
     <Box className="privacy-policy-page">
       <SEOHead
-        title="Data Deletion Policy | SavoryOps SaaS"
-        description="SavoryOps Data Deletion Policy. Learn how diners, restaurant employees, and merchants can permanently delete their account records, orders, S3 photos, and personal data via secure AWS SNS SMS OTP verification."
+        title="Data Deletion Policy | WeSoft SaaS"
+        description="WeSoft Data Deletion Policy. Learn how diners, restaurant employees, and merchants can permanently delete their account records, orders, S3 photos, and personal data via secure AWS SNS SMS OTP verification."
         keywords={[
-          "SavoryOps data deletion policy",
-          "delete account SavoryOps",
+          "WeSoft data deletion policy",
+          "delete account WeSoft",
           "restaurant app delete account OTP",
           "Google Play account deletion compliance",
           "right to be forgotten restaurant SaaS"
@@ -54,7 +54,7 @@ const DataDeletionPolicy = () => {
             Data Deletion <span className="highlight">Policy</span>
           </Typography>
           <Typography variant="body1" className="header-subtitle">
-            SavoryOps guarantees your absolute right to erasure. Discover our secure, self-service account deletion process, cryptographic 2-factor OTP verification, and AWS cloud asset purge workflows.
+            WeSoft guarantees your absolute right to erasure. Discover our secure, self-service account deletion process, cryptographic 2-factor OTP verification, and AWS cloud asset purge workflows.
           </Typography>
 
           <Box className="header-meta-row">
@@ -102,7 +102,7 @@ const DataDeletionPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              At SavoryOps, we believe that you must maintain complete control over your personal data. Under modern global and national privacy statutes—including the <strong>Digital Personal Data Protection Act (DPDP)</strong>, the <strong>European Union GDPR (Article 17)</strong>, and the <strong>California Consumer Privacy Act (CCPA/CPRA)</strong>—all individuals have the legal right to demand the permanent erasure of their personal information.
+              At WeSoft, we believe that you must maintain complete control over your personal data. Under modern global and national privacy statutes—including the <strong>Digital Personal Data Protection Act (DPDP)</strong>, the <strong>European Union GDPR (Article 17)</strong>, and the <strong>California Consumer Privacy Act (CCPA/CPRA)</strong>—all individuals have the legal right to demand the permanent erasure of their personal information.
             </Typography>
             <Typography variant="body1" className="section-content">
               We provide an automated, transparent, and cryptographically verified deletion mechanism built directly into our mobile and web applications, ensuring that your records are permanently purged without unnecessary delays or bureaucratic hurdles.
@@ -112,7 +112,7 @@ const DataDeletionPolicy = () => {
               <WarningAmberIcon className="alert-icon" />
               <Box className="alert-content">
                 <strong>Irreversible Action Warning</strong>
-                Account deletion on SavoryOps is permanent and irreversible. Once verified and executed, your user profile, saved addresses, dish preferences, order histories, and AWS S3 profile photos cannot be restored under any circumstances.
+                Account deletion on WeSoft is permanent and irreversible. Once verified and executed, your user profile, saved addresses, dish preferences, order histories, and AWS S3 profile photos cannot be restored under any circumstances.
               </Box>
             </Box>
           </Box>
@@ -128,7 +128,7 @@ const DataDeletionPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              The SavoryOps ecosystem serves multiple user personas. Deletion workflows are available across each distinct role:
+              The WeSoft ecosystem serves multiple user personas. Deletion workflows are available across each distinct role:
             </Typography>
 
             <Box className="feature-cards-grid cards-3">
@@ -235,7 +235,7 @@ const DataDeletionPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              Both the <strong>SavoryOps UserApp</strong> and <strong>EmployeeApp</strong> feature a direct self-service account deletion workflow. Because SavoryOps uses modern passwordless phone authentication, your account deletion is verified via a secure <strong>AWS SNS SMS One-Time Password (OTP)</strong> sent to your registered mobile number:
+              Both the <strong>WeSoft UserApp</strong> and <strong>EmployeeApp</strong> feature a direct self-service account deletion workflow. Because WeSoft uses modern passwordless phone authentication, your account deletion is verified via a secure <strong>AWS SNS SMS One-Time Password (OTP)</strong> sent to your registered mobile number:
             </Typography>
 
             <Box className="steps-flow">
@@ -244,7 +244,7 @@ const DataDeletionPolicy = () => {
                 <Box className="step-details">
                   <Box className="step-title">Navigate to Settings</Box>
                   <Box className="step-desc">
-                    Open the SavoryOps UserApp or EmployeeApp on your iOS or Android device. Tap your <strong>Profile</strong> tab and select <strong>Settings &rarr; Delete Account</strong>.
+                    Open the WeSoft UserApp or EmployeeApp on your iOS or Android device. Tap your <strong>Profile</strong> tab and select <strong>Settings &rarr; Delete Account</strong>.
                   </Box>
                 </Box>
               </Box>
@@ -331,7 +331,7 @@ const DataDeletionPolicy = () => {
               <InfoOutlinedIcon className="alert-icon" />
               <Box className="alert-content">
                 <strong>Statutory Tax Invoicing &amp; Fiscal Compliance</strong>
-                Under applicable tax and commercial bookkeeping laws, financial invoices and transaction ledgers must be retained for a mandatory statutory period (typically 5 to 7 years). In complying with data deletion requests, SavoryOps <strong>strips all direct personal identifiers</strong> (names, personal phone numbers, profile photos) from the invoice record, maintaining solely anonymized financial totals, invoice timestamps, and tax audit entries for official regulatory inspection.
+                Under applicable tax and commercial bookkeeping laws, financial invoices and transaction ledgers must be retained for a mandatory statutory period (typically 5 to 7 years). In complying with data deletion requests, WeSoft <strong>strips all direct personal identifiers</strong> (names, personal phone numbers, profile photos) from the invoice record, maintaining solely anonymized financial totals, invoice timestamps, and tax audit entries for official regulatory inspection.
               </Box>
             </Box>
           </Box>
@@ -347,7 +347,7 @@ const DataDeletionPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              SavoryOps fully adheres to Google Play’s Data Deletion Policy and Apple’s App Store Review Guideline 5.1.1(v):
+              WeSoft fully adheres to Google Play’s Data Deletion Policy and Apple’s App Store Review Guideline 5.1.1(v):
             </Typography>
             <ul>
               <li><strong>In-App Self-Service:</strong> Users can effortlessly initiate and complete account deletion directly within the mobile app.</li>
@@ -384,7 +384,7 @@ const DataDeletionPolicy = () => {
               <Box className="contact-box">
                 <LocationOnIcon className="contact-icon" />
                 <Box className="contact-label">Headquarters</Box>
-                <Box className="contact-value">SavoryOps Technologies</Box>
+                <Box className="contact-value">WeSoft Technologies</Box>
                 <Box className="contact-desc">Surat, Gujarat, India</Box>
               </Box>
             </Box>

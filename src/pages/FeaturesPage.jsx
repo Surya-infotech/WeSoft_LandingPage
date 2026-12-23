@@ -763,8 +763,8 @@ const FeaturesPage = () => {
   return (
     <Box className="features-page">
       <SEOHead
-        title="Restaurant Software Modules & POS Feature Suite | SavoryOps"
-        description="Explore the complete module & feature suite of SavoryOps: Point of Sale (POS), KOT & KDS, Recipe BOM Inventory, 6-in-1 Employee Mobile App, and Multi-Tenant SaaS."
+        title="Restaurant Software Modules & POS Feature Suite | WeSoft"
+        description="Explore the complete module & feature suite of WeSoft: Point of Sale (POS), KOT & KDS, Recipe BOM Inventory, 6-in-1 Employee Mobile App, and Multi-Tenant SaaS."
         canonicalUrl="https://website.savoryops.com/features"
         keywords={[
           "restaurant POS features",
@@ -793,7 +793,7 @@ const FeaturesPage = () => {
           </Typography>
 
           <Typography variant="body1" className="why-hero-subtitle">
-            Everything you need to run high-volume dining rooms, accelerate kitchen order turnaround, eliminate raw food waste, and manage multi-branch chains with {softwareName || 'SavoryOps'}.
+            Everything you need to run high-volume dining rooms, accelerate kitchen order turnaround, eliminate raw food waste, and manage multi-branch chains with {softwareName || 'WeSoft'}.
           </Typography>
 
           <Box className="hero-cta-group">

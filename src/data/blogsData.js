@@ -9,8 +9,8 @@ export const BLOG_CATEGORIES = [
 
 const FOUNDER_AUTHOR = {
   name: 'Suraj Dholakiya',
-  role: 'Founder at SavoryOps',
-  bio: 'Founder and architect of SavoryOps. Dedicated to empowering restaurateurs and multi-branch operators with modern cloud technology, automated inventory controls, and intelligent kitchen workflows.'
+  role: 'Founder at WeSoft',
+  bio: 'Founder and architect of WeSoft. Dedicated to empowering restaurateurs and multi-branch operators with modern cloud technology, automated inventory controls, and intelligent kitchen workflows.'
 };
 
 export const BLOG_POSTS = [
@@ -38,7 +38,7 @@ export const BLOG_POSTS = [
       { id: 'five-pillars-cost-control', text: '5 Pillars of Modern Restaurant Cost Control' },
       { id: 'recipe-standardization', text: 'Standardized Recipes and Prep Audits' },
       { id: 'fifo-and-real-time-inventory', text: 'FIFO & Real-Time Stock Depletion' },
-      { id: 'how-savoryops-solves-waste', text: 'Automating Inventory with SavoryOps' }
+      { id: 'how-savoryops-solves-waste', text: 'Automating Inventory with WeSoft' }
     ],
     keyTakeaways: [
       'Food waste represents between 4% and 10% of purchased inventory before it ever reaches a customer plate.',
@@ -56,7 +56,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "If you cannot measure every gram of beef and every carton of heavy cream entering your walk-in cooler, you are quietly giving away your net profits at the back door.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -91,9 +91,9 @@ export const BLOG_POSTS = [
       },
       {
         id: 'how-savoryops-solves-waste',
-        heading: 'Automating Inventory with SavoryOps',
+        heading: 'Automating Inventory with WeSoft',
         paragraphs: [
-          'SavoryOps was engineered specifically to automate ingredient-level tracking with our dedicated <a href="/solutions/restaurant-inventory-management">restaurant inventory management system</a>. With automatic ingredient depletion linked directly to your POS and KOT orders, you get instant low-stock alerts before a key item runs out mid-service.',
+          'WeSoft was engineered specifically to automate ingredient-level tracking with our dedicated <a href="/solutions/restaurant-inventory-management">restaurant inventory management system</a>. With automatic ingredient depletion linked directly to your POS and KOT orders, you get instant low-stock alerts before a key item runs out mid-service.',
           'Our automated batch costing reports and variance analysis identify exactly which recipes are exceeding your target <a href="/resources/food-cost-percentage-guide">food cost percentage benchmark</a>, allowing your management team to adjust pricing or portions before profits erode.'
         ]
       }
@@ -123,7 +123,7 @@ export const BLOG_POSTS = [
       { id: 'how-kds-works', text: 'How Intelligent Kitchen Routing Works' },
       { id: 'reducing-ticket-times', text: 'Slashing Ticket Times and Eliminating Bottlenecks' },
       { id: 'front-back-harmony', text: 'Synchronizing Front-of-House and Back-of-House' },
-      { id: 'savoryops-kds-power', text: 'The SavoryOps KDS Advantage' }
+      { id: 'savoryops-kds-power', text: 'The WeSoft KDS Advantage' }
     ],
     keyTakeaways: [
       'Digital KDS screens route items automatically to grill, fry, salad, and dessert stations without manual tearing or confusion.',
@@ -141,7 +141,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "A paper ticket can tell a cook what to make, but it cannot tell a kitchen team how to orchestrate service.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -170,9 +170,9 @@ export const BLOG_POSTS = [
       },
       {
         id: 'savoryops-kds-power',
-        heading: 'The SavoryOps KDS Advantage',
+        heading: 'The WeSoft KDS Advantage',
         paragraphs: [
-          'SavoryOps includes an enterprise-grade <a href="/solutions/kitchen-display-system">Kitchen Display System (KDS)</a> and <a href="/features/kot-system">smart KOT routing software</a> that runs seamlessly on standard tablets, Android touchscreens, or commercial kitchen monitors. With sub-second updates, sound notifications, and seamless split-station routing, SavoryOps keeps your culinary team synchronized under any volume.',
+          'WeSoft includes an enterprise-grade <a href="/solutions/kitchen-display-system">Kitchen Display System (KDS)</a> and <a href="/features/kot-system">smart KOT routing software</a> that runs seamlessly on standard tablets, Android touchscreens, or commercial kitchen monitors. With sub-second updates, sound notifications, and seamless split-station routing, WeSoft keeps your culinary team synchronized under any volume.',
           'Comprehensive analytics track preparation duration down to the minute by station, shift, and menu item, empowering general managers to staff and prep with surgical precision.'
         ]
       }
@@ -202,7 +202,7 @@ export const BLOG_POSTS = [
       { id: 'cloud-pos-advantages', text: 'Core Advantages of Cloud-Native Architecture' },
       { id: 'cloud-connectivity-reliability', text: 'Addressing Connectivity: Cloud Reliability & Network Setup' },
       { id: 'cost-breakdown', text: 'Total Cost of Ownership Comparison' },
-      { id: 'why-savoryops-pos', text: 'Why Operators Choose SavoryOps Cloud POS' }
+      { id: 'why-savoryops-pos', text: 'Why Operators Choose WeSoft Cloud POS' }
     ],
     keyTakeaways: [
       'Legacy POS systems require expensive proprietary hardware and clunky local servers prone to hard drive failure.',
@@ -220,7 +220,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Relying on a local server in 2025 is like navigating cross-country with a paper road atlas when everyone else has live GPS with real-time traffic updates.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -235,7 +235,7 @@ export const BLOG_POSTS = [
         id: 'cloud-connectivity-reliability',
         heading: 'Addressing Connectivity: Cloud Reliability & Network Setup',
         paragraphs: [
-          'A common question when moving to the cloud is: "What internet setup is needed?" Modern cloud platforms like SavoryOps are engineered to be extremely lightweight, transmitting compressed payloads in milliseconds.',
+          'A common question when moving to the cloud is: "What internet setup is needed?" Modern cloud platforms like WeSoft are engineered to be extremely lightweight, transmitting compressed payloads in milliseconds.',
           'Running on standard Wi-Fi, Ethernet, or mobile 4G/5G broadband connections, orders, table layouts, and terminal-to-kitchen KDS communications sync in real time. Modern venues easily pair their primary ISP with an automatic mobile hotspot backup to guarantee continuous, worry-free cloud operations.'
         ]
       },
@@ -243,15 +243,15 @@ export const BLOG_POSTS = [
         id: 'cost-breakdown',
         heading: 'Total Cost of Ownership Comparison',
         paragraphs: [
-          'Traditional on-premise systems typically require $8,000 to $20,000 in upfront capital expenditure for proprietary terminals, licensing, and installation, plus ongoing annual maintenance contracts. In contrast, modern cloud systems like SavoryOps offer <a href="/pricing">transparent restaurant POS pricing</a> with $0 setup fees and zero processor lock-in. Discover why operators seeking <a href="/alternatives/toast-pos-alternative">Toast POS alternatives</a> are migrating to independent cloud software.',
+          'Traditional on-premise systems typically require $8,000 to $20,000 in upfront capital expenditure for proprietary terminals, licensing, and installation, plus ongoing annual maintenance contracts. In contrast, modern cloud systems like WeSoft offer <a href="/pricing">transparent restaurant POS pricing</a> with $0 setup fees and zero processor lock-in. Discover why operators seeking <a href="/alternatives/toast-pos-alternative">Toast POS alternatives</a> are migrating to independent cloud software.',
           'Furthermore, continuous software enhancements, automatic tax table updates, and security patches arrive invisibly over the air without additional licensing fees.'
         ]
       },
       {
         id: 'why-savoryops-pos',
-        heading: 'Why Operators Choose SavoryOps Cloud POS',
+        heading: 'Why Operators Choose WeSoft Cloud POS',
         paragraphs: [
-          'SavoryOps combines blazing fast order-taking interfaces with robust cloud multi-tenancy in our <a href="/solutions/restaurant-pos-system">cloud-based restaurant POS system</a>. Whether you run a bustling urban cafe, a full-service gastro-pub, or a multi-unit fast casual brand, SavoryOps gives you lightning speed on the floor and actionable executive analytics on your phone.',
+          'WeSoft combines blazing fast order-taking interfaces with robust cloud multi-tenancy in our <a href="/solutions/restaurant-pos-system">cloud-based restaurant POS system</a>. Whether you run a bustling urban cafe, a full-service gastro-pub, or a multi-unit fast casual brand, WeSoft gives you lightning speed on the floor and actionable executive analytics on your phone.',
           'With built-in split payments, table floorplan mapping, employee role security, and instant thermal printing, transition from legacy hardware takes hours, not weeks.'
         ]
       }
@@ -281,7 +281,7 @@ export const BLOG_POSTS = [
       { id: 'centralized-menu-management', text: 'Centralized Master Menus with Local Overrides' },
       { id: 'cross-store-inventory', text: 'Cross-Store Inventory Transfers and Commissary Kitchens' },
       { id: 'consolidated-financials', text: 'Consolidated Executive Dashboards' },
-      { id: 'savoryops-enterprise-features', text: 'Scale Smoothly with SavoryOps Enterprise' }
+      { id: 'savoryops-enterprise-features', text: 'Scale Smoothly with WeSoft Enterprise' }
     ],
     keyTakeaways: [
       'Multi-branch operators must centralize recipe formulas and menu taxonomies to maintain brand fidelity across locations.',
@@ -299,7 +299,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Systems and visibility must replace personal physical oversight if you intend to scale past a single location.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -328,10 +328,10 @@ export const BLOG_POSTS = [
       },
       {
         id: 'savoryops-enterprise-features',
-        heading: 'Scale Smoothly with SavoryOps Enterprise',
+        heading: 'Scale Smoothly with WeSoft Enterprise',
         paragraphs: [
-          'SavoryOps was built from day one with multi-tenant, multi-branch architecture. Create unlimited branch profiles, assign granular staff role permissions (cashier, head chef, store GM, regional supervisor, corporate auditor), and toggle between locations with a single click.',
-          'With centralized reporting, bulk menu pushes, and automated branch-level tax compliance, SavoryOps gives growing restaurant groups enterprise sophistication without enterprise complexity.'
+          'WeSoft was built from day one with multi-tenant, multi-branch architecture. Create unlimited branch profiles, assign granular staff role permissions (cashier, head chef, store GM, regional supervisor, corporate auditor), and toggle between locations with a single click.',
+          'With centralized reporting, bulk menu pushes, and automated branch-level tax compliance, WeSoft gives growing restaurant groups enterprise sophistication without enterprise complexity.'
         ]
       }
     ]
@@ -360,7 +360,7 @@ export const BLOG_POSTS = [
       { id: 'visual-upselling-power', text: 'The Psychology of High-Definition Food Photography' },
       { id: 'instant-reordering-drinks', text: 'Frictionless Second Rounds and Desserts' },
       { id: 'easing-labor-pressures', text: 'Empowering Servers Rather Than Replacing Them' },
-      { id: 'savoryops-qr-experience', text: 'Designing Dynamic QR Experiences with SavoryOps' }
+      { id: 'savoryops-qr-experience', text: 'Designing Dynamic QR Experiences with WeSoft' }
     ],
     keyTakeaways: [
       'Interactive QR menus with vibrant food photos increase appetizer and dessert conversion by over 30%.',
@@ -378,7 +378,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "When a guest sees an artisanal cocktail garnished with fresh rosemary in crisp high definition, their desire to order increases exponentially compared to black ink on paper.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -407,9 +407,9 @@ export const BLOG_POSTS = [
       },
       {
         id: 'savoryops-qr-experience',
-        heading: 'Designing Dynamic QR Experiences with SavoryOps',
+        heading: 'Designing Dynamic QR Experiences with WeSoft',
         paragraphs: [
-          'SavoryOps provides custom QR code generation linked directly to designated table zones, bar seats, or poolside lounges. Customize digital menus with your brand colors, fonts, and photography.',
+          'WeSoft provides custom QR code generation linked directly to designated table zones, bar seats, or poolside lounges. Customize digital menus with your brand colors, fonts, and photography.',
           'Toggle items on or off instantly with 86-list controls, set timed daypart menus (Breakfast, Lunch, Happy Hour, Dinner), and accept instant Apple Pay, Google Pay, and credit card payments directly to your merchant account.'
         ]
       }
@@ -439,7 +439,7 @@ export const BLOG_POSTS = [
       { id: 'how-cloud-native-architecture-works', text: 'How Real-Time Cloud Architecture Works' },
       { id: 'critical-cloud-benefits-restaurants-need', text: 'Critical Cloud Capabilities Every Restaurant Needs' },
       { id: 'network-best-practices-for-cloud-pos', text: 'Network Best Practices for Cloud Reliability' },
-      { id: 'savoryops-cloud-pos-for-modern-dining', text: 'SavoryOps: High-Speed Cloud POS Built for Real Kitchens' }
+      { id: 'savoryops-cloud-pos-for-modern-dining', text: 'WeSoft: High-Speed Cloud POS Built for Real Kitchens' }
     ],
     keyTakeaways: [
       'Legacy on-premise servers are expensive single-points-of-failure prone to hard drive crashes and data loss.',
@@ -457,14 +457,14 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Modern hospitality demands agility. A cloud-native platform frees operators from back-office server hardware, delivering real-time visibility from anywhere in the world.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
         id: 'how-cloud-native-architecture-works',
         heading: 'How Real-Time Cloud Architecture Works',
         paragraphs: [
-          'In a modern cloud-native platform like SavoryOps, every transaction, menu adjustment, and kitchen order ticket syncs across terminals in real time using lightweight, high-performance web sockets and secure cloud endpoints.',
+          'In a modern cloud-native platform like WeSoft, every transaction, menu adjustment, and kitchen order ticket syncs across terminals in real time using lightweight, high-performance web sockets and secure cloud endpoints.',
           'When a server punches an order on an iPad at Table 12, the ticket routes in milliseconds to the kitchen display screen (KDS) and the bar printer, while simultaneously updating the floor manager\'s live sales dashboard.'
         ],
         bulletPoints: [
@@ -493,9 +493,9 @@ export const BLOG_POSTS = [
       },
       {
         id: 'savoryops-cloud-pos-for-modern-dining',
-        heading: 'SavoryOps: High-Speed Cloud POS Built for Real Kitchens',
+        heading: 'WeSoft: High-Speed Cloud POS Built for Real Kitchens',
         paragraphs: [
-          'SavoryOps was engineered from the ground up for high-volume dining as a resilient <a href="/features/cloud-based-system">cloud-based restaurant POS system</a>. Whether you operate a quick-service cafe, a bustling bar, or a multi-location dining franchise, SavoryOps keeps your team synchronized with <a href="/pricing">transparent subscription plans</a>.',
+          'WeSoft was engineered from the ground up for high-volume dining as a resilient <a href="/features/cloud-based-system">cloud-based restaurant POS system</a>. Whether you operate a quick-service cafe, a bustling bar, or a multi-location dining franchise, WeSoft keeps your team synchronized with <a href="/pricing">transparent subscription plans</a>.',
           'Experience the freedom of hardware-agnostic flexibility, instant kitchen dispatch, and live business analytics that empower your restaurant to grow.'
         ]
       }
@@ -525,7 +525,7 @@ export const BLOG_POSTS = [
       { id: 'how-tableside-ordering-transforms-service', text: 'How Tableside Tablets Transform Floor Service' },
       { id: 'instant-kds-order-dispatch', text: 'Instant KDS Dispatch and Modifier Clarity' },
       { id: 'pay-at-table-and-digital-split-bills', text: 'Pay-at-Table and Painless Bill Splitting' },
-      { id: 'empowering-servers-with-savoryops-mobile', text: 'Empowering Servers with SavoryOps Mobile POS' }
+      { id: 'empowering-servers-with-savoryops-mobile', text: 'Empowering Servers with WeSoft Mobile POS' }
     ],
     keyTakeaways: [
       'Stationary terminals create a major floor bottleneck where waitstaff stand in line just to punch in handwritten order pads.',
@@ -543,7 +543,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Every minute a server spends queuing behind a stationary terminal is a minute they are not selling wine, checking on guests, or turning tables. Tableside technology returns staff to hospitality.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -563,7 +563,7 @@ export const BLOG_POSTS = [
         id: 'instant-kds-order-dispatch',
         heading: 'Instant KDS Dispatch and Modifier Clarity',
         paragraphs: [
-          'In busy kitchens, kitchen staff hate illegible handwriting or poorly phrased special instructions. With SavoryOps mobile tableside ordering and <a href="/features/kot-system">smart KOT station routing</a>, every item is formatted with standardized modifier tags (e.g., "NO ONION", "EXTRA CHEESE", "GLUTEN FREE - ALLERGY").',
+          'In busy kitchens, kitchen staff hate illegible handwriting or poorly phrased special instructions. With WeSoft mobile tableside ordering and <a href="/features/kot-system">smart KOT station routing</a>, every item is formatted with standardized modifier tags (e.g., "NO ONION", "EXTRA CHEESE", "GLUTEN FREE - ALLERGY").',
           'The order arrives on the line color-coded by prep station, ensuring that the grill cook and salad chef can begin cooking in synchronized harmony.'
         ]
       },
@@ -577,9 +577,9 @@ export const BLOG_POSTS = [
       },
       {
         id: 'empowering-servers-with-savoryops-mobile',
-        heading: 'Empowering Servers with SavoryOps Mobile POS',
+        heading: 'Empowering Servers with WeSoft Mobile POS',
         paragraphs: [
-          'SavoryOps turns standard Android and iOS tablets into enterprise-grade handheld POS stations with zero proprietary lock-in. Give your floor staff the speed, confidence, and tools of our <a href="/solutions/restaurant-pos-system">cloud restaurant POS system</a> and <a href="/features/pos-system">handheld order terminals</a> to deliver world-class dining experiences that keep customers returning week after week.'
+          'WeSoft turns standard Android and iOS tablets into enterprise-grade handheld POS stations with zero proprietary lock-in. Give your floor staff the speed, confidence, and tools of our <a href="/solutions/restaurant-pos-system">cloud restaurant POS system</a> and <a href="/features/pos-system">handheld order terminals</a> to deliver world-class dining experiences that keep customers returning week after week.'
         ]
       }
     ]
@@ -609,7 +609,7 @@ export const BLOG_POSTS = [
       { id: 'the-bcg-menu-engineering-matrix-explained', text: 'The BCG Menu Engineering Matrix Explained' },
       { id: 'calculating-accurate-dish-contribution-margins', text: 'Calculating Accurate Dish Contribution Margins' },
       { id: 'tactical-menu-redesign-and-item-positioning', text: 'Tactical Menu Redesign and Item Positioning' },
-      { id: 'automated-recipe-costing-with-savoryops', text: 'Real-Time Recipe Cost Tracking with SavoryOps' }
+      { id: 'automated-recipe-costing-with-savoryops', text: 'Real-Time Recipe Cost Tracking with WeSoft' }
     ],
     keyTakeaways: [
       'Gross revenue and popularity are misleading metrics: high-volume dishes with poor contribution margins drain kitchen profits.',
@@ -628,7 +628,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Never confuse sales volume with net profit. You cannot pay payroll with percentages; you pay your bills with contribution dollars left in the bank at the end of the night.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -661,9 +661,9 @@ export const BLOG_POSTS = [
       },
       {
         id: 'automated-recipe-costing-with-savoryops',
-        heading: 'Real-Time Recipe Cost Tracking with SavoryOps',
+        heading: 'Real-Time Recipe Cost Tracking with WeSoft',
         paragraphs: [
-          'SavoryOps eliminates manual menu engineering spreadsheets with our automated <a href="/solutions/restaurant-inventory-management">restaurant inventory management</a> and live recipe costing. By tying purchase orders and supplier invoices directly into recipe cards and POS sales velocity, SavoryOps generates an automated live Menu Matrix report with real-time <a href="/resources/food-cost-percentage-guide">food cost percentage tracking</a>.',
+          'WeSoft eliminates manual menu engineering spreadsheets with our automated <a href="/solutions/restaurant-inventory-management">restaurant inventory management</a> and live recipe costing. By tying purchase orders and supplier invoices directly into recipe cards and POS sales velocity, WeSoft generates an automated live Menu Matrix report with real-time <a href="/resources/food-cost-percentage-guide">food cost percentage tracking</a>.',
           'Spot cost creeping before it bites your bottom line, and make confident pricing adjustments backed by hard data.'
         ]
       }
@@ -693,7 +693,7 @@ export const BLOG_POSTS = [
       { id: 'centralized-menu-and-price-catalog', text: 'One Centralized Menu Master Catalog' },
       { id: 'multi-warehouse-and-inter-branch-transfers', text: 'Multi-Warehouse & Inter-Branch Stock Transfers' },
       { id: 'consolidated-executive-reporting', text: 'Consolidated Executive Dashboards vs Branch Views' },
-      { id: 'scaling-with-savoryops-enterprise', text: 'Scaling Seamlessly with SavoryOps Enterprise' }
+      { id: 'scaling-with-savoryops-enterprise', text: 'Scaling Seamlessly with WeSoft Enterprise' }
     ],
     keyTakeaways: [
       'Managing multiple restaurant branches on siloed POS databases leads to pricing discrepancies, brand inconsistency, and reporting nightmares.',
@@ -711,14 +711,14 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Scalability requires centralization. If opening your fifth branch requires five times more administrative headache, your operational software is holding your brand back.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
         id: 'centralized-menu-and-price-catalog',
         heading: 'One Centralized Menu Master Catalog',
         paragraphs: [
-          'Modern restaurant enterprise management demands a Single Source of Truth (SSOT). With centralized menu architecture in SavoryOps, menus are maintained in a corporate master library. Discover how our <a href="/features/menu-management">menu management tools</a> and <a href="/features/multiple-branches">multi-branch management software</a> allow corporate to push recipe and price updates across 50+ stores in a single click.',
+          'Modern restaurant enterprise management demands a Single Source of Truth (SSOT). With centralized menu architecture in WeSoft, menus are maintained in a corporate master library. Discover how our <a href="/features/menu-management">menu management tools</a> and <a href="/features/multiple-branches">multi-branch management software</a> allow corporate to push recipe and price updates across 50+ stores in a single click.',
           'Headquarters can define global core items (like signature burgers or coffees), while allowing regional pricing tiers to reflect local operational costs (e.g., airport and metropolitan downtown branches versus suburban drive-thru units).'
         ]
       },
@@ -727,7 +727,7 @@ export const BLOG_POSTS = [
         heading: 'Multi-Warehouse & Inter-Branch Stock Transfers',
         paragraphs: [
           'Multi-unit operators frequently leverage a central prep commissary or regional warehouse to purchase ingredients in bulk, prep sauces, and distribute portioned batches to retail branches.',
-          'Without real-time inventory tracking, raw ingredient transfers get lost in paper delivery manifests. SavoryOps provides digital transfer orders: when Commissary dispatches 50 gallons of marinade, the sending inventory is depleted and the receiving branch confirms receipt with digital batch scanning.'
+          'Without real-time inventory tracking, raw ingredient transfers get lost in paper delivery manifests. WeSoft provides digital transfer orders: when Commissary dispatches 50 gallons of marinade, the sending inventory is depleted and the receiving branch confirms receipt with digital batch scanning.'
         ]
       },
       {
@@ -735,14 +735,14 @@ export const BLOG_POSTS = [
         heading: 'Consolidated Executive Dashboards vs Branch Views',
         paragraphs: [
           'Corporate executives need high-level portfolio comparisons: Which branch has the highest labor-to-sales ratio? Which store is suffering from abnormal ingredient waste or void rates?',
-          'Meanwhile, individual store managers require laser focus on their immediate floor: daily sales versus shift targets, table turn times, and 86-lists. SavoryOps delivers role-based dashboards tailored for every stakeholder in the enterprise organization.'
+          'Meanwhile, individual store managers require laser focus on their immediate floor: daily sales versus shift targets, table turn times, and 86-lists. WeSoft delivers role-based dashboards tailored for every stakeholder in the enterprise organization.'
         ]
       },
       {
         id: 'scaling-with-savoryops-enterprise',
-        heading: 'Scaling Seamlessly with SavoryOps Enterprise',
+        heading: 'Scaling Seamlessly with WeSoft Enterprise',
         paragraphs: [
-          'SavoryOps was crafted to scale with your ambition. Whether you are adding your second outlet or onboarding a new franchise partner across state lines, our <a href="/solutions/restaurant-pos-system">enterprise restaurant POS platform</a> provides the operational stability, control, and visibility required for sustainable restaurant growth.'
+          'WeSoft was crafted to scale with your ambition. Whether you are adding your second outlet or onboarding a new franchise partner across state lines, our <a href="/solutions/restaurant-pos-system">enterprise restaurant POS platform</a> provides the operational stability, control, and visibility required for sustainable restaurant growth.'
         ]
       }
     ]
@@ -790,7 +790,7 @@ export const BLOG_POSTS = [
       { id: 'paper-vs-digital-kot', text: '6. Paper KOT vs Digital KOT Systems (Apps & KDS)' },
       { id: 'kot-roles-and-expediter', text: '7. KOT Roles & Responsibilities: Staff to KOT Manager' },
       { id: 'the-void-kot-problem', text: '8. Managing Void KOTs: Stopping Revenue Leakage' },
-      { id: 'savoryops-smart-kot', text: '9. Streamlining Back-of-House with SavoryOps Smart KOT' },
+      { id: 'savoryops-smart-kot', text: '9. Streamlining Back-of-House with WeSoft Smart KOT' },
       { id: 'frequently-asked-questions', text: '10. Frequently Asked Questions (KOT FAQ)' }
     ],
     keyTakeaways: [
@@ -816,7 +816,7 @@ export const BLOG_POSTS = [
         },
         quote: {
           text: 'A well-designed KOT system is not just an order slip; it is the central nervous system coordinating culinary timing between cashier, pass expediter, and prep line.',
-          author: 'Suraj Dholakiya, Founder at SavoryOps'
+          author: 'Suraj Dholakiya, Founder at WeSoft'
         }
       },
       {
@@ -882,7 +882,7 @@ export const BLOG_POSTS = [
           ]
         },
         paragraphsAfterTable: [
-          'With SavoryOps intelligent routing, a waiter punches food and cocktails simultaneously. The system executes split-second routing: the bar receives the drink BOT immediately so guests enjoy refreshments within minutes, while the kitchen receives the KOT paced for course firing.'
+          'With WeSoft intelligent routing, a waiter punches food and cocktails simultaneously. The system executes split-second routing: the bar receives the drink BOT immediately so guests enjoy refreshments within minutes, while the kitchen receives the KOT paced for course firing.'
         ]
       },
       {
@@ -918,14 +918,14 @@ export const BLOG_POSTS = [
         heading: '8. Managing Void KOTs: Preventing Theft & Revenue Leakage in Restaurants',
         paragraphs: [
           'Unmonitored ticket cancellations represent one of the single largest sources of internal theft and shrinkage in restaurants. In traditional or poorly controlled setups, unscrupulous staff can punch an order, allow the kitchen to cook and serve the food, collect cash from the guest, and then delete or void the ticket to pocket the payment.',
-          'SavoryOps stops this revenue leakage with strict <strong>PIN-authorized Void KOT protocols</strong>. Once an order has been transmitted to kitchen printers or KDS screens, removing an item requires manager credentials and mandatory reason logging (e.g., "Guest changed mind", "Kitchen 86 stockout", "Accidental punch"). Every void generates a tamper-proof audit log and immediately recalibrates <a href="/solutions/restaurant-inventory-management">recipe ingredient stock balances</a>.'
+          'WeSoft stops this revenue leakage with strict <strong>PIN-authorized Void KOT protocols</strong>. Once an order has been transmitted to kitchen printers or KDS screens, removing an item requires manager credentials and mandatory reason logging (e.g., "Guest changed mind", "Kitchen 86 stockout", "Accidental punch"). Every void generates a tamper-proof audit log and immediately recalibrates <a href="/solutions/restaurant-inventory-management">recipe ingredient stock balances</a>.'
         ]
       },
       {
         id: 'savoryops-smart-kot',
-        heading: '9. Streamlining Back-of-House with SavoryOps Smart KOT & KDS Software',
+        heading: '9. Streamlining Back-of-House with WeSoft Smart KOT & KDS Software',
         paragraphs: [
-          'SavoryOps was built from the ground up to solve kitchen bottlenecks with an enterprise-grade <a href="/features/kot-system">smart KOT system</a> tailored for single-location eateries, busy bars, and multi-branch restaurant chains alike.',
+          'WeSoft was built from the ground up to solve kitchen bottlenecks with an enterprise-grade <a href="/features/kot-system">smart KOT system</a> tailored for single-location eateries, busy bars, and multi-branch restaurant chains alike.',
           'Enjoy seamless mobile tableside ordering, hybrid printing (simultaneous thermal tickets and interactive KDS screens), split-station KOT/BOT routing, and automated recipe inventory depletion—all backed by our <a href="/pricing">transparent $0 setup pricing</a>.'
         ],
         bulletPoints: [
@@ -966,8 +966,8 @@ export const BLOG_POSTS = [
         answer: 'A KOT manager or kitchen expediter (aboyeur) oversees the kitchen pass. They track ticket preparation times across stations, ensure all items for a table finish at the same time, inspect plate quality and garnishes, and coordinate food runners for fast delivery.'
       },
       {
-        question: 'Can SavoryOps KOT system work on mobile tablets and thermal printers?',
-        answer: 'Yes. SavoryOps supports hybrid workflows. You can route orders to interactive touchscreen Kitchen Display Systems (Android/iPad/Windows) and simultaneous thermal kitchen receipt printers (LAN, Wi-Fi, or Bluetooth) based on your kitchen layout.'
+        question: 'Can WeSoft KOT system work on mobile tablets and thermal printers?',
+        answer: 'Yes. WeSoft supports hybrid workflows. You can route orders to interactive touchscreen Kitchen Display Systems (Android/iPad/Windows) and simultaneous thermal kitchen receipt printers (LAN, Wi-Fi, or Bluetooth) based on your kitchen layout.'
       }
     ]
   },
@@ -984,7 +984,7 @@ export const BLOG_POSTS = [
     publishedDate: 'January 22, 2026',
     author: FOUNDER_AUTHOR,
     featured: false,
-    tags: ['Toast POS Alternative', 'Restaurant POS', 'POS Comparison', 'Square vs Toast', 'Hardware Agnostic POS', 'SavoryOps'],
+    tags: ['Toast POS Alternative', 'Restaurant POS', 'POS Comparison', 'Square vs Toast', 'Hardware Agnostic POS', 'WeSoft'],
     stats: [
       { number: '$0', label: 'Setup fees and proprietary terminal lock-in' },
       { number: '100%', label: 'Freedom to pick your preferred payment gateway' },
@@ -994,13 +994,13 @@ export const BLOG_POSTS = [
       { id: 'why-operators-leave-toast', text: 'Why Restaurant Operators are Leaving Toast POS' },
       { id: 'criteria-for-best-alternatives', text: 'Key Evaluation Criteria: Open Hardware & Transparent Pricing' },
       { id: 'top-alternatives-comparison', text: 'The Top Toast POS Competitors Compared' },
-      { id: 'savoryops-the-independent-choice', text: 'Why SavoryOps is the #1 Hardware-Agnostic Alternative' },
+      { id: 'savoryops-the-independent-choice', text: 'Why WeSoft is the #1 Hardware-Agnostic Alternative' },
       { id: 'making-the-switch', text: 'How to Migrate from Toast with Zero Downtime' }
     ],
     keyTakeaways: [
       'Toast POS locks restaurants into proprietary Android hardware terminals that become electronic waste if you switch vendors.',
       'Toast imposes non-negotiable payment processing rates and charges punitive fee penalties if you attempt to use third-party merchants.',
-      'Modern alternatives like SavoryOps run on open commercial hardware (iPads, Android tablets, Windows PCs) and allow open merchant gateway selection.',
+      'Modern alternatives like WeSoft run on open commercial hardware (iPads, Android tablets, Windows PCs) and allow open merchant gateway selection.',
       'All-in-one platforms include native Kitchen Display Systems (KDS) and recipe inventory tracking without stacking expensive monthly add-on fees.'
     ],
     sections: [
@@ -1013,7 +1013,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "When a POS vendor holds your hardware and payment processor hostage, you are no longer a customer; you are trapped. Independent restaurateurs deserve open technology.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -1032,7 +1032,7 @@ export const BLOG_POSTS = [
         heading: 'The Top Toast POS Competitors Compared',
         paragraphs: [
           'Here is how the top contenders stack up in the modern restaurant SaaS landscape:',
-          'SavoryOps: The most versatile cloud operating system. Hardware-agnostic (iOS, Android, Windows, Mac), 100% payment processor freedom, native KDS, recipe BOM inventory control, and multi-tenant franchise reporting at transparent pricing.',
+          'WeSoft: The most versatile cloud operating system. Hardware-agnostic (iOS, Android, Windows, Mac), 100% payment processor freedom, native KDS, recipe BOM inventory control, and multi-tenant franchise reporting at transparent pricing.',
           'Square for Restaurants: Great for beginner coffee shops, but lacks deep recipe-level inventory depletion, multi-station kitchen display routing, and forces users into Square processing.',
           'TouchBistro: Powerful full-service dining capabilities, but strictly limited to Apple iOS hardware and requires local Mac mini server infrastructure for multi-terminal sync.',
           'Clover: Easy hardware lease packages, but locked to Fiserv processing contracts with complex third-party app store subscription stacking.'
@@ -1040,9 +1040,9 @@ export const BLOG_POSTS = [
       },
       {
         id: 'savoryops-the-independent-choice',
-        heading: 'Why SavoryOps is the #1 Hardware-Agnostic Alternative',
+        heading: 'Why WeSoft is the #1 Hardware-Agnostic Alternative',
         paragraphs: [
-          'SavoryOps was built from the ground up to solve the hardware trap. Our <a href="/solutions/restaurant-pos-system">cloud-based restaurant POS system</a> runs directly inside modern web browsers, tablet apps, and touch PCs with lightning sub-second sync.',
+          'WeSoft was built from the ground up to solve the hardware trap. Our <a href="/solutions/restaurant-pos-system">cloud-based restaurant POS system</a> runs directly inside modern web browsers, tablet apps, and touch PCs with lightning sub-second sync.',
           'Enjoy high-speed touch billing, visual dining room floor plans, contactless QR table ordering, and live <a href="/features/advanced-reports">executive analytics dashboards</a> with zero proprietary hardware commitments.'
         ]
       },
@@ -1050,7 +1050,7 @@ export const BLOG_POSTS = [
         id: 'making-the-switch',
         heading: 'How to Migrate from Toast with Zero Downtime',
         paragraphs: [
-          'Migrating from Toast to SavoryOps takes less than 24 hours. Export your menu CSV, import modifier groups using our automated builder, connect your existing ESC/POS thermal printers, and start running service immediately on any tablet. Check our <a href="/pricing">transparent subscription plans</a> to calculate your exact monthly savings.'
+          'Migrating from Toast to WeSoft takes less than 24 hours. Export your menu CSV, import modifier groups using our automated builder, connect your existing ESC/POS thermal printers, and start running service immediately on any tablet. Check our <a href="/pricing">transparent subscription plans</a> to calculate your exact monthly savings.'
         ]
       }
     ]
@@ -1079,7 +1079,7 @@ export const BLOG_POSTS = [
       { id: 'period-food-cost-formula', text: 'The Fundamental Period Food Cost Formula (COGS)' },
       { id: 'plate-cost-calculation', text: 'Dish-Level Recipe Costing: The Plate Cost Formula' },
       { id: 'industry-benchmarks-by-concept', text: 'Food Cost Benchmarks by Restaurant Concept' },
-      { id: 'interactive-calculator-and-automation', text: 'Automating Food Cost Control with SavoryOps' }
+      { id: 'interactive-calculator-and-automation', text: 'Automating Food Cost Control with WeSoft' }
     ],
     keyTakeaways: [
       'Cost of Goods Sold (COGS) equals Beginning Inventory + Purchases minus Ending Inventory.',
@@ -1097,7 +1097,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "You do not build wealth in restaurants by selling more burgers at a loss; you build wealth by mastering the penny-level margin of every ingredient that crosses your cook line.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -1136,10 +1136,10 @@ export const BLOG_POSTS = [
       },
       {
         id: 'interactive-calculator-and-automation',
-        heading: 'Automating Food Cost Control with SavoryOps',
+        heading: 'Automating Food Cost Control with WeSoft',
         paragraphs: [
           'Manually tracking ingredient invoices and spreadsheet counts is exhausting and error-prone. Use our free <a href="/resources/food-cost-percentage-guide">interactive food cost calculator guide</a> to test your dishes instantly.',
-          'With SavoryOps automated Bill of Materials (BOM) inventory, every sold burger or cocktail automatically deducts grams of cheese, milliliters of liquor, and buns from live stock. Receive low-stock reorder alerts, track actual vs theoretical variance, and preserve your restaurant margins effortlessly.'
+          'With WeSoft automated Bill of Materials (BOM) inventory, every sold burger or cocktail automatically deducts grams of cheese, milliliters of liquor, and buns from live stock. Receive low-stock reorder alerts, track actual vs theoretical variance, and preserve your restaurant margins effortlessly.'
         ]
       }
     ]
@@ -1168,7 +1168,7 @@ export const BLOG_POSTS = [
       { id: 'fifo-and-walk-in-organization', text: 'FIFO, Labeling & Walk-In Organization Best Practices' },
       { id: 'calculating-par-levels', text: 'How to Calculate Accurate Pars & Safety Stock' },
       { id: 'theoretical-vs-actual-variance', text: 'Theoretical vs Actual (AvT) Variance Audits' },
-      { id: 'automating-inventory-savoryops', text: 'Perpetual Inventory Tracking with SavoryOps' }
+      { id: 'automating-inventory-savoryops', text: 'Perpetual Inventory Tracking with WeSoft' }
     ],
     keyTakeaways: [
       'Uncontrolled inventory leaks cash through three channels: food spoilage, uncalibrated portioning, and unaccounted shrinkage.',
@@ -1186,7 +1186,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: "Treat your walk-in cooler with the same security and precision you treat your cash register. Dollars of ribeye and cases of olive oil are cash sitting on refrigerated shelves.",
-          author: "Suraj Dholakiya, Founder at SavoryOps"
+          author: "Suraj Dholakiya, Founder at WeSoft"
         }
       },
       {
@@ -1221,10 +1221,10 @@ export const BLOG_POSTS = [
       },
       {
         id: 'automating-inventory-savoryops',
-        heading: 'Perpetual Inventory Tracking with SavoryOps',
+        heading: 'Perpetual Inventory Tracking with WeSoft',
         paragraphs: [
-          'SavoryOps transforms inventory management from an exhausting chore into an automated profit machine with our dedicated <a href="/solutions/restaurant-inventory-management">restaurant inventory management system</a>. Every dish rung up on our <a href="/solutions/restaurant-pos-system">cloud restaurant POS</a> deducts ingredients in real time.',
-          'Generate instant vendor purchase orders with one click, manage inter-branch transfers between locations, and audit food waste logs from your smartphone. Discover why top restaurateurs switch to SavoryOps with our <a href="/pricing">transparent subscription plans</a>.'
+          'WeSoft transforms inventory management from an exhausting chore into an automated profit machine with our dedicated <a href="/solutions/restaurant-inventory-management">restaurant inventory management system</a>. Every dish rung up on our <a href="/solutions/restaurant-pos-system">cloud restaurant POS</a> deducts ingredients in real time.',
+          'Generate instant vendor purchase orders with one click, manage inter-branch transfers between locations, and audit food waste logs from your smartphone. Discover why top restaurateurs switch to WeSoft with our <a href="/pricing">transparent subscription plans</a>.'
         ]
       }
     ]
@@ -1254,7 +1254,7 @@ export const BLOG_POSTS = [
     stats: [
       { number: '3-5%', label: 'Average restaurant revenue lost annually to internal theft' },
       { number: '92%', label: 'Reduction in unauthorized comps using manager PIN overrides' },
-      { number: '100%', label: 'Audit traceability on every cancelled dish in SavoryOps' }
+      { number: '100%', label: 'Audit traceability on every cancelled dish in WeSoft' }
     ],
     tableOfContents: [
       { id: 'the-hidden-drain-restaurant-theft', text: '1. The Hidden Drain: Why Restaurant Owners Lose 3-5% to Theft' },
@@ -1262,14 +1262,14 @@ export const BLOG_POSTS = [
       { id: 'how-smart-pos-permissions-stop-theft', text: '3. Role-Based Permissions & PIN-Protected Manager Overrides' },
       { id: 'blind-cash-drops-and-drawer-reconciliation', text: '4. Blind Cash Drawer Drops & Shift Reconciliation' },
       { id: 'automated-inventory-void-reconciliation', text: '5. Automated Inventory Waste Recalibration on Voids' },
-      { id: 'loss-prevention-with-savoryops-security', text: '6. Bulletproof Restaurant Security with SavoryOps' },
+      { id: 'loss-prevention-with-savoryops-security', text: '6. Bulletproof Restaurant Security with WeSoft' },
       { id: 'theft-prevention-faq', text: '7. Frequently Asked Questions (FAQ)' }
     ],
     keyTakeaways: [
       '<strong>The True Cost of Theft:</strong> Industry research reveals employee theft accounts for up to 75% of all restaurant inventory shrinkage, quietly draining 3% to 5% of gross sales before owners even notice.',
       '<strong>Common Schemes:</strong> Post-settlement bill voids, unrecorded cash drinks ("sweethearting"), and unauthorized staff discounts are virtually undetectable without immutable digital audit trails.',
       '<strong>Blind Balancing:</strong> Blind cash drawer reconciliation forces cashiers to count physical currency without seeing the POS expected total, eliminating skimming before the count is finalized.',
-      '<strong>Two-Way Inventory Sync:</strong> In SavoryOps, whenever a kitchen item is cancelled, the manager must tag it as kitchen waste or cashier mistake, immediately adjusting live stock without hidden inventory gaps.'
+      '<strong>Two-Way Inventory Sync:</strong> In WeSoft, whenever a kitchen item is cancelled, the manager must tag it as kitchen waste or cashier mistake, immediately adjusting live stock without hidden inventory gaps.'
     ],
     sections: [
       {
@@ -1287,7 +1287,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: 'Trust is essential in hospitality, but operational systems cannot run on blind faith alone. Verifiable, immutable digital POS audit logs protect your honest employees and safeguard your hard-earned restaurant margins.',
-          author: 'Suraj Dholakiya, Founder at SavoryOps'
+          author: 'Suraj Dholakiya, Founder at WeSoft'
         }
       },
       {
@@ -1303,7 +1303,7 @@ export const BLOG_POSTS = [
           '<strong>Rogue Discounts and Comps:</strong> Staff apply 20% to 50% "VIP", "Manager Discretion", or "Spill" discounts to cash transactions and pocket the discounted variance.'
         ],
         table: {
-          headers: ['Theft Scheme', 'Traditional POS Vulnerability', 'SavoryOps Security Solution'],
+          headers: ['Theft Scheme', 'Traditional POS Vulnerability', 'WeSoft Security Solution'],
           rows: [
             ['Post-Settlement Void', 'Any cashier can cancel items after kitchen print', 'Strict Manager PIN required; triggers instant smartphone alert to owner'],
             ['Sweethearting', 'Items given away without kitchen tickets', 'Integrated KDS requires digital ticket before line cooks fire orders'],
@@ -1317,7 +1317,7 @@ export const BLOG_POSTS = [
         heading: '3. Role-Based Permissions & PIN-Protected Manager Overrides',
         paragraphs: [
           'The first line of defense is strict role segregation. In many casual eateries, every employee shares an admin login or a default PIN like "1234" to speed up operations. This completely destroys individual accountability.',
-          'With <a href="/solutions/restaurant-pos-system">SavoryOps restaurant POS software</a>, every team member has their own unique 4-digit PIN or NFC swipe badge. Permissions are customized by role (Cashier, Server, Bartender, Shift Supervisor, General Manager, Store Owner).',
+          'With <a href="/solutions/restaurant-pos-system">WeSoft restaurant POS software</a>, every team member has their own unique 4-digit PIN or NFC swipe badge. Permissions are customized by role (Cashier, Server, Bartender, Shift Supervisor, General Manager, Store Owner).',
           'Whenever an action carries financial risk—such as voiding an item that has already been dispatched to the kitchen, applying a custom discount greater than 10%, or reopening a settled ticket—the system demands a manager PIN override. Furthermore, every override is logged with a mandatory reason code (e.g., "Guest Changed Mind", "Kitchen Mistake", "Burnt Food") and timestamped for executive review.'
         ]
       },
@@ -1326,8 +1326,8 @@ export const BLOG_POSTS = [
         heading: '4. Blind Cash Drawer Drops & Shift Reconciliation',
         paragraphs: [
           'Traditional cash closing is notoriously vulnerable: when a cashier closes their shift, the POS screen displays: <em>"Expected Cash in Drawer: $642.50"</em>. If the cashier actually has $672.50 in the drawer, they can easily pocket the $30 excess without creating a recorded variance.',
-          'SavoryOps enforces <strong>Blind Cash Drawer Balancing</strong>. At shift handover or end-of-day closing, the cashier must count bills and coins and enter the exact physical breakdown without seeing the system expectation. Only after the cashier submits the blind count does SavoryOps generate the variance report for the general manager and owner.',
-          'If a discrepancy exceeds a pre-set threshold (such as ±$5.00), SavoryOps flags the shift and requires dual manager sign-off, ensuring patterns of drawer skimming are detected immediately.'
+          'WeSoft enforces <strong>Blind Cash Drawer Balancing</strong>. At shift handover or end-of-day closing, the cashier must count bills and coins and enter the exact physical breakdown without seeing the system expectation. Only after the cashier submits the blind count does WeSoft generate the variance report for the general manager and owner.',
+          'If a discrepancy exceeds a pre-set threshold (such as ±$5.00), WeSoft flags the shift and requires dual manager sign-off, ensuring patterns of drawer skimming are detected immediately.'
         ]
       },
       {
@@ -1335,23 +1335,23 @@ export const BLOG_POSTS = [
         heading: '5. Automated Inventory Waste Recalibration on Voids',
         paragraphs: [
           'In poorly integrated restaurants, inventory and POS operate as disconnected silos. If a cook prepares a $45 dry-aged steak that is later voided because the waiter punched the wrong table number, the dish disappears from the sales report, but the walk-in inventory count becomes mysteriously short.',
-          'In SavoryOps, POS actions are directly connected to our <a href="/solutions/restaurant-inventory-management">restaurant inventory management system</a>. When a manager authorizes a void on a prepared dish, the system automatically prompts: <em>"Was this food already prepared?"</em>',
+          'In WeSoft, POS actions are directly connected to our <a href="/solutions/restaurant-inventory-management">restaurant inventory management system</a>. When a manager authorizes a void on a prepared dish, the system automatically prompts: <em>"Was this food already prepared?"</em>',
           'If yes, the system automatically logs the recipe ingredients into the digital Food Waste Register and updates food cost percentages. If no (the order was cancelled before prep began), the ingredient stock is restored. This eliminates unaccounted inventory shrinkage and holds front-of-house and back-of-house accountable.'
         ]
       },
       {
         id: 'loss-prevention-with-savoryops-security',
-        heading: '6. Bulletproof Restaurant Security with SavoryOps',
+        heading: '6. Bulletproof Restaurant Security with WeSoft',
         paragraphs: [
-          'Protecting your restaurant from internal shrinkage doesn’t mean creating a culture of distrust; it means giving your team crystal-clear operational boundaries and empowering managers with modern tools. Explore how SavoryOps combines secure <a href="/features/pos-system">cloud POS software</a>, real-time audit logs, and <a href="/features/advanced-reports">financial loss prevention reports</a> to keep your margins safe.',
+          'Protecting your restaurant from internal shrinkage doesn’t mean creating a culture of distrust; it means giving your team crystal-clear operational boundaries and empowering managers with modern tools. Explore how WeSoft combines secure <a href="/features/pos-system">cloud POS software</a>, real-time audit logs, and <a href="/features/advanced-reports">financial loss prevention reports</a> to keep your margins safe.',
           'Sign up today for our <a href="/pricing">transparent subscription plans</a> and take complete control of your restaurant’s profitability.'
         ]
       }
     ],
     faqs: [
       {
-        question: 'How does SavoryOps alert owners when an unusual void occurs?',
-        answer: 'SavoryOps features real-time mobile push notifications. If a ticket exceeding a customizable dollar amount (e.g., $50) is voided after kitchen printing, or if a cashier records three consecutive discounts, the owner and general manager receive an instant alert on their smartphone with the staff name, table number, and reason code.'
+        question: 'How does WeSoft alert owners when an unusual void occurs?',
+        answer: 'WeSoft features real-time mobile push notifications. If a ticket exceeding a customizable dollar amount (e.g., $50) is voided after kitchen printing, or if a cashier records three consecutive discounts, the owner and general manager receive an instant alert on their smartphone with the staff name, table number, and reason code.'
       },
       {
         question: 'What is Blind Cash Reconciliation and why is it superior?',
@@ -1359,7 +1359,7 @@ export const BLOG_POSTS = [
       },
       {
         question: 'Can managers set different discount limits for different staff roles?',
-        answer: 'Yes. With SavoryOps granular role-based permissions, you can allow servers to apply up to a 10% customer recovery discount, while requiring manager PIN approval for anything higher, and restricting comps or 100% voids strictly to general managers.'
+        answer: 'Yes. With WeSoft granular role-based permissions, you can allow servers to apply up to a 10% customer recovery discount, while requiring manager PIN approval for anything higher, and restricting comps or 100% voids strictly to general managers.'
       }
     ]
   },
@@ -1368,7 +1368,7 @@ export const BLOG_POSTS = [
     slug: 'speed-up-peak-hour-table-turnover-restaurant-pos',
     title: 'How to Eliminate Peak-Hour Dining Bottlenecks and Double Table Turns',
     subtitle: 'Cut average guest dining cycle from 75 minutes to 48 minutes using handheld waiter tablets, instant KDS station routing, and split-second tableside checkout.',
-    excerpt: 'When Friday night dinner rush hits, slow order punching, lost paper tickets, and delayed payment processing create disastrous dining room bottlenecks. Learn how SavoryOps speeds table turns without making guests feel rushed.',
+    excerpt: 'When Friday night dinner rush hits, slow order punching, lost paper tickets, and delayed payment processing create disastrous dining room bottlenecks. Learn how WeSoft speeds table turns without making guests feel rushed.',
     coverImage: '/blogs/peak-hour-table-turnover.jpg',
     category: 'Kitchen Operations',
     categoryColor: '#3B82F6',
@@ -1396,13 +1396,13 @@ export const BLOG_POSTS = [
       { id: 'tableside-handheld-ordering-speed', text: '3. Handheld Tableside Tablets: Instant Kitchen & Bar Dispatch' },
       { id: 'visual-table-status-floor-pacing', text: '4. Visual Floor Maps & Real-Time Dining Stage Tracking' },
       { id: 'contactless-pay-at-table-and-bill-splitting', text: '5. 45-Second Pay-at-Table & Frictionless Bill Splitting' },
-      { id: 'accelerating-table-turns-savoryops', text: '6. Double Your Table Turns with SavoryOps' },
+      { id: 'accelerating-table-turns-savoryops', text: '6. Double Your Table Turns with WeSoft' },
       { id: 'table-turnover-faq', text: '7. Frequently Asked Questions (FAQ)' }
     ],
     keyTakeaways: [
       '<strong>The Capacity Ceiling:</strong> A 60-seat restaurant turning tables twice on a Friday evening serves 120 guests. Accelerating table turns by just 18 minutes unlocks a third seating turn, adding 40+ paying covers without adding square footage.',
       '<strong>Terminal Bottlenecks:</strong> Waiting in line behind a stationary POS terminal wastes 8 to 12 minutes per server shift. Handheld tablets send drink and appetizer orders before the server even steps away from the table.',
-      '<strong>Color-Coded Floor Maps:</strong> Visual floor plans in SavoryOps highlight tables sitting too long on appetizers or waiting for the check, allowing floor managers to pace service proactively.',
+      '<strong>Color-Coded Floor Maps:</strong> Visual floor plans in WeSoft highlight tables sitting too long on appetizers or waiting for the check, allowing floor managers to pace service proactively.',
       '<strong>Rapid Checkout:</strong> Pay-at-table tablets and QR code bill splitting reduce the 4-step payment dance from 12 minutes down to 45 seconds, improving guest satisfaction and lifting tips.'
     ],
     sections: [
@@ -1416,7 +1416,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: 'Faster table turnover is not about rushing your patrons; it is about eliminating operational dead time—the 10 minutes spent waiting for orders to reach the kitchen and the 12 minutes spent waiting for the bill.',
-          author: 'Suraj Dholakiya, Founder at SavoryOps'
+          author: 'Suraj Dholakiya, Founder at WeSoft'
         }
       },
       {
@@ -1430,7 +1430,7 @@ export const BLOG_POSTS = [
           '4. The paper ticket prints in the kitchen, but grease smudges or illegible handwriting result in modifiers being missed ("NO MUSHROOMS" ignored), causing dishes to be sent back and re-fired.'
         ],
         table: {
-          headers: ['Dining Stage', 'Traditional Legacy Workflow', 'SavoryOps Handheld POS Workflow'],
+          headers: ['Dining Stage', 'Traditional Legacy Workflow', 'WeSoft Handheld POS Workflow'],
           rows: [
             ['Drink / Appetizer Order', 'Server writes on pad, queues at terminal (8-12 min)', 'Tapped on tablet tableside; bar prints in 3 seconds (2-3 min)'],
             ['Kitchen Ticket Dispatch', 'Batched orders cause sudden kitchen ticket spikes', 'Paced itemized routing to dedicated KDS cook stations in real time'],
@@ -1444,7 +1444,7 @@ export const BLOG_POSTS = [
         id: 'tableside-handheld-ordering-speed',
         heading: '3. Handheld Tableside Tablets: Instant Kitchen & Bar Dispatch',
         paragraphs: [
-          'SavoryOps transforms this broken workflow with lightweight handheld ordering tablets. When a waiter greets Table 6, they tap drink orders directly into the handheld device.',
+          'WeSoft transforms this broken workflow with lightweight handheld ordering tablets. When a waiter greets Table 6, they tap drink orders directly into the handheld device.',
           'The moment the waiter confirms the beverage selection, the dispense bar printer fires automatically. While the waiter is still explaining the daily specials and taking dinner orders, the bartender has already poured the drinks and the food runner is delivering them to the table. This instant gratification wows guests and sets an energetic, attentive service tone.'
         ],
         bulletPoints: [
@@ -1457,7 +1457,7 @@ export const BLOG_POSTS = [
         id: 'visual-table-status-floor-pacing',
         heading: '4. Visual Floor Maps & Real-Time Dining Stage Tracking',
         paragraphs: [
-          'In a bustling restaurant, hosts and managers need an eagle-eye view of floor dynamics. SavoryOps features an interactive <a href="/features/floor-plan-management">digital floor plan management system</a> with live color-coded status badges:',
+          'In a bustling restaurant, hosts and managers need an eagle-eye view of floor dynamics. WeSoft features an interactive <a href="/features/floor-plan-management">digital floor plan management system</a> with live color-coded status badges:',
           '• Green: Seated, ordering in progress.<br/>• Blue: Kitchen tickets fired, appetizers served.<br/>• Orange: Entrees served, table in main dining course.<br/>• Purple: Bill presented, awaiting payment.<br/>• Red: Table duration exceeded 75 minutes (requires manager check-in).',
           'With this visibility, the host knows Table 12 will be ready in 4 minutes because the guests are already tapping their card on the handheld terminal, allowing them to seat waiting parties with surgical accuracy.'
         ]
@@ -1467,14 +1467,14 @@ export const BLOG_POSTS = [
         heading: '5. 45-Second Pay-at-Table & Frictionless Bill Splitting',
         paragraphs: [
           'Nothing ruins a memorable meal like waiting 15 minutes for the bill at the end of the night. With parties of six or eight friends, the traditional nightmare of split bills—calculating who had the Pinot Noir and who had the Caesar salad—often grinds service to a halt.',
-          'SavoryOps features <strong>Tableside Bill Splitting</strong>. With two taps, servers can split checks by seat, divide bills equally across 4 cards, or let diners scan a unique on-table QR code to pay their portion directly from Apple Pay or Google Pay. The bill is settled in 45 seconds, the receipt is emailed or SMS-texted, and the table is immediately freed for the next reservation.'
+          'WeSoft features <strong>Tableside Bill Splitting</strong>. With two taps, servers can split checks by seat, divide bills equally across 4 cards, or let diners scan a unique on-table QR code to pay their portion directly from Apple Pay or Google Pay. The bill is settled in 45 seconds, the receipt is emailed or SMS-texted, and the table is immediately freed for the next reservation.'
         ]
       },
       {
         id: 'accelerating-table-turns-savoryops',
-        heading: '6. Double Your Table Turns with SavoryOps',
+        heading: '6. Double Your Table Turns with WeSoft',
         paragraphs: [
-          'By eliminating ordering delays, kitchen communication gaps, and checkout bottlenecks, SavoryOps helps high-volume restaurants turn an extra 1.5 to 2 table turns every Friday and Saturday night. That translates directly into tens of thousands of dollars in incremental high-margin revenue.',
+          'By eliminating ordering delays, kitchen communication gaps, and checkout bottlenecks, WeSoft helps high-volume restaurants turn an extra 1.5 to 2 table turns every Friday and Saturday night. That translates directly into tens of thousands of dollars in incremental high-margin revenue.',
           'Explore our complete <a href="/features/kitchen-display-system">kitchen display systems</a>, <a href="/features/kot-system">smart digital KOT routing</a>, and <a href="/pricing">transparent subscription packages</a> to modernize your dining room today.'
         ]
       }
@@ -1485,12 +1485,12 @@ export const BLOG_POSTS = [
         answer: 'Not at all. In fact, guest satisfaction scores consistently rise because you are eliminating frustrating dead time—such as waiting for drinks to arrive, waiting for food after ordering, or waiting 15 minutes for a server to process a credit card. Diners enjoy smooth, prompt service and leave feeling pampered.'
       },
       {
-        question: 'Do we need expensive proprietary handheld devices for SavoryOps?',
-        answer: 'No. SavoryOps is completely hardware-agnostic and runs smoothly on standard off-the-shelf Apple iPads, iPad Minis, or affordable Android tablets, saving you thousands of dollars compared to legacy POS hardware.'
+        question: 'Do we need expensive proprietary handheld devices for WeSoft?',
+        answer: 'No. WeSoft is completely hardware-agnostic and runs smoothly on standard off-the-shelf Apple iPads, iPad Minis, or affordable Android tablets, saving you thousands of dollars compared to legacy POS hardware.'
       },
       {
         question: 'Can guests split bills themselves using QR codes?',
-        answer: 'Yes. With SavoryOps on-table QR ordering and payment, diners can scan the code on their table, see the live order items, select their specific dishes to pay, or split the total evenly with their friends in seconds.'
+        answer: 'Yes. With WeSoft on-table QR ordering and payment, diners can scan the code on their table, see the live order items, select their specific dishes to pay, or split the total evenly with their friends in seconds.'
       }
     ]
   },
@@ -1527,7 +1527,7 @@ export const BLOG_POSTS = [
       { id: 'inter-branch-transfers-commissary', text: '3. Inter-Branch Stock Transfers & Central Commissary Tracking' },
       { id: 'consolidated-live-pl-reporting', text: '4. Live Consolidated P&L Dashboards vs Branch-Specific Views' },
       { id: 'automated-owner-exception-alerts', text: '5. Real-Time Mobile Exception Alerts for Owners' },
-      { id: 'scaling-chains-with-savoryops-enterprise', text: '6. Build a Scalable Multi-Branch Empire with SavoryOps' },
+      { id: 'scaling-chains-with-savoryops-enterprise', text: '6. Build a Scalable Multi-Branch Empire with WeSoft' },
       { id: 'multi-branch-faq', text: '7. Frequently Asked Questions (FAQ)' }
     ],
     keyTakeaways: [
@@ -1552,7 +1552,7 @@ export const BLOG_POSTS = [
         ],
         quote: {
           text: 'Scalability without centralized operational visibility is an illusion. You cannot grow a multi-branch restaurant brand if every new store multiplies your administrative chaos. Enterprise software must bring clarity to chaos.',
-          author: 'Suraj Dholakiya, Founder at SavoryOps'
+          author: 'Suraj Dholakiya, Founder at WeSoft'
         }
       },
       {
@@ -1560,7 +1560,7 @@ export const BLOG_POSTS = [
         heading: '2. 1-Click Central Menu & Regional Pricing Tier Management',
         paragraphs: [
           'In traditional multi-unit setups, updating a menu or adjusting prices to counter wholesale food inflation is an administrative nightmare. Corporate headquarters must log into 8 different POS databases or send PDF instructions to store managers who may take days to implement updates.',
-          'With SavoryOps <a href="/features/multiple-branches">multi-branch restaurant management</a>, corporate manages a single master recipe and item library. With one click, executive chefs and directors can deploy menu changes globally across all outlets, or apply regional pricing tiers (e.g. Tier 1 for downtown flagship outlets, Tier 2 for suburban drive-thrus).'
+          'With WeSoft <a href="/features/multiple-branches">multi-branch restaurant management</a>, corporate manages a single master recipe and item library. With one click, executive chefs and directors can deploy menu changes globally across all outlets, or apply regional pricing tiers (e.g. Tier 1 for downtown flagship outlets, Tier 2 for suburban drive-thrus).'
         ],
         bulletPoints: [
           '<strong>Universal Recipe Standards:</strong> Plate presentation photos, exact ingredient portion grams, and allergen warnings are synced to kitchen display terminals across every branch.',
@@ -1573,7 +1573,7 @@ export const BLOG_POSTS = [
         heading: '3. Inter-Branch Stock Transfers & Central Commissary Tracking',
         paragraphs: [
           'Many successful restaurant groups establish a central commissary kitchen or central warehouse to batch-prep sauces, cut raw proteins, and leverage bulk supplier discounts. However, dispatching prep items to retail stores frequently leads to phantom inventory discrepancies.',
-          'SavoryOps includes native <strong>Inter-Branch Inventory Transfers</strong>. When the central commissary ships 50 gallons of signature pasta sauce to Branch 3, the inventory automatically deducts from the central warehouse and enters an "In-Transit" status. When the receiving manager at Branch 3 inspects and clicks "Confirm Delivery", the stock is credited to their local store inventory with zero manual data entry.',
+          'WeSoft includes native <strong>Inter-Branch Inventory Transfers</strong>. When the central commissary ships 50 gallons of signature pasta sauce to Branch 3, the inventory automatically deducts from the central warehouse and enters an "In-Transit" status. When the receiving manager at Branch 3 inspects and clicks "Confirm Delivery", the stock is credited to their local store inventory with zero manual data entry.',
           'Any transfer discrepancy (e.g., 48 gallons received instead of 50) triggers an immediate investigation log, eliminating mystery stock disappearances.'
         ]
       },
@@ -1581,7 +1581,7 @@ export const BLOG_POSTS = [
         id: 'consolidated-live-pl-reporting',
         heading: '4. Live Consolidated P&L Dashboards vs Branch-Specific Views',
         paragraphs: [
-          'As a chain founder or enterprise franchisee, you shouldn’t have to wait 20 days for your CPA to produce monthly financial statements. SavoryOps provides live, real-time <a href="/features/advanced-reports">consolidated financial dashboards</a>:',
+          'As a chain founder or enterprise franchisee, you shouldn’t have to wait 20 days for your CPA to produce monthly financial statements. WeSoft provides live, real-time <a href="/features/advanced-reports">consolidated financial dashboards</a>:',
           'Compare performance metrics side-by-side across all branches in real time:'
         ],
         table: {
@@ -1602,32 +1602,32 @@ export const BLOG_POSTS = [
         id: 'automated-owner-exception-alerts',
         heading: '5. Real-Time Mobile Exception Alerts for Owners',
         paragraphs: [
-          'You cannot monitor every terminal in 10 different restaurants 24 hours a day. That is why SavoryOps uses intelligent <strong>Exception-Based Alerting</strong>.',
-          'Instead of overwhelming you with routine data, SavoryOps delivers high-priority alerts to your smartphone only when unusual thresholds are breached at any branch: a sudden void spike exceeding $100, a chef logging abnormal protein waste, a cashier drawer closing with a negative variance, or overtime labor climbing past budget.',
+          'You cannot monitor every terminal in 10 different restaurants 24 hours a day. That is why WeSoft uses intelligent <strong>Exception-Based Alerting</strong>.',
+          'Instead of overwhelming you with routine data, WeSoft delivers high-priority alerts to your smartphone only when unusual thresholds are breached at any branch: a sudden void spike exceeding $100, a chef logging abnormal protein waste, a cashier drawer closing with a negative variance, or overtime labor climbing past budget.',
           'You stay in total command of your enterprise whether you are visiting suppliers, working from headquarters, or traveling overseas.'
         ]
       },
       {
         id: 'scaling-chains-with-savoryops-enterprise',
-        heading: '6. Build a Scalable Multi-Branch Empire with SavoryOps',
+        heading: '6. Build a Scalable Multi-Branch Empire with WeSoft',
         paragraphs: [
-          'SavoryOps was engineered from day one on a multi-tenant cloud architecture designed to grow with your vision. Whether you are operating two busy bistros or scaling a 50-unit franchise network, our <a href="/features/cloud-based-system">cloud-based restaurant POS system</a>, <a href="/features/finance-management">integrated finance tools</a>, and multi-location controls provide the rock-solid foundation your business needs.',
+          'WeSoft was engineered from day one on a multi-tenant cloud architecture designed to grow with your vision. Whether you are operating two busy bistros or scaling a 50-unit franchise network, our <a href="/features/cloud-based-system">cloud-based restaurant POS system</a>, <a href="/features/finance-management">integrated finance tools</a>, and multi-location controls provide the rock-solid foundation your business needs.',
           'Check out our <a href="/pricing">transparent multi-branch pricing plans</a> and start your free trial today.'
         ]
       }
     ],
     faqs: [
       {
-        question: 'Can different branches have different prices for the same menu items in SavoryOps?',
-        answer: 'Yes. SavoryOps supports regional pricing tiers. You can maintain a single global recipe master while setting different selling prices for high-rent airport or downtown locations versus suburban outlets.'
+        question: 'Can different branches have different prices for the same menu items in WeSoft?',
+        answer: 'Yes. WeSoft supports regional pricing tiers. You can maintain a single global recipe master while setting different selling prices for high-rent airport or downtown locations versus suburban outlets.'
       },
       {
         question: 'How do inter-branch stock transfers prevent inventory shrinkage?',
-        answer: 'When ingredients or prepped batches move between stores or from a central commissary, SavoryOps tracks the transfer digitally with dispatch logs and receipt verification. If 10 cases of beef are sent and only 9 cases arrive, the system logs an automatic variance alert.'
+        answer: 'When ingredients or prepped batches move between stores or from a central commissary, WeSoft tracks the transfer digitally with dispatch logs and receipt verification. If 10 cases of beef are sent and only 9 cases arrive, the system logs an automatic variance alert.'
       },
       {
         question: 'Can branch managers see the sales and profit data of other branches?',
-        answer: 'No. SavoryOps features granular role-based permissions. Store managers only see their own store’s shift reports, labor, and inventory, while multi-unit directors and company owners have access to consolidated multi-branch views and comparative benchmarking.'
+        answer: 'No. WeSoft features granular role-based permissions. Store managers only see their own store’s shift reports, labor, and inventory, while multi-unit directors and company owners have access to consolidated multi-branch views and comparative benchmarking.'
       }
     ]
   }

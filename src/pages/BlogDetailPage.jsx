@@ -133,7 +133,7 @@ const BlogDetailPage = () => {
   return (
     <div className="blog-detail-container">
       <SEOHead
-        title={`${post.title} | ${softwareName || 'SavoryOps'} Blog`}
+        title={`${post.title} | ${softwareName || 'WeSoft'} Blog`}
         description={post.excerpt}
         keywords={post.tags}
         primaryKeyword={post.primaryKeyword || post.title}
@@ -289,7 +289,7 @@ const BlogDetailPage = () => {
               <RocketLaunchIcon sx={{ fontSize: 28, color: 'var(--primary-color, #059669)', mb: 1 }} />
               <h4>Modernize Your Restaurant</h4>
               <p>
-                Eliminate order chaos, track ingredient costs in real-time, and run multi-branch operations seamlessly with {softwareName || 'SavoryOps'}.
+                Eliminate order chaos, track ingredient costs in real-time, and run multi-branch operations seamlessly with {softwareName || 'WeSoft'}.
               </p>
               <Button
                 component={Link}
@@ -447,11 +447,11 @@ const BlogDetailPage = () => {
                   <h4>About {post.author.name}</h4>
                   <span className="bio-founder-tag">
                     <VerifiedIcon sx={{ fontSize: 14, mr: 0.4 }} />
-                    Founder at SavoryOps
+                    Founder at WeSoft
                   </span>
                 </div>
                 <p>
-                  {post.author.bio || 'Founder and architect of SavoryOps. Dedicated to empowering restaurateurs and multi-branch operators with modern cloud technology, automated inventory controls, and intelligent kitchen workflows.'}
+                  {post.author.bio || 'Founder and architect of WeSoft. Dedicated to empowering restaurateurs and multi-branch operators with modern cloud technology, automated inventory controls, and intelligent kitchen workflows.'}
                 </p>
                 <Box sx={{ mt: 1.5 }}>
                   <a

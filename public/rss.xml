@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>SavoryOps - Product Updates &amp; Releases</title>
+    <title>WeSoft - Product Updates &amp; Releases</title>
     <link>https://website.savoryops.com/</link>
-    <description>Latest product releases, feature updates, and improvements from SavoryOps Restaurant Management System SaaS.</description>
+    <description>Latest product releases, feature updates, and improvements from WeSoft Restaurant Management System SaaS.</description>
     <language>en-us</language>
     <lastBuildDate>Fri, 25 Sep 2026 10:00:00 GMT</lastBuildDate>
     <atom:link href="https://website.savoryops.com/rss.xml" rel="self" type="application/rss+xml" />
@@ -41,11 +41,11 @@
     </item>
 
     <item>
-      <title>SavoryOps Cloud POS &amp; Real-Time Kitchen Display System (KDS) Released</title>
+      <title>WeSoft Cloud POS &amp; Real-Time Kitchen Display System (KDS) Released</title>
       <link>https://website.savoryops.com/upcoming-features</link>
       <guid isPermaLink="true">https://website.savoryops.com/upcoming-features#kds-pos-release</guid>
       <pubDate>Fri, 21 Aug 2026 06:00:00 GMT</pubDate>
-      <description><![CDATA[Experience lightning-fast table billing, automated kitchen order ticket (KOT) routing, real-time inventory deduction, and multi-station synchronization on SavoryOps.]]></description>
+      <description><![CDATA[Experience lightning-fast table billing, automated kitchen order ticket (KOT) routing, real-time inventory deduction, and multi-station synchronization on WeSoft.]]></description>
     </item>
 
     <item>

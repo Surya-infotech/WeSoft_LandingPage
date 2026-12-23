@@ -30,7 +30,7 @@ import { openDemoRequestModal } from '../utils/demoModalEvent';
 
 const AboutUs = () => {
   const { softwareName } = useAppSettings();
-  const name = softwareName || 'SavoryOps';
+  const name = softwareName || 'WeSoft';
 
   const stats = [
     { value: '100%', label: 'Hardware-Agnostic & BYOD Ready' },
@@ -258,7 +258,7 @@ const AboutUs = () => {
             <Box
               component="img"
               src="/images/about/restaurant-story.jpg"
-              alt="Authentic restaurant service preparation at SavoryOps"
+              alt="Authentic restaurant service preparation at WeSoft"
               sx={{
                 width: '100%',
                 height: { xs: 300, sm: 420, md: 500 },
@@ -634,7 +634,7 @@ const AboutUs = () => {
           <Box
             component="img"
             src="/images/about/culinary-team.jpg"
-            alt="The SavoryOps operations and culinary support team"
+            alt="The WeSoft operations and culinary support team"
             sx={{
               width: '100%',
               height: { xs: 260, md: '100%' },

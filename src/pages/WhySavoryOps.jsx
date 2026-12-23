@@ -38,7 +38,7 @@ import { useAppSettings } from '../context/AppSettingsContext.jsx';
 
 const WhySavoryOps = () => {
   const { softwareName } = useAppSettings();
-  const name = softwareName || 'SavoryOps';
+  const name = softwareName || 'WeSoft';
 
   const [expandedFaq, setExpandedFaq] = useState('faq-1');
 
@@ -293,7 +293,7 @@ const WhySavoryOps = () => {
       icon: <DevicesIcon sx={{ fontSize: 28 }} />,
       title: 'No Expensive Hardware Monopolies',
       description:
-        'Unlike other POS vendors who force you to purchase $1,500+ proprietary hardware terminals, SavoryOps runs smoothly on standard iPads, Android tablets, touchscreen monitors, and thermal receipt printers.'
+        'Unlike other POS vendors who force you to purchase $1,500+ proprietary hardware terminals, WeSoft runs smoothly on standard iPads, Android tablets, touchscreen monitors, and thermal receipt printers.'
     },
     {
       icon: <SavingsIcon sx={{ fontSize: 28 }} />,
@@ -311,27 +311,27 @@ const WhySavoryOps = () => {
     },
     {
       id: 'faq-2',
-      question: 'Do we have to buy new hardware to use SavoryOps?',
+      question: 'Do we have to buy new hardware to use WeSoft?',
       answer:
-        'No! SavoryOps is a modern cloud-native system that works seamlessly across standard iPads, Android tablets, Windows PCs, touchscreen all-in-one terminals, and standard ESC/POS thermal printers. You can keep your existing hardware and avoid thousands in equipment costs.'
+        'No! WeSoft is a modern cloud-native system that works seamlessly across standard iPads, Android tablets, Windows PCs, touchscreen all-in-one terminals, and standard ESC/POS thermal printers. You can keep your existing hardware and avoid thousands in equipment costs.'
     },
     {
       id: 'faq-3',
-      question: 'What kind of internet connectivity does SavoryOps require?',
+      question: 'What kind of internet connectivity does WeSoft require?',
       answer:
-        'SavoryOps is a modern cloud-native system engineered to operate smoothly on standard Wi-Fi, broadband, or 4G/5G mobile hotspot connections. Because data is streamlined and lightweight, orders punch fast and sync instantly across dining floor tablets and kitchen display systems.'
+        'WeSoft is a modern cloud-native system engineered to operate smoothly on standard Wi-Fi, broadband, or 4G/5G mobile hotspot connections. Because data is streamlined and lightweight, orders punch fast and sync instantly across dining floor tablets and kitchen display systems.'
     },
     {
       id: 'faq-4',
-      question: 'How does SavoryOps help us reduce food waste and control food cost?',
+      question: 'How does WeSoft help us reduce food waste and control food cost?',
       answer:
-        'SavoryOps links every dish and modifier to an exact ingredient Bill of Materials (BOM). When a customer orders a burger, the system automatically deducts 200g of beef, 1 bun, and 30g of cheese from your live stock. Real-time variance reports alert managers to unauthorized waste, over-portioning, or supplier shrinkage before it impacts your bottom line.'
+        'WeSoft links every dish and modifier to an exact ingredient Bill of Materials (BOM). When a customer orders a burger, the system automatically deducts 200g of beef, 1 bun, and 30g of cheese from your live stock. Real-time variance reports alert managers to unauthorized waste, over-portioning, or supplier shrinkage before it impacts your bottom line.'
     },
     {
       id: 'faq-5',
       question: 'Can we manage multiple branches and franchises from one master account?',
       answer:
-        'Yes! SavoryOps includes enterprise-grade Multi-Tenant Headquarters. You can push menu updates to all outlets with one click, configure branch-specific pricing, monitor live sales across all cities simultaneously, and manage employee roles with granular permissions.'
+        'Yes! WeSoft includes enterprise-grade Multi-Tenant Headquarters. You can push menu updates to all outlets with one click, configure branch-specific pricing, monitor live sales across all cities simultaneously, and manage employee roles with granular permissions.'
     }
   ];
 
@@ -341,16 +341,16 @@ const WhySavoryOps = () => {
         title={`Why ${name}? — Best Restaurant POS & Kitchen Management Solution`}
         description={`Discover why top restaurant operators switch to ${name}. Compare features, ingredient-level inventory, 24/7 live support, and zero hardware lock-in vs Toast, Square, and Legacy POS.`}
         keywords={[
-          'Why SavoryOps',
+          'Why WeSoft',
           'best restaurant POS comparison',
-          'SavoryOps vs Toast',
-          'SavoryOps vs Square',
+          'WeSoft vs Toast',
+          'WeSoft vs Square',
           'restaurant management software benefits',
           'real-time cloud restaurant POS',
           'ingredient level inventory tracking',
           'multi-branch restaurant software'
         ]}
-        primaryKeyword="Why SavoryOps"
+        primaryKeyword="Why WeSoft"
       />
 
       {/* Hero Section */}

@@ -188,8 +188,8 @@ const Pricing = () => {
   return (
     <Box className="pricing-page">
       <SEOHead
-        title="SavoryOps Pricing: Transparent Restaurant POS Plans | $0 Setup"
-        description="Compare simple, transparent SavoryOps restaurant POS pricing. $0 setup fee, no hidden processing markups, and zero locked-in contracts. Start your free trial today!"
+        title="WeSoft Pricing: Transparent Restaurant POS Plans | $0 Setup"
+        description="Compare simple, transparent WeSoft restaurant POS pricing. $0 setup fee, no hidden processing markups, and zero locked-in contracts. Start your free trial today!"
         keywords={[
           'restaurant POS pricing',
           'restaurant software subscription',
@@ -201,16 +201,16 @@ const Pricing = () => {
         primaryKeyword="Restaurant POS Pricing"
         faqs={[
           {
-            question: 'How much does SavoryOps restaurant POS cost?',
-            answer: 'SavoryOps offers flexible subscription plans starting with $0 setup fees and zero locked-in contracts. You can choose monthly billing or save with discounted annual plans.'
+            question: 'How much does WeSoft restaurant POS cost?',
+            answer: 'WeSoft offers flexible subscription plans starting with $0 setup fees and zero locked-in contracts. You can choose monthly billing or save with discounted annual plans.'
           },
           {
-            question: 'Does SavoryOps charge hidden credit card processing surcharges?',
-            answer: 'No. SavoryOps is 100% processor-agnostic. Connect your preferred payment merchant gateway with zero penalty fees or mandatory processing lock-in.'
+            question: 'Does WeSoft charge hidden credit card processing surcharges?',
+            answer: 'No. WeSoft is 100% processor-agnostic. Connect your preferred payment merchant gateway with zero penalty fees or mandatory processing lock-in.'
           },
           {
             question: 'Do I need to buy expensive proprietary hardware?',
-            answer: 'No. SavoryOps runs on standard iPads, Android tablets, Windows touch PCs, and smartphones, saving thousands in upfront hardware costs.'
+            answer: 'No. WeSoft runs on standard iPads, Android tablets, Windows touch PCs, and smartphones, saving thousands in upfront hardware costs.'
           },
           {
             question: 'Can I cancel or switch my subscription plan at any time?',

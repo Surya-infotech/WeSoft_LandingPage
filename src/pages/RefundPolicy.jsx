@@ -16,7 +16,7 @@ import { useAppSettings } from '../context/AppSettingsContext.jsx';
 
 const RefundPolicy = () => {
   const { softwareName } = useAppSettings();
-  const brand = softwareName || 'SavoryOps';
+  const brand = softwareName || 'WeSoft';
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -41,7 +41,7 @@ const RefundPolicy = () => {
         description={`Official Refund and Cancellation Policy for ${brand} cloud restaurant POS and management SaaS. Clear terms on subscriptions, free trial, cancellation workflow, and 5-7 business days Razorpay refund turnaround.`}
         canonicalUrl="https://website.savoryops.com/refund-and-cancellation-policy"
         keywords={[
-          "SavoryOps refund policy",
+          "WeSoft refund policy",
           "cancellation policy",
           "Razorpay refund turnaround 5-7 days",
           "restaurant SaaS subscription cancellation",
@@ -455,7 +455,7 @@ const RefundPolicy = () => {
               <Box className="contact-box">
                 <VerifiedUserIcon className="contact-icon" />
                 <Box className="contact-label">Registered Headquarters</Box>
-                <Box className="contact-value">SavoryOps Technologies</Box>
+                <Box className="contact-value">WeSoft Technologies</Box>
                 <Box className="contact-desc">Surat, Gujarat, India</Box>
               </Box>
             </Box>

@@ -275,8 +275,8 @@ const UpcomingFeatures = () => {
   return (
     <Box className="upcoming-features-page">
       <SEOHead
-        title="Product Roadmap & Recently Shipped Features | SavoryOps SaaS"
-        description="Discover what's new in SavoryOps v4.0: WhatsApp notifications, real-time push alerts, phone OTP login, payment gateways, and our upcoming AI and HRM roadmap."
+        title="Product Roadmap & Recently Shipped Features | WeSoft SaaS"
+        description="Discover what's new in WeSoft v4.0: WhatsApp notifications, real-time push alerts, phone OTP login, payment gateways, and our upcoming AI and HRM roadmap."
         canonicalUrl="https://website.savoryops.com/upcoming-features"
         keywords={[
           "restaurant software roadmap",
@@ -304,7 +304,7 @@ const UpcomingFeatures = () => {
           </Typography>
 
           <Typography variant="body1" className="why-hero-subtitle">
-            We are constantly engineering powerful capabilities for {softwareName || 'SavoryOps'}. Explore newly released features live in v4.0 and our upcoming product innovations.
+            We are constantly engineering powerful capabilities for {softwareName || 'WeSoft'}. Explore newly released features live in v4.0 and our upcoming product innovations.
           </Typography>
         </Container>
       </Box>
@@ -482,7 +482,7 @@ const UpcomingFeatures = () => {
         {/* CTA Section */}
         <Box sx={{ mt: 6, mb: 4 }}>
           <CTA
-            title="Experience the Latest SavoryOps Platform"
+            title="Experience the Latest WeSoft Platform"
             description="Accelerate your dining operations with our latest releases or test drive our multi-role platform today."
             variant="default"
           />

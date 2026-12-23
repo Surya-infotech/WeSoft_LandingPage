@@ -8,7 +8,7 @@ const googlePlayBadgeUrl =
 const appLinks = [
   {
     id: 'user',
-    name: 'SavoryOps: Dine & Food Order',
+    name: 'WeSoft: Dine & Food Order',
     description:
       'Empower diners with v4.0.3 mobile ordering: browse dynamic homepage showcases, customize time-gated combo & unlimited deals, scan table QRs with 1-tap Call Waiter assistance, sign in via phone SMS OTP, and track live kitchen progress.',
     href: 'https://play.google.com/store/apps/details?id=com.savoryops',
@@ -17,7 +17,7 @@ const appLinks = [
   },
   {
     id: 'employee',
-    name: 'SavoryOps Crew: POS & Staff',
+    name: 'WeSoft Crew: POS & Staff',
     description:
       'Turn any tablet or phone into a high-speed mobile terminal with v4.0.3: 6 dynamically morphing roles, Cashier Register Shift Bar (Open/Close, Cash In/Out & Z-Reports), live Waiter Call alert banners, operating hours banners, and SMS OTP login.',
     href: 'https://play.google.com/store/apps/details?id=com.savoryops.employeeapp',
@@ -30,7 +30,7 @@ const AppDownloads = () => {
   const { softwareName } = useAppSettings();
 
   const resolvedAppLinks = appLinks.map((app) => {
-    const brand = softwareName || 'SavoryOps';
+    const brand = softwareName || 'WeSoft';
     if (app.id === 'user') return { ...app, name: `${brand}: Dine & Food Order` };
     if (app.id === 'employee') return { ...app, name: `${brand} Crew: POS & Staff` };
     return app;

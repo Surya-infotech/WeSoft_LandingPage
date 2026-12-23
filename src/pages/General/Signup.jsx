@@ -269,7 +269,7 @@ const OwnerSignUp = () => {
             title={`Sign Up | Create Your ${softwareName} Account`}
             description={`Start your free trial with ${softwareName}. Register your restaurant and get access to cloud POS, KDS, inventory tracking, and tableside ordering.`}
             canonicalUrl="https://website.savoryops.com/signup"
-            keywords={["SavoryOps signup", "register restaurant POS", "free POS trial", "cloud restaurant OS"]}
+            keywords={["WeSoft signup", "register restaurant POS", "free POS trial", "cloud restaurant OS"]}
             primaryKeyword="Sign Up"
         />
         {showWarning && <WarningModal message={warningMessage} onClose={() => setShowWarning(false)} />}
