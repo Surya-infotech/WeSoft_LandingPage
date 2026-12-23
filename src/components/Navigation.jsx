@@ -126,7 +126,7 @@ const Navigation = () => {
           path: '/solutions/restaurant-pos-system',
           icon: <PosIcon fontSize="small" />,
           badge: 'Popular',
-          badgeColor: '#028802'
+          badgeColor: '#6200EA'
         },
         {
           text: 'Kitchen Display System (KDS)',
@@ -200,7 +200,7 @@ const Navigation = () => {
           path: '/features/hrms-management',
           icon: <AssetIcon fontSize="small" />,
           badge: 'New',
-          badgeColor: '#028802'
+          badgeColor: '#6200EA'
         },
         {
           text: 'Finance & Expense Control',
@@ -282,8 +282,8 @@ const Navigation = () => {
       description: 'Enterprise speed, open hardware & zero locked-in fees',
       path: '/why-savoryops',
       icon: <InfoOutlinedIcon fontSize="small" />,
-      iconColor: '#059669',
-      bgColor: 'rgba(5, 150, 105, 0.1)'
+      iconColor: '#6200EA',
+      bgColor: 'rgba(98, 0, 234, 0.1)'
     },
     {
       title: 'Blog & Insights',
@@ -1522,14 +1522,14 @@ const Navigation = () => {
                 }}
                 endIcon={<ArrowForwardIcon sx={{ fontSize: 16 }} />}
                 sx={{
-                  background: 'linear-gradient(135deg, #059669 0%, #028802 100%)',
+                  background: 'linear-gradient(135deg, #6200EA 0%, #4B00B5 100%)',
                   color: 'white',
                   fontWeight: 700,
                   width: '100%',
                   textTransform: 'none',
                   borderRadius: '9999px',
                   py: 1.2,
-                  boxShadow: '0 4px 14px rgba(2, 136, 2, 0.32)'
+                  boxShadow: '0 4px 14px rgba(98, 0, 234, 0.32)'
                 }}
               >
                 Start Free Trial

@@ -833,9 +833,9 @@ const FeaturesPage = () => {
             size="small"
             sx={{
               fontWeight: 800,
-              background: 'rgba(16, 185, 129, 0.1)',
-              color: 'var(--primary-color, #10b981)',
-              border: '1px solid rgba(16, 185, 129, 0.25)',
+              background: 'rgba(98, 0, 234, 0.1)',
+              color: 'var(--primary-color, #6200EA)',
+              border: '1px solid rgba(98, 0, 234, 0.25)',
               mb: 1.5
             }}
           />
@@ -901,8 +901,8 @@ const FeaturesPage = () => {
                   transition: 'all 0.25s ease',
                   '&.Mui-selected': {
                     color: '#ffffff !important',
-                    background: 'linear-gradient(135deg, var(--primary-color, #10b981), #059669)',
-                    boxShadow: '0 4px 12px rgba(16, 185, 129, 0.3)'
+                    background: 'linear-gradient(135deg, var(--primary-color, #6200EA), #4B00B5)',
+                    boxShadow: '0 4px 12px rgba(98, 0, 234, 0.3)'
                   }
                 }}
               />
@@ -963,7 +963,7 @@ const FeaturesPage = () => {
                   <Typography
                     variant="subtitle2"
                     className="feature-subtitle"
-                    sx={{ fontWeight: 700, fontSize: '0.8rem', color: 'var(--primary-color, #10b981)', mb: 1.2 }}
+                    sx={{ fontWeight: 700, fontSize: '0.8rem', color: 'var(--primary-color, #6200EA)', mb: 1.2 }}
                   >
                     {feature.subtitle}
                   </Typography>
@@ -976,7 +976,7 @@ const FeaturesPage = () => {
                     {feature.description}
                   </Typography>
 
-                  <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5, color: 'var(--primary-color, #10b981)', fontSize: '0.84rem', fontWeight: 700, mt: 'auto' }}>
+                  <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5, color: 'var(--primary-color, #6200EA)', fontSize: '0.84rem', fontWeight: 700, mt: 'auto' }}>
                     <span>Explore Module Details</span>
                     <ArrowForwardIcon sx={{ fontSize: 14 }} />
                   </Box>

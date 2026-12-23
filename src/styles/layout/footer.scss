@@ -22,7 +22,7 @@ $breakpoint-sm: 600px;
     transform: translateX(-50%);
     width: 800px;
     height: 180px;
-    background: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.08) 0%, transparent 70%);
+    background: radial-gradient(ellipse at top, rgba(98, 0, 234, 0.14) 0%, transparent 70%);
     pointer-events: none;
   }
 
@@ -51,10 +51,10 @@ $breakpoint-sm: 600px;
         align-items: center;
         gap: 6px;
         padding: 4px 10px;
-        background: rgba(16, 185, 129, 0.1);
-        border: 1px solid rgba(16, 185, 129, 0.25);
+        background: rgba(167, 139, 250, 0.12);
+        border: 1px solid rgba(167, 139, 250, 0.28);
         border-radius: 20px;
-        color: #34d399;
+        color: #C8B6FF;
         font-size: 0.72rem;
         font-weight: 700;
         letter-spacing: 0.06em;
@@ -100,8 +100,8 @@ $breakpoint-sm: 600px;
         transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 
         &:focus-within {
-          border-color: #10b981;
-          box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+          border-color: #6200EA;
+          box-shadow: 0 0 0 3px rgba(98, 0, 234, 0.18);
           background: rgba(0, 0, 0, 0.65);
         }
 
@@ -129,7 +129,7 @@ $breakpoint-sm: 600px;
           display: inline-flex;
           align-items: center;
           gap: 6px;
-          background: #10b981;
+          background: #6200EA;
           color: #ffffff;
           font-weight: 600;
           font-size: 0.85rem;
@@ -142,9 +142,9 @@ $breakpoint-sm: 600px;
           white-space: nowrap;
 
           &:hover:not(:disabled) {
-            background: #059669;
+            background: #4B00B5;
             transform: translateY(-1px);
-            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+            box-shadow: 0 4px 12px rgba(98, 0, 234, 0.35);
           }
 
           &:active:not(:disabled) {
@@ -280,10 +280,10 @@ $breakpoint-sm: 600px;
 
         &:hover {
           color: #ffffff;
-          background: #10b981;
-          border-color: #10b981;
+          background: #6200EA;
+          border-color: #6200EA;
           transform: translateY(-2px);
-          box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+          box-shadow: 0 4px 12px rgba(98, 0, 234, 0.35);
         }
 
         .MuiSvgIcon-root {
@@ -367,7 +367,7 @@ $breakpoint-sm: 600px;
       left: 0;
       width: 24px;
       height: 2px;
-      background: #10b981;
+      background: #A78BFA;
       border-radius: 2px;
     }
   }
@@ -394,7 +394,7 @@ $breakpoint-sm: 600px;
         display: flex;
         align-items: center;
         justify-content: center;
-        color: #10b981;
+        color: #A78BFA;
         opacity: 0.85;
         transition: transform 0.2s ease;
 
@@ -404,7 +404,7 @@ $breakpoint-sm: 600px;
       }
 
       .footer-link-bullet {
-        color: #10b981;
+        color: #A78BFA;
         font-size: 1.1rem;
         line-height: 1;
         font-weight: 700;

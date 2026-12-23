@@ -49,7 +49,7 @@ const PageLoaderFallback = () => (
       justifyContent: 'center',
     }}
   >
-    <CircularProgress size={34} sx={{ color: 'var(--primary-color, #028802)' }} />
+    <CircularProgress size={34} sx={{ color: 'var(--primary-color, #6200EA)' }} />
   </Box>
 );
 

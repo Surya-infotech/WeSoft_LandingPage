@@ -21,10 +21,10 @@ function setMetaThemeColor(hex) {
 
 /**
  * Applies default primary/secondary colors on first paint.
- * Uses static brand colors: #028802 and #69e869.
+ * Uses static brand colors: #6200EA and #A78BFA.
  */
 export function applyCachedThemeColorsFromStorage() {
-  applyCssThemeColors('#028802', '#69e869');
-  setMetaThemeColor('#028802');
-  return { primary: '#028802', secondary: '#69e869' };
+  applyCssThemeColors('#6200EA', '#A78BFA');
+  setMetaThemeColor('#6200EA');
+  return { primary: '#6200EA', secondary: '#A78BFA' };
 }

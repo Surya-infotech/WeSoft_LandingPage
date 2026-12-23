@@ -29,7 +29,7 @@
     background: #ffffff;
     padding: 3.5rem 2rem 3rem;
     border-radius: 1.25rem;
-    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 12px rgba(16, 185, 129, 0.06);
+    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 12px rgba(98, 0, 234, 0.06);
     border: 1px solid rgba(226, 232, 240, 0.8);
     position: relative;
     overflow: hidden;
@@ -41,21 +41,21 @@
       left: 0;
       right: 0;
       height: 5px;
-      background: linear-gradient(90deg, #10b981 0%, #059669 40%, #047857 70%, #10b981 100%);
+      background: linear-gradient(90deg, #6200EA 0%, #4B00B5 40%, #100B29 70%, #6200EA 100%);
     }
 
     .header-badge {
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: rgba(16, 185, 129, 0.1);
-      color: #047857;
+      background: rgba(98, 0, 234, 0.1);
+      color: #4B00B5;
       font-size: 0.85rem;
       font-weight: 600;
       padding: 0.4rem 1.1rem;
       border-radius: 9999px;
       margin-bottom: 1.25rem;
-      border: 1px solid rgba(16, 185, 129, 0.2);
+      border: 1px solid rgba(98, 0, 234, 0.2);
       text-transform: uppercase;
       letter-spacing: 0.06em;
     }
@@ -69,7 +69,7 @@
       letter-spacing: -0.03em;
 
       .highlight {
-        background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+        background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
@@ -150,9 +150,9 @@
         transition: all 0.2s ease;
 
         &:hover {
-          background: #ecfdf5;
-          color: #047857;
-          border-color: #a7f3d0;
+          background: #EDE5FF;
+          color: #4B00B5;
+          border-color: #C8B6FF;
           transform: translateY(-1px);
         }
       }
@@ -161,13 +161,13 @@
 
   // Compliance & Razorpay Highlight Banner
   .compliance-banner {
-    background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
-    border: 1px solid #a7f3d0;
-    border-left: 5px solid #10b981;
+    background: linear-gradient(135deg, #EDE5FF 0%, #F5F6FA 100%);
+    border: 1px solid #C8B6FF;
+    border-left: 5px solid #6200EA;
     border-radius: 1rem;
     padding: 1.75rem 2rem;
     margin-bottom: 2rem;
-    box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.08);
+    box-shadow: 0 10px 25px -5px rgba(98, 0, 234, 0.08);
 
     .compliance-header {
       display: flex;
@@ -175,7 +175,7 @@
       gap: 1.25rem;
 
       .compliance-icon {
-        color: #059669;
+        color: #6200EA;
         font-size: 2.25rem;
         margin-top: 0.15rem;
         flex-shrink: 0;
@@ -184,17 +184,17 @@
       .compliance-title {
         font-size: 1.25rem;
         font-weight: 700;
-        color: #064e3b;
+        color: #100B29;
         margin-bottom: 0.4rem;
       }
 
       .compliance-desc {
-        color: #065f46;
+        color: #4B00B5;
         font-size: 0.95rem;
         line-height: 1.65;
 
         strong {
-          color: #022c22;
+          color: #100B29;
         }
       }
     }
@@ -230,8 +230,8 @@
           width: 44px;
           height: 44px;
           border-radius: 10px;
-          background: rgba(16, 185, 129, 0.1);
-          color: #047857;
+          background: rgba(98, 0, 234, 0.1);
+          color: #6200EA;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -280,7 +280,7 @@
           line-height: 1.7;
 
           &::marker {
-            color: #10b981;
+            color: #6200EA;
             font-weight: bold;
           }
 
@@ -289,7 +289,7 @@
           }
 
           a {
-            color: #059669;
+            color: #6200EA;
             text-decoration: none;
             font-weight: 500;
 
@@ -319,15 +319,15 @@
             width: 32px;
             height: 32px;
             border-radius: 50%;
-            background: rgba(16, 185, 129, 0.15);
-            color: #047857;
+            background: rgba(98, 0, 234, 0.12);
+            color: #6200EA;
             font-weight: 700;
             font-size: 0.9rem;
             display: flex;
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            border: 1px solid rgba(98, 0, 234, 0.3);
           }
 
           p {
@@ -382,8 +382,8 @@
 
         &:hover {
           background: #ffffff;
-          border-color: #a7f3d0;
-          box-shadow: 0 10px 25px -4px rgba(16, 185, 129, 0.08);
+          border-color: #C8B6FF;
+          box-shadow: 0 10px 25px -4px rgba(98, 0, 234, 0.08);
           transform: translateY(-2px);
         }
 
@@ -416,9 +416,9 @@
             }
 
             &.badge-mobile {
-              background: #ecfdf5;
-              color: #047857;
-              border: 1px solid #a7f3d0;
+              background: #EDE5FF;
+              color: #4B00B5;
+              border: 1px solid #C8B6FF;
             }
 
             &.badge-ops {
@@ -459,7 +459,7 @@
             line-height: 1.6;
 
             &::marker {
-              color: #10b981;
+              color: #6200EA;
             }
           }
         }
@@ -470,7 +470,7 @@
         background: #f8fafc;
         border-radius: 0.75rem;
         border: 1px solid #e2e8f0;
-        border-left: 4px solid #10b981;
+        border-left: 4px solid #6200EA;
         padding: 1.5rem;
         margin-bottom: 1.5rem;
 
@@ -521,7 +521,7 @@
             margin-bottom: 0.4rem;
 
             &::marker {
-              color: #10b981;
+              color: #6200EA;
             }
 
             strong {
@@ -551,12 +551,12 @@
         }
 
         &.alert-info {
-          background: #ecfdf5;
-          border: 1px solid #a7f3d0;
-          color: #065f46;
+          background: #EDE5FF;
+          border: 1px solid #C8B6FF;
+          color: #100B29;
 
           .alert-icon {
-            color: #059669;
+            color: #6200EA;
           }
         }
 
@@ -601,7 +601,7 @@
             width: 36px;
             height: 36px;
             border-radius: 50%;
-            background: #10b981;
+            background: #6200EA;
             color: #ffffff;
             font-weight: 700;
             font-size: 1rem;
@@ -687,7 +687,7 @@
           text-align: center;
 
           .contact-icon {
-            color: #10b981;
+            color: #6200EA;
             margin-bottom: 0.5rem;
           }
 
@@ -700,11 +700,11 @@
 
           .contact-value {
             font-size: 0.95rem;
-            color: #047857;
+            color: #4B00B5;
             font-weight: 600;
 
             a {
-              color: #047857;
+              color: #4B00B5;
               text-decoration: none;
 
               &:hover {

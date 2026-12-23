@@ -146,7 +146,7 @@
 
       &:hover {
         transform: translateY(-4px);
-        border-color: var(--primary-color, #10b981);
+        border-color: var(--primary-color, #6200EA);
         box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
       }
 
@@ -154,14 +154,14 @@
         width: 46px;
         height: 46px;
         border-radius: 12px;
-        background: rgba(138, 177, 125, 0.16);
+        background: rgba(98, 0, 234, 0.12);
         display: flex;
         align-items: center;
         justify-content: center;
         margin-bottom: 16px;
 
         .check-icon {
-          color: var(--primary-color, #10b981);
+          color: var(--primary-color, #6200EA);
           font-size: 1.55rem;
         }
       }
@@ -213,7 +213,7 @@
         line-height: 1.5;
 
         .check-icon {
-          color: var(--primary-color, #10b981);
+          color: var(--primary-color, #6200EA);
           font-size: 1.35rem;
           flex-shrink: 0;
           margin-top: 2px;

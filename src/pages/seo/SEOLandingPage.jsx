@@ -317,7 +317,7 @@ const SEOLandingPage = ({ clusterId }) => {
                   disableGutters
                 >
                   <AccordionSummary
-                    expandIcon={<ExpandMoreIcon sx={{ color: 'var(--primary-color, #10b981)' }} />}
+                    expandIcon={<ExpandMoreIcon sx={{ color: 'var(--primary-color, #6200EA)' }} />}
                     className="faq-summary"
                   >
                     <Typography component="h3" className="faq-question">

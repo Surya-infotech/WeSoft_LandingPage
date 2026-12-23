@@ -4,9 +4,9 @@
 
 .blog-page-container {
   background:
-    radial-gradient(circle at 10% 8%, rgba(59, 130, 246, 0.06), transparent 30%),
-    radial-gradient(circle at 90% 12%, rgba(16, 185, 129, 0.08), transparent 32%),
-    #f4f7fb;
+    radial-gradient(circle at 10% 8%, rgba(98, 0, 234, 0.05), transparent 30%),
+    radial-gradient(circle at 90% 12%, rgba(167, 139, 250, 0.08), transparent 32%),
+    #F5F6FA;
   min-height: 100vh;
   padding-bottom: 60px;
   overflow-x: hidden;
@@ -27,16 +27,16 @@
         border-radius: 14px;
 
         fieldset {
-          border-color: rgba(138, 177, 125, 0.3);
+          border-color: rgba(98, 0, 234, 0.3);
           transition: border-color 0.2s ease;
         }
 
         &:hover fieldset {
-          border-color: #8ab17d;
+          border-color: #6200EA;
         }
 
         &.Mui-focused fieldset {
-          border-color: #558b4b;
+          border-color: #4B00B5;
           border-width: 2px;
         }
 
@@ -75,16 +75,16 @@
       color: #475569;
 
       &:hover {
-        background: rgba(138, 177, 125, 0.12);
-        border-color: #8ab17d;
-        color: #2e5924;
+        background: rgba(98, 0, 234, 0.1);
+        border-color: #6200EA;
+        color: #4B00B5;
       }
 
       &.active {
-        background: #558b4b;
+        background: #6200EA;
         color: #ffffff;
-        border-color: #558b4b;
-        box-shadow: 0 4px 14px rgba(85, 139, 75, 0.35);
+        border-color: #6200EA;
+        box-shadow: 0 4px 14px rgba(98, 0, 234, 0.35);
       }
     }
   }
@@ -163,7 +163,7 @@
         transition: color 0.2s ease;
 
         &:hover {
-          color: var(--primary-color, #059669);
+          color: var(--primary-color, #6200EA);
         }
       }
 
@@ -270,14 +270,14 @@
   &:hover {
     transform: translateY(-5px);
     box-shadow: 0 16px 30px -5px rgba(0, 0, 0, 0.1);
-    border-color: color-mix(in srgb, var(--primary-color, #10b981) 40%, transparent);
+    border-color: color-mix(in srgb, var(--primary-color, #6200EA) 40%, transparent);
 
     .card-image-wrap img {
       transform: scale(1.05);
     }
 
     .card-title {
-      color: var(--primary-color, #059669) !important;
+      color: var(--primary-color, #6200EA) !important;
     }
   }
 
@@ -387,7 +387,7 @@
       .read-arrow {
         display: inline-flex;
         align-items: center;
-        color: var(--primary-color, #059669);
+        color: var(--primary-color, #6200EA);
         font-weight: 600;
         font-size: 0.85rem;
         gap: 0.25rem;
@@ -408,8 +408,8 @@
 .blog-detail-container {
   min-height: 100vh;
   background:
-    radial-gradient(circle at 10% 8%, rgba(59, 130, 246, 0.05), transparent 30%),
-    radial-gradient(circle at 90% 12%, rgba(16, 185, 129, 0.07), transparent 32%),
+    radial-gradient(circle at 10% 8%, rgba(98, 0, 234, 0.05), transparent 30%),
+    radial-gradient(circle at 90% 12%, rgba(167, 139, 250, 0.07), transparent 32%),
     #ffffff;
   color: #1e293b;
   padding-top: 80px;
@@ -483,7 +483,7 @@
         width: 36px;
         height: 36px;
         border-radius: 50%;
-        background: linear-gradient(135deg, var(--primary-color, #059669), var(--secondary-color, #10b981));
+        background: linear-gradient(135deg, var(--primary-color, #6200EA), var(--secondary-color, #A78BFA));
         color: #ffffff;
         font-weight: 800;
         font-size: 0.85rem;
@@ -491,7 +491,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 2px 8px color-mix(in srgb, var(--primary-color, #059669) 35%, transparent);
+        box-shadow: 0 2px 8px color-mix(in srgb, var(--primary-color, #6200EA) 35%, transparent);
         flex-shrink: 0;
       }
 
@@ -509,9 +509,9 @@
         .meta-founder-tag {
           display: inline-flex;
           align-items: center;
-          background: #ecfdf5;
-          color: #059669;
-          border: 1px solid #a7f3d0;
+          background: #EDE5FF;
+          color: #4B00B5;
+          border: 1px solid #C8B6FF;
           font-size: 0.75rem;
           font-weight: 700;
           padding: 2px 8px;
@@ -591,8 +591,8 @@
 
   // Stat Highlights Row
   .article-stats-bar {
-    background: #f0fdf4;
-    border: 1px solid #bbf7d0;
+    background: #F5F6FA;
+    border: 1px solid #C8B6FF;
     border-radius: 16px;
     padding: 1.75rem;
     display: grid;
@@ -605,7 +605,7 @@
       .stat-num {
         font-size: 2.2rem;
         font-weight: 800;
-        color: var(--primary-color, #059669);
+        color: var(--primary-color, #6200EA);
         line-height: 1.1;
         margin-bottom: 0.25rem;
       }
@@ -674,8 +674,8 @@
               transition: all 0.2s ease;
 
               &:hover, &.active {
-                color: var(--primary-color, #059669);
-                background: #ecfdf5;
+                color: var(--primary-color, #6200EA);
+                background: #EDE5FF;
                 font-weight: 600;
               }
             }
@@ -695,21 +695,21 @@
             transition: all 0.2s ease;
 
             &:hover {
-              color: var(--primary-color, #059669);
-              border-color: var(--primary-color, #10b981);
-              background: #f0fdf4;
+              color: var(--primary-color, #6200EA);
+              border-color: var(--primary-color, #6200EA);
+              background: #EDE5FF;
             }
           }
         }
 
         &.sidebar-cta {
-          background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
-          border-color: #86efac;
+          background: linear-gradient(135deg, #F5F6FA 0%, #EDE5FF 100%);
+          border-color: #C8B6FF;
 
           h4 {
             font-size: 1.15rem;
             font-weight: 800;
-            color: #065f46;
+            color: #100B29;
             margin-bottom: 0.5rem;
           }
 
@@ -730,7 +730,7 @@
       // Key Takeaways Box
       .key-takeaways-card {
         background: #f8fafc;
-        border-left: 4px solid var(--primary-color, #10b981);
+        border-left: 4px solid var(--primary-color, #6200EA);
         border-radius: 0 14px 14px 0;
         padding: 1.75rem 2rem;
         margin-bottom: 2.75rem;
@@ -738,7 +738,7 @@
         .takeaways-heading {
           font-size: 1.15rem;
           font-weight: 800;
-          color: #065f46;
+          color: #100B29;
           margin-bottom: 1rem;
           display: flex;
           align-items: center;
@@ -756,7 +756,7 @@
             line-height: 1.6;
 
             &::marker {
-              color: var(--primary-color, #10b981);
+              color: var(--primary-color, #6200EA);
             }
           }
         }
@@ -782,16 +782,16 @@
           margin-bottom: 1.5rem;
 
           a {
-            color: var(--primary-color, #059669);
+            color: var(--primary-color, #6200EA);
             font-weight: 600;
             text-decoration: underline;
-            text-decoration-color: rgba(5, 150, 105, 0.4);
+            text-decoration-color: rgba(98, 0, 234, 0.4);
             text-underline-offset: 3px;
             transition: all 0.2s ease;
 
             &:hover {
-              color: color-mix(in srgb, var(--primary-color, #059669) 80%, #000);
-              text-decoration-color: var(--primary-color, #059669);
+              color: color-mix(in srgb, var(--primary-color, #6200EA) 80%, #000);
+              text-decoration-color: var(--primary-color, #6200EA);
             }
           }
         }
@@ -806,14 +806,14 @@
             margin-bottom: 0.75rem;
 
             a {
-              color: var(--primary-color, #059669);
+              color: var(--primary-color, #6200EA);
               font-weight: 600;
               text-decoration: underline;
-              text-decoration-color: rgba(5, 150, 105, 0.4);
+              text-decoration-color: rgba(98, 0, 234, 0.4);
               text-underline-offset: 3px;
 
               &:hover {
-                color: color-mix(in srgb, var(--primary-color, #059669) 80%, #000);
+                color: color-mix(in srgb, var(--primary-color, #6200EA) 80%, #000);
               }
             }
           }
@@ -822,7 +822,7 @@
         // Pull Quote Box
         .article-quote {
           background: #f8fafc;
-          border-left: 4px solid var(--primary-color, #059669);
+          border-left: 4px solid var(--primary-color, #6200EA);
           padding: 1.5rem 2rem;
           border-radius: 0 12px 12px 0;
           margin: 2rem 0;
@@ -840,15 +840,15 @@
             display: block;
             font-size: 0.875rem;
             font-weight: 600;
-            color: var(--primary-color, #059669);
+            color: var(--primary-color, #6200EA);
             font-style: normal;
           }
         }
 
         // Callout Box (Definition / Highlight)
         .article-callout-box {
-          background: #f0fdf4;
-          border-left: 4px solid var(--primary-color, #059669);
+          background: #F5F6FA;
+          border-left: 4px solid var(--primary-color, #6200EA);
           border-radius: 0 12px 12px 0;
           padding: 1.5rem 1.75rem;
           margin: 1.75rem 0;
@@ -856,7 +856,7 @@
           .callout-title {
             font-size: 1.05rem;
             font-weight: 800;
-            color: #065f46;
+            color: #100B29;
             margin-bottom: 0.6rem;
             display: flex;
             align-items: center;
@@ -963,8 +963,8 @@
               }
 
               &.Mui-expanded {
-                border-color: var(--primary-color, #10b981);
-                box-shadow: 0 4px 18px rgba(16, 185, 129, 0.08);
+                border-color: var(--primary-color, #6200EA);
+                box-shadow: 0 4px 18px rgba(98, 0, 234, 0.08);
               }
 
               .blog-faq-summary {
@@ -1034,7 +1034,7 @@
           width: 56px;
           height: 56px;
           border-radius: 50%;
-          background: linear-gradient(135deg, var(--primary-color, #059669), var(--secondary-color, #10b981));
+          background: linear-gradient(135deg, var(--primary-color, #6200EA), var(--secondary-color, #A78BFA));
           color: #ffffff;
           font-weight: 800;
           font-size: 1.2rem;
@@ -1042,7 +1042,7 @@
           align-items: center;
           justify-content: center;
           flex-shrink: 0;
-          box-shadow: 0 4px 14px color-mix(in srgb, var(--primary-color, #059669) 35%, transparent);
+          box-shadow: 0 4px 14px color-mix(in srgb, var(--primary-color, #6200EA) 35%, transparent);
         }
 
         .bio-content {
@@ -1069,9 +1069,9 @@
             .bio-founder-tag {
               display: inline-flex;
               align-items: center;
-              background: #ecfdf5;
-              color: #059669;
-              border: 1px solid #a7f3d0;
+              background: #EDE5FF;
+              color: #4B00B5;
+              border: 1px solid #C8B6FF;
               font-size: 0.775rem;
               font-weight: 700;
               padding: 2px 10px;

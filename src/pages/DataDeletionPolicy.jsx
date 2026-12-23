@@ -76,7 +76,7 @@ const DataDeletionPolicy = () => {
         {/* Table of Contents */}
         <Box className="toc-container">
           <Box className="toc-header">
-            <InfoOutlinedIcon sx={{ fontSize: 18, color: '#10b981' }} />
+            <InfoOutlinedIcon sx={{ fontSize: 18, color: '#6200EA' }} />
             Quick Navigation & Key Sections
           </Box>
           <Box className="toc-pills">

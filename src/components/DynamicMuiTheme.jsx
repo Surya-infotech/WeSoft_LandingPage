@@ -74,7 +74,7 @@ function buildTheme(primaryMain, secondaryMain) {
           },
           body: {
             background:
-              'radial-gradient(circle at top left, rgba(59,130,246,0.06), transparent 45%), radial-gradient(circle at 85% 10%, rgba(16,185,129,0.06), transparent 40%), #f4f7fb',
+              'radial-gradient(circle at top left, rgba(98,0,234,0.06), transparent 45%), radial-gradient(circle at 85% 10%, rgba(167,139,250,0.08), transparent 40%), #f4f7fb',
             scrollbarWidth: 'thin',
             scrollbarColor: 'var(--primary-color) transparent',
           },

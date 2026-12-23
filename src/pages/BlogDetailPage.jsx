@@ -115,8 +115,8 @@ const BlogDetailPage = () => {
             variant="contained"
             startIcon={<ArrowBackIcon />}
             sx={{
-              bgcolor: 'var(--primary-color, #059669)',
-              '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #059669) 85%, #000)' },
+              bgcolor: 'var(--primary-color, #6200EA)',
+              '&:hover': { bgcolor: 'color-mix(in srgb, var(--primary-color, #6200EA) 85%, #000)' },
               textTransform: 'none',
               borderRadius: '50px',
               px: 3,
@@ -215,7 +215,7 @@ const BlogDetailPage = () => {
             {post.tableOfContents && post.tableOfContents.length > 0 && (
               <div className="sidebar-widget">
                 <div className="widget-title">
-                  <FormatListBulletedIcon sx={{ fontSize: 18, color: 'var(--primary-color, #059669)' }} />
+                  <FormatListBulletedIcon sx={{ fontSize: 18, color: 'var(--primary-color, #6200EA)' }} />
                   Table of Contents
                 </div>
                 <ul className="toc-list">
@@ -245,7 +245,7 @@ const BlogDetailPage = () => {
             {/* Social Sharing */}
             <div className="sidebar-widget">
               <div className="widget-title">
-                <ShareIcon sx={{ fontSize: 18, color: 'var(--primary-color, #059669)' }} />
+                <ShareIcon sx={{ fontSize: 18, color: 'var(--primary-color, #6200EA)' }} />
                 Share Article
               </div>
               <div className="share-buttons-row">
@@ -286,7 +286,7 @@ const BlogDetailPage = () => {
 
             {/* In-sidebar Product Promotion */}
             <div className="sidebar-widget sidebar-cta">
-              <RocketLaunchIcon sx={{ fontSize: 28, color: 'var(--primary-color, #059669)', mb: 1 }} />
+              <RocketLaunchIcon sx={{ fontSize: 28, color: 'var(--primary-color, #6200EA)', mb: 1 }} />
               <h4>Modernize Your Restaurant</h4>
               <p>
                 Eliminate order chaos, track ingredient costs in real-time, and run multi-branch operations seamlessly with {softwareName || 'WeSoft'}.

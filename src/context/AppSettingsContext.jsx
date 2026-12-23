@@ -23,8 +23,8 @@ export const AppSettingsProvider = ({ children }) => {
   const [logoUrl, setLogoUrl] = useState('/logo.png');
   const [generalSetting, setGeneralSetting] = useState(emptyGeneralSetting);
   const [socialMedia, setSocialMedia] = useState([]);
-  const primaryColor = '#028802';
-  const secondaryColor = '#69e869';
+  const primaryColor = '#6200EA';
+  const secondaryColor = '#A78BFA';
 
   useEffect(() => {
     if (!backendPath) return;

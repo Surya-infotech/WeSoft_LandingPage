@@ -83,7 +83,7 @@ const TermsAndConditions = () => {
         {/* Quick Links Navigation */}
         <Box className="toc-container">
           <Box className="toc-header">
-            <InfoOutlinedIcon sx={{ fontSize: 18, color: '#10b981' }} />
+            <InfoOutlinedIcon sx={{ fontSize: 18, color: '#6200EA' }} />
             Quick Navigation &amp; Table of Contents
           </Box>
           <Box className="toc-pills">
@@ -237,7 +237,7 @@ const TermsAndConditions = () => {
             <ul>
               <li><strong>PCI-DSS Level 1 Compliance:</strong> Razorpay maintains strict Level 1 PCI-DSS compliance. Sensitive payment credentials (credit/debit card numbers, CVV codes, bank PINs) are processed directly on Razorpay&apos;s encrypted vault and are <strong>never stored, viewed, or handled by WeSoft servers</strong>.</li>
               <li><strong>Payment Authorization:</strong> You represent that you are authorized to use the designated payment method. In the event of transaction rejection, insufficient funds, or gateway errors, WeSoft reserves the right to retry billing or suspend access until settlement is concluded.</li>
-              <li><strong>Dispute &amp; Refund Handling:</strong> All refund claims and billing disputes are governed by our dedicated <a href="/refund-and-cancellation-policy" style={{ color: '#10b981', fontWeight: 600 }}>Refund and Cancellation Policy</a>. Approved refunds are credited directly to your original payment source via Razorpay within 5 to 7 business days.</li>
+              <li><strong>Dispute &amp; Refund Handling:</strong> All refund claims and billing disputes are governed by our dedicated <a href="/refund-and-cancellation-policy" style={{ color: '#6200EA', fontWeight: 600 }}>Refund and Cancellation Policy</a>. Approved refunds are credited directly to your original payment source via Razorpay within 5 to 7 business days.</li>
             </ul>
           </Box>
 
@@ -280,7 +280,7 @@ const TermsAndConditions = () => {
               <strong>Your Data Belongs to You:</strong> You retain exclusive ownership of all proprietary data you upload, create, or store on WeSoft, including menu catalogs, pricing, recipe Bill of Materials, customer contact lists, staff rosters, and financial transaction records.
             </Typography>
             <Typography variant="body1" className="section-content">
-              WeSoft will not sell, commercialize, or rent your merchant data to third parties. We process your data strictly to provide the SaaS service, maintain cloud infrastructure, and adhere to our published <a href="/privacy-policy" style={{ color: '#10b981', fontWeight: 600 }}>Privacy Policy</a>.
+              WeSoft will not sell, commercialize, or rent your merchant data to third parties. We process your data strictly to provide the SaaS service, maintain cloud infrastructure, and adhere to our published <a href="/privacy-policy" style={{ color: '#6200EA', fontWeight: 600 }}>Privacy Policy</a>.
             </Typography>
           </Box>
 

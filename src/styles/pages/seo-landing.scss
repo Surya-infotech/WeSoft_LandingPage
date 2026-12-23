@@ -221,7 +221,7 @@
 
       .check-icon {
         font-size: 1.7rem;
-        color: var(--primary-color, #10b981);
+        color: var(--primary-color, #6200EA);
         margin-bottom: 12px;
       }
 
@@ -281,8 +281,8 @@
       .feature-badge {
         align-self: flex-start;
         margin-bottom: 14px;
-        background: rgba(138, 177, 125, 0.12);
-        color: #2e5922;
+        background: rgba(98, 0, 234, 0.1);
+        color: #4B00B5;
         font-weight: 700;
         font-size: 0.75rem;
       }
@@ -320,7 +320,7 @@
 
           .bullet-icon {
             font-size: 1.15rem;
-            color: var(--primary-color, #10b981);
+            color: var(--primary-color, #6200EA);
             flex-shrink: 0;
             margin-top: 2px;
           }
@@ -358,9 +358,9 @@
         display: inline-block;
         font-size: 1.6rem;
         font-weight: 900;
-        color: var(--primary-color, #10b981);
+        color: var(--primary-color, #6200EA);
         margin-bottom: 12px;
-        background: rgba(138, 177, 125, 0.12);
+        background: rgba(98, 0, 234, 0.1);
         padding: 4px 14px;
         border-radius: 10px;
       }
@@ -455,9 +455,9 @@
       }
 
       .highlight-col {
-        background: rgba(138, 177, 125, 0.1);
+        background: rgba(98, 0, 234, 0.08);
         font-weight: 700;
-        color: #244b1c;
+        color: #4B00B5;
       }
     }
   }
@@ -502,8 +502,8 @@
       }
 
       &.Mui-expanded {
-        border-color: var(--primary-color, #10b981) !important;
-        box-shadow: 0 4px 14px rgba(138, 177, 125, 0.15) !important;
+        border-color: var(--primary-color, #6200EA) !important;
+        box-shadow: 0 4px 14px rgba(98, 0, 234, 0.15) !important;
       }
 
       .faq-summary {
@@ -573,7 +573,7 @@
 
       &:hover {
         transform: translateY(-3px);
-        border-color: var(--primary-color, #10b981);
+        border-color: var(--primary-color, #6200EA);
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
 
         .related-link-text {
@@ -599,7 +599,7 @@
       .related-link-text {
         font-size: 0.88rem;
         font-weight: 700;
-        color: var(--primary-color, #10b981);
+        color: var(--primary-color, #6200EA);
         display: inline-flex;
         align-items: center;
         gap: 4px;

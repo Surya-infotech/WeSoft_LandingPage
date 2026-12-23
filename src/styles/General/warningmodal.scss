@@ -90,9 +90,9 @@
         .warning-modal-confirm-btn {
             width: 100%;
             padding: 13px 24px;
-            background-color: var(--primary-color, #10b981);
+            background-color: var(--primary-color, #6200EA);
             color: #ffffff;
-            border: 1px solid color-mix(in srgb, var(--primary-color, #10b981) 60%, transparent);
+            border: 1px solid color-mix(in srgb, var(--primary-color, #6200EA) 60%, transparent);
             border-radius: 12px;
             cursor: pointer;
             font-weight: 600;
@@ -101,12 +101,12 @@
             align-items: center;
             justify-content: center;
             transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
-            box-shadow: 0 4px 12px color-mix(in srgb, var(--primary-color, #10b981) 30%, transparent);
+            box-shadow: 0 4px 12px color-mix(in srgb, var(--primary-color, #6200EA) 30%, transparent);
 
             &:hover {
                 transform: translateY(-1px);
                 filter: brightness(1.06);
-                box-shadow: 0 6px 16px color-mix(in srgb, var(--primary-color, #10b981) 40%, transparent);
+                box-shadow: 0 6px 16px color-mix(in srgb, var(--primary-color, #6200EA) 40%, transparent);
             }
 
             &:active {

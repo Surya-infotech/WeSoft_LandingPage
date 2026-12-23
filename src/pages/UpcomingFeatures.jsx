@@ -180,7 +180,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Manage shift templates, staff rosters, mobile Time Clock attendance, leave & shift swaps, pay profiles, and automated payroll runs with employee payslips.',
     link: '/features/hrms-management',
     icon: <GroupsIcon sx={{ fontSize: 24 }} />,
-    color: '#028802'
+    color: '#6200EA'
   },
   {
     title: 'Membership & VIP Perks',
@@ -338,7 +338,7 @@ const UpcomingFeatures = () => {
                 px: 3,
                 fontSize: { xs: '0.85rem', sm: '0.95rem' },
                 '&.Mui-selected': {
-                  background: 'var(--primary-color, #10b981)',
+                  background: 'var(--primary-color, #6200EA)',
                   color: '#ffffff'
                 }
               }}
@@ -355,7 +355,7 @@ const UpcomingFeatures = () => {
                 px: 3,
                 fontSize: { xs: '0.85rem', sm: '0.95rem' },
                 '&.Mui-selected': {
-                  background: 'var(--primary-color, #10b981)',
+                  background: 'var(--primary-color, #6200EA)',
                   color: '#ffffff'
                 }
               }}
@@ -409,7 +409,7 @@ const UpcomingFeatures = () => {
                         label="Live in v4.0"
                         size="small"
                         sx={{
-                          background: 'linear-gradient(135deg, #10b981, #059669)',
+                          background: 'linear-gradient(135deg, #6200EA, #4B00B5)',
                           color: '#ffffff',
                           fontWeight: 700,
                           fontSize: '0.75rem'
