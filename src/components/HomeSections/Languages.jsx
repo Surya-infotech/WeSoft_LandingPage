@@ -103,7 +103,7 @@ const Languages = () => {
                 '&:hover': {
                   transform: 'translateY(-4px)',
                   boxShadow: '0 8px 24px color-mix(in srgb, var(--primary-color) 20%, transparent)',
-                  backgroundColor: '#f1f8f4'
+                  backgroundColor: '#EDE5FF'
                 }
               }}
             >

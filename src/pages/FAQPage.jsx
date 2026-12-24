@@ -198,15 +198,15 @@ const FAQPage = () => {
               startIcon={<RocketLaunchIcon />}
               sx={{
                 borderRadius: 50,
-                background: '#558b4b',
+                background: '#6200EA',
                 color: '#fff',
                 px: 3.5,
                 py: 1.2,
                 textTransform: 'none',
                 fontWeight: 600,
-                boxShadow: '0 4px 14px rgba(85, 139, 75, 0.35)',
+                boxShadow: '0 4px 14px rgba(98, 0, 234, 0.35)',
                 '&:hover': {
-                  background: '#3e6d33'
+                  background: '#4B00B5'
                 }
               }}
             >

@@ -180,7 +180,7 @@ const ContactUs = () => {
         '&:hover': {
           transform: 'translateY(-4px)',
           boxShadow: '0 8px 24px color-mix(in srgb, var(--primary-color) 20%, transparent)',
-          backgroundColor: card.href !== '#' ? '#f1f8f4' : 'white'
+          backgroundColor: card.href !== '#' ? '#EDE5FF' : 'white'
         }
       }}
     >

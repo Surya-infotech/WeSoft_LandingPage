@@ -511,14 +511,14 @@ body {
 
                 &.demo-owner-btn,
                 &.demo-manager-btn {
-                    background: color-mix(in srgb, var(--primary-color, #1b8a36) 8%, #ffffff);
-                    color: var(--primary-color, #1b8a36);
-                    border-color: color-mix(in srgb, var(--primary-color, #1b8a36) 30%, transparent);
+                    background: color-mix(in srgb, var(--primary-color, #6200EA) 8%, #ffffff);
+                    color: var(--primary-color, #6200EA);
+                    border-color: color-mix(in srgb, var(--primary-color, #6200EA) 30%, transparent);
 
                     &:hover {
-                        background: color-mix(in srgb, var(--primary-color, #1b8a36) 15%, #ffffff);
-                        border-color: var(--primary-color, #1b8a36);
-                        box-shadow: 0 4px 14px color-mix(in srgb, var(--primary-color, #1b8a36) 20%, transparent);
+                        background: color-mix(in srgb, var(--primary-color, #6200EA) 15%, #ffffff);
+                        border-color: var(--primary-color, #6200EA);
+                        box-shadow: 0 4px 14px color-mix(in srgb, var(--primary-color, #6200EA) 20%, transparent);
 
                         .demo-btn-icon {
                             transform: scale(1.12);

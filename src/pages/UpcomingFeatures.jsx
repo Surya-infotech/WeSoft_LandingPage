@@ -140,7 +140,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Enforce opening windows, day-offs, and scheduled kitchen breaks across every app—with selective after-hours Delivery/Pickup whitelists.',
     link: '/features/branch-operating-hours',
     icon: <OperatingHoursIcon sx={{ fontSize: 24 }} />,
-    color: '#14b8a6'
+    color: '#6200EA'
   },
   {
     title: 'Table Turn 7-Day Heatmap',
@@ -188,7 +188,7 @@ const RECENTLY_SHIPPED_FEATURES = [
     description: 'Launch recurring restaurant memberships with VIP badges, order-type perks, daily/weekly/monthly item allowances, PDF membership invoices, and Membership Reports.',
     link: '/features/membership-system',
     icon: <MembershipIcon sx={{ fontSize: 24 }} />,
-    color: '#0d9488'
+    color: '#6200EA'
   },
   {
     title: 'Loyalty & Rewards Program',
