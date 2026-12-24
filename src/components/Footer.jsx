@@ -134,7 +134,7 @@ const Footer = () => {
   ];
 
   const companyLinks = [
-    { name: `Why ${softwareName || 'WeSoft'}`, icon: <StarIcon />, href: '/why-savoryops' },
+    { name: `Why ${softwareName || 'WeSoft'}`, icon: <StarIcon />, href: '/why-wesoft' },
     { name: 'About Us', icon: <InfoOutlinedIcon />, href: '/about-us' },
     { name: 'Blog & Articles', icon: <MenuBookIcon />, href: '/blog' },
     { name: 'Subscription Plans', icon: <AttachMoneyIcon />, href: '/pricing' },

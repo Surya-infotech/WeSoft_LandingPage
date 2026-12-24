@@ -276,7 +276,7 @@ const Navigation = () => {
     {
       title: 'Why WeSoft',
       description: 'Enterprise speed, open hardware & zero locked-in fees',
-      path: '/why-savoryops',
+      path: '/why-wesoft',
       icon: <InfoOutlinedIcon fontSize="small" />,
       iconColor: '#6200EA',
       bgColor: 'rgba(98, 0, 234, 0.1)'
@@ -329,7 +329,7 @@ const Navigation = () => {
       location.pathname === item.path ||
       (item.path === '/blog' && location.pathname.startsWith('/blog')) ||
       (item.path === '/faq' && (location.pathname === '/faqs' || location.pathname === '/faq')) ||
-      (item.path === '/why-savoryops' && (location.pathname === '/why-us' || location.pathname === '/why-savoryops'))
+      (item.path === '/why-wesoft' && (location.pathname === '/why-us' || location.pathname === '/why-wesoft'))
   );
 
   return (
@@ -985,7 +985,7 @@ const Navigation = () => {
                 location.pathname === item.path ||
                 (item.path === '/blog' && location.pathname.startsWith('/blog')) ||
                 (item.path === '/faq' && (location.pathname === '/faqs' || location.pathname === '/faq')) ||
-                (item.path === '/why-savoryops' && (location.pathname === '/why-us' || location.pathname === '/why-savoryops'));
+                (item.path === '/why-wesoft' && (location.pathname === '/why-us' || location.pathname === '/why-wesoft'));
 
               return (
                 <Box
@@ -1379,7 +1379,7 @@ const Navigation = () => {
                       location.pathname === item.path ||
                       (item.path === '/blog' && location.pathname.startsWith('/blog')) ||
                       (item.path === '/faq' && (location.pathname === '/faqs' || location.pathname === '/faq')) ||
-                      (item.path === '/why-savoryops' && (location.pathname === '/why-us' || location.pathname === '/why-savoryops'));
+                      (item.path === '/why-wesoft' && (location.pathname === '/why-us' || location.pathname === '/why-wesoft'));
 
                     return (
                       <Link

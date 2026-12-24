@@ -1,7 +1,7 @@
 // Why WeSoft Page Styles
 // Modern, premium, responsive styling for WeSoft benefits and competitor comparison
 
-.why-savoryops-page {
+.why-wesoft-page {
   background:
     radial-gradient(circle at 10% 8%, rgba(98, 0, 234, 0.05), transparent 30%),
     radial-gradient(circle at 90% 12%, rgba(167, 139, 250, 0.08), transparent 32%),
@@ -167,7 +167,7 @@
   }
 }
 
-.why-savoryops-page {
+.why-wesoft-page {
 
   // Section Headers Common
   .section-badge-header {
@@ -418,7 +418,7 @@
             text-transform: uppercase;
             letter-spacing: 0.04em;
 
-            &.savoryops-column-header {
+            &.wesoft-column-header {
               background: linear-gradient(180deg, rgba(98, 0, 234, 0.14), rgba(98, 0, 234, 0.04));
               color: var(--primary-color);
               border-left: 2px solid rgba(98, 0, 234, 0.3);
@@ -474,7 +474,7 @@
                 }
               }
 
-              &.savoryops-data-cell {
+              &.wesoft-data-cell {
                 background: rgba(98, 0, 234, 0.04);
                 border-left: 2px solid rgba(98, 0, 234, 0.2);
                 border-right: 2px solid rgba(98, 0, 234, 0.2);
@@ -706,7 +706,7 @@
   }
 }
 
-// Final Call to Action (Shared across WhySavoryOps, AboutUs, Blog, etc.)
+// Final Call to Action (Shared across WhyWeSoft, AboutUs, Blog, etc.)
 .why-final-cta {
   padding: 60px 0 20px 0;
 

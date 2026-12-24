@@ -113,7 +113,7 @@ const AboutUs = () => {
   ];
 
   return (
-    <Box className="why-savoryops-page about-us-page">
+    <Box className="why-wesoft-page about-us-page">
       <SEOHead
         title={`About Us - ${name} | Our Mission, Story & Team`}
         description={`Learn how ${name} empowers restaurants worldwide with an all-in-one cloud POS, multi-branch kitchen display, and real-time inventory management platform.`}

@@ -10,7 +10,7 @@ const BASE_URL = 'https://website.savoryops.com';
 const staticRoutes = [
   '/',
   '/features',
-  '/why-savoryops',
+  '/why-wesoft',
   '/pricing',
   '/upcoming-features',
   '/about-us',
@@ -76,7 +76,7 @@ function getRouteMetadata(route) {
     '/features/digital-invoice-download',
     '/features/help-center',
     '/features/customer-reviews',
-    '/why-savoryops',
+    '/why-wesoft',
     '/upcoming-features',
     '/resources/food-cost-percentage-guide'
   ];
