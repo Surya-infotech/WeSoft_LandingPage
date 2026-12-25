@@ -449,14 +449,14 @@ const RefundPolicy = () => {
                 <AccessTimeIcon className="contact-icon" />
                 <Box className="contact-label">Response SLA</Box>
                 <Box className="contact-value">24–48 Business Hours</Box>
-                <Box className="contact-desc">Operating Hours: Mon–Sat (9:30 AM – 6:30 PM IST)</Box>
+                <Box className="contact-desc">Operating Hours: Mon–Sat (9:30 AM – 6:30 PM AZT)</Box>
               </Box>
 
               <Box className="contact-box">
                 <VerifiedUserIcon className="contact-icon" />
                 <Box className="contact-label">Registered Headquarters</Box>
-                <Box className="contact-value">WeSoft Technologies</Box>
-                <Box className="contact-desc">Surat, Gujarat, India</Box>
+                <Box className="contact-value">VVE AZ LLC</Box>
+                <Box className="contact-desc">AZ1073, Azerbaijan, Baku, H.Aliyev ave.152 &bull; +994702253555</Box>
               </Box>
             </Box>
           </Box>

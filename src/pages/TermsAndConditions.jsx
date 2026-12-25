@@ -349,7 +349,7 @@ const TermsAndConditions = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              These Terms and Conditions shall be governed by and construed in accordance with the statutory laws of India, without regard to its conflict of law principles. Any legal suit, action, or proceeding arising out of or relating to these Terms or software services shall be subject to the exclusive jurisdiction of the competent courts in Surat, Gujarat, India.
+              These Terms and Conditions shall be governed by and construed in accordance with the statutory laws of the Republic of Azerbaijan, without regard to its conflict of law principles. Any legal suit, action, or proceeding arising out of or relating to these Terms or software services shall be subject to the exclusive jurisdiction of the competent courts in Baku, Azerbaijan.
             </Typography>
           </Box>
 
@@ -375,6 +375,7 @@ const TermsAndConditions = () => {
                 </Box>
                 <Typography variant="body2" className="card-body">
                   <strong>info@wesoft.az</strong><br />
+                  +994702253555<br />
                   Response within 24-48 business hours.
                 </Typography>
               </Box>
@@ -385,9 +386,9 @@ const TermsAndConditions = () => {
                   <span className="card-title">Corporate Headquarters</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
-                  WeSoft SaaS Headquarters<br />
-                  Surat, Gujarat, India<br />
-                  Pin Code: 395004
+                  VVE AZ LLC<br />
+                  H.Aliyev ave.152, Baku<br />
+                  AZ1073, Azerbaijan
                 </Typography>
               </Box>
 

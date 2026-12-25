@@ -630,8 +630,8 @@ const PrivacyPolicy = () => {
               <Box className="contact-box">
                 <LocationOnIcon className="contact-icon" />
                 <Box className="contact-label">Headquarters</Box>
-                <Box className="contact-value">WeSoft Technologies</Box>
-                <Box className="contact-desc">Surat, Gujarat, India</Box>
+                <Box className="contact-value">VVE AZ LLC</Box>
+                <Box className="contact-desc">AZ1073, Azerbaijan, Baku, H.Aliyev ave.152 &bull; +994702253555</Box>
               </Box>
             </Box>
           </Box>

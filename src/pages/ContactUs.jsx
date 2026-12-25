@@ -99,7 +99,7 @@ const ContactUs = () => {
     if (generalSetting.countryname) addressParts.push(generalSetting.countryname);
     if (generalSetting.postalcode) addressParts.push(generalSetting.postalcode);
     const addressLine =
-      addressParts.length > 0 ? addressParts.join(', ') : 'Surat, Gujarat, India';
+      addressParts.length > 0 ? addressParts.join(', ') : 'AZ1073, Azerbaijan, Baku, H.Aliyev ave.152';
 
     return [
       {
