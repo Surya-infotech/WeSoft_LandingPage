@@ -376,7 +376,7 @@ const DataDeletionPolicy = () => {
                 <SecurityIcon className="contact-icon" />
                 <Box className="contact-label">Security &amp; Support</Box>
                 <Box className="contact-value">
-                  <a href="mailto:info@savoryops.com">info@savoryops.com</a>
+                  <a href="mailto:info@wesoft.az">info@wesoft.az</a>
                 </Box>
                 <Box className="contact-desc">Helpdesk and account troubleshooting</Box>
               </Box>

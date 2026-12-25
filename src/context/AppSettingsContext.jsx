@@ -4,7 +4,7 @@ const AppSettingsContext = createContext(null);
 
 const emptyGeneralSetting = {
   description: 'WeSoft is an all-in-one, cloud-based system to streamline multi-location restaurant operations.',
-  email: 'info@savoryops.com',
+  email: 'info@wesoft.az',
   phone: '+91 7621908664',
   version: '3.1.0',
   copyright: '@2026 All Rights reserved',

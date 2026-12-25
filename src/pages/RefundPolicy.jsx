@@ -199,7 +199,7 @@ const RefundPolicy = () => {
                 </Typography>
                 <Typography variant="body2">
                   <strong>Option A (Self-Service):</strong> Navigate to <em>Settings &rarr; Subscriptions &amp; Billing &rarr; Cancel Plan</em> in your {brand} web back-office dashboard.<br />
-                  <strong>Option B (Email Request):</strong> Send an email from your registered merchant email address to <strong>info@savoryops.com</strong> requesting cancellation.
+                  <strong>Option B (Email Request):</strong> Send an email from your registered merchant email address to <strong>info@wesoft.az</strong> requesting cancellation.
                 </Typography>
               </Box>
             </Box>
@@ -381,7 +381,7 @@ const RefundPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              If you notice an unexpected charge or discrepancy on your card or bank statement associated with {brand}, we strongly encourage you to contact our billing team first at <strong>info@savoryops.com</strong> before opening a formal chargeback dispute with your bank.
+              If you notice an unexpected charge or discrepancy on your card or bank statement associated with {brand}, we strongly encourage you to contact our billing team first at <strong>info@wesoft.az</strong> before opening a formal chargeback dispute with your bank.
             </Typography>
             <Typography variant="body1" className="section-content">
               Bank chargeback investigations can take 60 to 90 days to resolve, during which your account may be placed on hold. Directly contacting our team allows us to review logs and issue an immediate resolution within 24 to 48 hours.
@@ -440,7 +440,7 @@ const RefundPolicy = () => {
                 <ContactSupportIcon className="contact-icon" />
                 <Box className="contact-label">Billing Desk</Box>
                 <Box className="contact-value">
-                  <a href="mailto:info@savoryops.com">info@savoryops.com</a>
+                  <a href="mailto:info@wesoft.az">info@wesoft.az</a>
                 </Box>
                 <Box className="contact-desc">Invoicing, refund claims &amp; payment reconciliation</Box>
               </Box>
