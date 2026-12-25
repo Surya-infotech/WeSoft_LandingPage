@@ -231,7 +231,7 @@ const Navigation = () => {
       },
       items: [
         {
-          text: '6-in-1 Employee Mobile App',
+          text: 'WeSoft Crew — 6-in-1 Staff App',
           description: 'Waiter, captain, kitchen, driver & manager suite in one',
           path: '/features/employee-mobile-app',
           icon: <PhoneIcon fontSize="small" />,
@@ -239,7 +239,7 @@ const Navigation = () => {
           badgeColor: '#2563eb'
         },
         {
-          text: 'Customer Mobile App & QR',
+          text: 'WeSoft 360 — Diner App & QR',
           description: 'Contactless dynamic QR code ordering, payments & loyalty',
           path: '/features/customer-mobile-app',
           icon: <MobileFriendlyIcon fontSize="small" />

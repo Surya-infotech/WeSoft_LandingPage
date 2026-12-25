@@ -79,8 +79,8 @@ const SYSTEM_MODULES = [
   },
   {
     id: 'employee-app',
-    name: '6-in-1 Adaptive Staff Mobile App (v1.0.0)',
-    tabLabel: 'Employee App',
+    name: 'WeSoft Crew — 6-in-1 Staff Mobile App (v1.0.0)',
+    tabLabel: 'WeSoft Crew',
     badge: 'Multi-Role Staff Terminal',
     icon: <PhoneIphoneIcon />,
     targetRoles: ['Waiters', 'Cashiers', 'Line Chefs', 'Head Chefs', 'Hosts', 'Delivery Drivers'],
@@ -96,15 +96,15 @@ const SYSTEM_MODULES = [
       'Delivery Mode & Branch Hours: GPS Delivery Routing, Doorstep Completion & Operating Hours Sync'
     ],
     primaryLink: '/features/employee-mobile-app',
-    primaryLinkText: 'Explore Employee App',
+    primaryLinkText: 'Explore WeSoft Crew',
     secondaryLink: '/features/hrms-management',
     secondaryLinkText: 'Staff HRMS & Shifts',
     image: '/images/features/waiter-mobile-pos.jpg'
   },
   {
     id: 'user-app',
-    name: 'Customer & Diner Mobile App (v1.0.0)',
-    tabLabel: 'Customer App',
+    name: 'WeSoft 360 — Diner Mobile App (v1.0.0)',
+    tabLabel: 'WeSoft 360',
     badge: 'Native Diner Experience',
     icon: <QrCodeScannerIcon />,
     targetRoles: ['In-House Diners', 'Takeout Guests', 'Delivery Customers', 'Loyalty Members'],
@@ -120,7 +120,7 @@ const SYSTEM_MODULES = [
       'Passwordless Phone Number & AWS SNS SMS OTP Login with BranchSelection & HTML/PDF Invoices'
     ],
     primaryLink: '/features/customer-mobile-app',
-    primaryLinkText: 'Customer App Details',
+    primaryLinkText: 'Explore WeSoft 360',
     secondaryLink: '/features/branch-operating-hours',
     secondaryLinkText: 'Branch Hours & Deals',
     image: '/images/features/qr-ordering.jpg'

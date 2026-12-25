@@ -130,7 +130,7 @@ const PrivacyPolicy = () => {
               <Box className="feature-card">
                 <Box className="card-top">
                   <span className="card-badge badge-mobile">Mobile &amp; Web</span>
-                  <span className="card-title">UserApp (Diners)</span>
+                  <span className="card-title">WeSoft 360 (Diners)</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
                   Zero-download QR menu and native consumer application enabling table-specific contactless self-ordering, customized dish modifiers, split bill settlement, and digital receipt delivery.
@@ -140,7 +140,7 @@ const PrivacyPolicy = () => {
               <Box className="feature-card">
                 <Box className="card-top">
                   <span className="card-badge badge-ops">Operations</span>
-                  <span className="card-title">EmployeeApp &amp; KDS</span>
+                  <span className="card-title">WeSoft Crew &amp; KDS</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
                   Handheld tableside ordering for waitstaff, PIN clock-in shifts, and real-time digital Kitchen Order Ticket (KOT) routing to station-specific Kitchen Display Systems (KDS).
@@ -227,7 +227,7 @@ const PrivacyPolicy = () => {
 
             <Box className="subsection">
               <Typography variant="h3" className="subsection-title">
-                2. Diner & Customer Data (UserApp & Contactless QR Menus)
+                2. Diner & Customer Data (WeSoft 360 & Contactless QR Menus)
               </Typography>
               <ul>
                 <li><strong>Account Credentials:</strong> Mobile phone number used for passwordless 6-digit SMS OTP verification, and optional user profile display name.</li>
@@ -240,7 +240,7 @@ const PrivacyPolicy = () => {
 
             <Box className="subsection">
               <Typography variant="h3" className="subsection-title">
-                3. Restaurant Employee & Staff Data (EmployeeApp & KDS)
+                3. Restaurant Employee & Staff Data (WeSoft Crew & KDS)
               </Typography>
               <ul>
                 <li><strong>Personnel Identifiers:</strong> First name, last name, assigned operational role (e.g., General Manager, Cashier, Waiter, Chef, Head Chef, Host, Delivery Driver), and contact phone number.</li>
@@ -287,13 +287,13 @@ const PrivacyPolicy = () => {
                 <tbody>
                   <tr>
                     <td><strong>Camera</strong></td>
-                    <td>UserApp &amp; EmployeeApp</td>
+                    <td>WeSoft 360 &amp; WeSoft Crew</td>
                     <td>Scanning table QR codes to dynamically link customer orders to specific physical tables or bar seating areas.</td>
                     <td>Live optical camera feed is processed locally on-device. No images, video recordings, or facial data are ever captured, transmitted, or saved.</td>
                   </tr>
                   <tr>
                     <td><strong>Photo Library / Storage</strong></td>
-                    <td>UserApp &amp; EmployeeApp</td>
+                    <td>WeSoft 360 &amp; WeSoft Crew</td>
                     <td>Allows diners and staff members to choose an optional custom profile avatar picture from device gallery.</td>
                     <td>Access is strictly limited to the single image file selected by the user. The avatar is uploaded to private AWS S3 buckets and can be purged at any time.</td>
                   </tr>

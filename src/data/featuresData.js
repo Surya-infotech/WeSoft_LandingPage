@@ -1470,8 +1470,8 @@ export const FEATURES_DATA = {
       'Delivery Driver Mode: Assigned dispatch queue, turn-by-turn GPS navigation, in-app customer calling, and doorstep payment confirmation.'
     ],
     faqs: [
-      { question: 'Does each employee need to download a different app from the app store?', answer: 'No. Every staff member downloads the same "WeSoft Employee App". Once they sign in with their credentials, the app detects their assigned role and displays only the features relevant to their job.' },
-      { question: 'What platforms is the Employee App available on?', answer: 'The WeSoft Employee App runs smoothly on both iOS (iPhones/iPads) and Android phones/tablets.' },
+      { question: 'Does each employee need to download a different app from the app store?', answer: 'No. Every staff member downloads the same "WeSoft Crew" app. Once they sign in with their credentials, the app detects their assigned role and displays only the features relevant to their job.' },
+      { question: 'What platforms is WeSoft Crew available on?', answer: 'WeSoft Crew runs smoothly on both iOS (iPhones/iPads) and Android phones/tablets.' },
       { question: 'Can an employee with multiple roles switch modes?', answer: 'Yes. If a staff member is assigned multiple roles (for instance, Manager and Cashier), they can toggle between authorized roles directly within the app profile settings.' },
       { question: 'What network requirements are needed for the Employee App?', answer: 'The app is optimized for low-bandwidth environments, consuming minimal data while ensuring lightning-fast updates across waitstaff, kitchen display, and cashier stations.' }
     ],
@@ -1481,7 +1481,7 @@ export const FEATURES_DATA = {
   'customer-mobile-app': {
     id: 'customer-mobile-app',
     badge: 'Diner Loyalty & QR',
-    title: 'Customer Mobile App & Live Order Tracking System',
+    title: 'WeSoft 360 — Customer Mobile App & Live Order Tracking System',
     metaTitle: 'Restaurant Customer Mobile App & Online Ordering | WeSoft',
     metaDescription: 'Delight diners with branded digital menu browsing, QR table ordering, curbside pickup, home delivery with live 5-stage progress tracking, and 1-click reorders.',
     primaryKeyword: 'Restaurant Customer Mobile App',
@@ -1495,7 +1495,7 @@ export const FEATURES_DATA = {
     ],
     h1: 'Branded Customer Mobile Ordering & Real-Time Order Tracking App',
     subtitle: 'Engage diners with digital menu browsing, contactless QR ordering, takeout, home delivery, 5-stage live order tracking, and table reservations.',
-    overview: 'Third-party delivery platforms charge exorbitant 25% to 35% commission fees while keeping your valuable customer relationship data. The WeSoft Customer Mobile App gives you direct, commission-free digital ordering for Dine-In, Takeaway, and Home Delivery. Diners enjoy visual food menus with dietary filters, real-time step-by-step order tracking, advance table reservations, and 1-tap reordering of their favorite dishes.',
+    overview: 'Third-party delivery platforms charge exorbitant 25% to 35% commission fees while keeping your valuable customer relationship data. WeSoft 360 (our Customer Mobile App) gives you direct, commission-free digital ordering for Dine-In, Takeaway, and Home Delivery. Diners enjoy visual food menus with dietary filters, real-time step-by-step order tracking, advance table reservations, and 1-tap reordering of their favorite dishes.',
     benefits: [
       { title: 'Zero Third-Party Commissions', desc: 'Retain 100% of your delivery and takeout revenue without paying 30% aggregator platform fees.' },
       { title: 'Seamless QR Table Ordering', desc: 'Diners scan table QR codes to browse the menu, customize items, and place orders directly from their personal phones.' },
@@ -1722,7 +1722,7 @@ export const FEATURES_DATA = {
       'Contactless Doorstep Proof of Delivery: Mark orders as delivered with customer signature or driver timestamp verification.'
     ],
     faqs: [
-      { question: 'Do my delivery drivers need separate hardware or devices?', answer: 'No. Delivery drivers simply install the WeSoft Employee App on their Android or iOS smartphone. Logging in with their driver credentials automatically presents the optimized delivery screen.' },
+      { question: 'Do my delivery drivers need separate hardware or devices?', answer: 'No. Delivery drivers simply install WeSoft Crew on their Android or iOS smartphone. Logging in with their driver credentials automatically presents the optimized delivery screen.' },
       { question: 'How does Cash on Delivery (COD) reconciliation work?', answer: 'When an order is marked as Cash on Delivery, the system logs the exact payable amount against the assigned driver. Upon returning to the restaurant, the cashier opens the Driver Reconciliation screen, accepts the cash, and balances the order.' },
       { question: 'Can customers track their delivery driver in real time?', answer: 'Yes. Diners using the WeSoft User Website or Customer Mobile App receive live status notifications and step-by-step order progress tracking.' }
     ],
@@ -2506,7 +2506,7 @@ export const FEATURES_DATA = {
     features: [
       'Unified Customer 360° Profile in Owner Web with paginated multi-module timeline tabs and channel breakdowns',
       'Preset & custom VIP/dietary tags (VIP, Regular, Corporate, Nut Allergy, Gluten Free, Vegan, Halal, etc.)',
-      'Live GuestInsightStrip & Customer Search inside WeSoft Employee App for Waiter and Cashier flows',
+      'Live GuestInsightStrip & Customer Search inside WeSoft Crew for Waiter and Cashier flows',
       '1-click Customer 360° PDF dossier generator for executive and hospitality review'
     ],
     faqs: [
@@ -2546,8 +2546,8 @@ export const FEATURES_DATA = {
       'AI Insights Hub covering Reorder Forecasts, Demand Forecasts, Anomaly Alerts, Menu Optimization, and Staffing Plans with severity & status tracking',
       '1-Click Draft Purchase Order creation directly from AI Reorder Suggestion cards',
       'Generative AI Menu Content Writer (Add/Edit Item) and AI Campaign Copywriter (promo headlines, SMS, WhatsApp & email copy)',
-      'Zero-latency AI Item Pairing & Upsell Strip inside Owner POS Cart Sidebar and WeSoft Employee App (v1.0.0) Waiter & Cashier carts',
-      'Natural-language AI Smart Dish Search ("veg starters under 250") and AI Cart Recommendations on Dedicated Customer Website and Customer Mobile App (v1.0.0)',
+      'Zero-latency AI Item Pairing & Upsell Strip inside Owner POS Cart Sidebar and WeSoft Crew (v1.0.0) Waiter & Cashier carts',
+      'Natural-language AI Smart Dish Search ("veg starters under 250") and AI Cart Recommendations on Dedicated Customer Website and WeSoft 360 (v1.0.0)',
       'Included as a modular capability in WeSoft subscription plans and add-ons with per-plan AI controls'
     ],
     faqs: [

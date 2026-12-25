@@ -138,7 +138,7 @@ const DataDeletionPolicy = () => {
                   <span className="card-title">Diners &amp; Mobile Guests</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
-                  Diners registered on <strong>UserApp</strong> or our contactless QR web app can permanently delete their personal consumer accounts, purging their phone records, order logs, dish ratings, and profile avatars.
+                  Diners registered on <strong>WeSoft 360</strong> or our contactless QR web app can permanently delete their personal consumer accounts, purging their phone records, order logs, dish ratings, and profile avatars.
                 </Typography>
               </Box>
 
@@ -148,7 +148,7 @@ const DataDeletionPolicy = () => {
                   <span className="card-title">Staff, Cashiers &amp; Waiters</span>
                 </Box>
                 <Typography variant="body2" className="card-body">
-                  Restaurant staff registered on <strong>EmployeeApp</strong> can permanently delete their personal profiles, disconnecting their phone credentials, profile pictures, and individual activity logs.
+                  Restaurant staff registered on <strong>WeSoft Crew</strong> can permanently delete their personal profiles, disconnecting their phone credentials, profile pictures, and individual activity logs.
                 </Typography>
               </Box>
 
@@ -235,7 +235,7 @@ const DataDeletionPolicy = () => {
               </Typography>
             </Box>
             <Typography variant="body1" className="section-content">
-              Both the <strong>WeSoft UserApp</strong> and <strong>EmployeeApp</strong> feature a direct self-service account deletion workflow. Because WeSoft uses modern passwordless phone authentication, your account deletion is verified via a secure <strong>AWS SNS SMS One-Time Password (OTP)</strong> sent to your registered mobile number:
+              Both <strong>WeSoft 360</strong> and <strong>WeSoft Crew</strong> feature a direct self-service account deletion workflow. Because WeSoft uses modern passwordless phone authentication, your account deletion is verified via a secure <strong>AWS SNS SMS One-Time Password (OTP)</strong> sent to your registered mobile number:
             </Typography>
 
             <Box className="steps-flow">
@@ -244,7 +244,7 @@ const DataDeletionPolicy = () => {
                 <Box className="step-details">
                   <Box className="step-title">Navigate to Settings</Box>
                   <Box className="step-desc">
-                    Open the WeSoft UserApp or EmployeeApp on your iOS or Android device. Tap your <strong>Profile</strong> tab and select <strong>Settings &rarr; Delete Account</strong>.
+                    Open WeSoft 360 or WeSoft Crew on your iOS or Android device. Tap your <strong>Profile</strong> tab and select <strong>Settings &rarr; Delete Account</strong>.
                   </Box>
                 </Box>
               </Box>

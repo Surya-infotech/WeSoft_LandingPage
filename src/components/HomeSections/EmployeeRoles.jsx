@@ -70,13 +70,13 @@ const EmployeeRoles = () => {
       <Container maxWidth="lg">
         <Box className="employee-roles-header">
           <Box className="employee-roles-badge">
-            <Chip icon={<RolesSectionIcon />} label="Employee App" className="employee-roles-badge-chip" />
+            <Chip icon={<RolesSectionIcon />} label="WeSoft Crew" className="employee-roles-badge-chip" />
           </Box>
           <Typography variant="h2" component="h2" className="employee-roles-title">
             Role-Based Employee Access
           </Typography>
           <Typography variant="h5" className="employee-roles-subtitle">
-            Assign the right permissions in the employee app — from branch managers and front-of-house to kitchen and delivery
+            Assign the right permissions in WeSoft Crew — from branch managers and front-of-house to kitchen and delivery
           </Typography>
         </Box>
 

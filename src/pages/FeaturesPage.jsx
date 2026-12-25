@@ -242,7 +242,7 @@ const DETAILED_FEATURES = [
     priority: 9,
     category: 'mobile-apps',
     icon: <PhoneIcon sx={ICON_SIZE} />,
-    title: '6-in-1 Employee Mobile App',
+    title: 'WeSoft Crew (6-in-1 Staff App)',
     subtitle: 'Universal Role-Adaptive App (v1.0.0)',
     description:
       '6 staff modes with AI Upsell Strip, Camera Barcode & Stock Count scanning (offline queue), Weight Entry, Pay-by-QR Links, Coupons, Rewards, Gift Cards, Guest Insights & HRMS Time Clock.'
@@ -252,7 +252,7 @@ const DETAILED_FEATURES = [
     priority: 10,
     category: 'mobile-apps',
     icon: <MobileFriendlyIcon sx={ICON_SIZE} />,
-    title: 'Customer Mobile App',
+    title: 'WeSoft 360 (Customer App)',
     subtitle: 'AI Search, Ordering & Wallets (v1.0.0)',
     description:
       'Commission-free ordering with AI Smart Dish Search, AI Cart Recommendations, HomeMenuShowcase, Weight Selector, Coupons, Membership Cards, Rewards, Gift Card QR & Cashback Wallet, and post-order Bill Pay.'
@@ -285,7 +285,7 @@ const DETAILED_FEATURES = [
     title: 'Real-Time QR Waiter Call',
     subtitle: '5 Assistance Modes & Push Alerts',
     description:
-      'Seated diners call waiters for refills, cutlery, cleaning, or the bill (60s anti-spam cooldown) with 1-tap Employee App acknowledgement.'
+      'Seated diners call waiters for refills, cutlery, cleaning, or the bill (60s anti-spam cooldown) with 1-tap WeSoft Crew acknowledgement.'
   },
   {
     id: 'table-reservation',
@@ -632,7 +632,7 @@ const DETAILED_FEATURES = [
     title: 'Customer 360° & Guest Insights',
     subtitle: 'Unified Diner CRM & PDF Dossier',
     description:
-      'Cross-channel guest timeline (Orders, Bookings, Rewards, Gift Cards & Wallet), VIP/allergy tags, Employee App Guest Insights, and 1-click PDF export.'
+      'Cross-channel guest timeline (Orders, Bookings, Rewards, Gift Cards & Wallet), VIP/allergy tags, WeSoft Crew Guest Insights, and 1-click PDF export.'
   },
   {
     id: 'referral-system',

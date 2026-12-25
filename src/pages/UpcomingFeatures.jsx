@@ -49,7 +49,7 @@ const RECENTLY_SHIPPED_FEATURES = [
   {
     title: 'Real-Time Push Alerts',
     subtitle: 'Firebase FCM & Expo Push',
-    description: 'Instant audible sound chimes and persistent notification center across Owner Web, Customer Website, Employee App, and Diner App.',
+    description: 'Instant audible sound chimes and persistent notification center across Owner Web, Customer Website, WeSoft Crew, and WeSoft 360.',
     link: '/features/push-notifications',
     icon: <PushNotificationIcon sx={{ fontSize: 24 }} />,
     color: '#6200EA'
@@ -129,7 +129,7 @@ const RECENTLY_SHIPPED_FEATURES = [
   {
     title: 'QR Waiter Call & Assistance',
     subtitle: 'Diner Request → Staff Banner',
-    description: 'Seated QR guests trigger 5 service requests (with 60s anti-spam cooldown), firing push alerts and live "On My Way" banners in Employee App.',
+    description: 'Seated QR guests trigger 5 service requests (with 60s anti-spam cooldown), firing push alerts and live "On My Way" banners in WeSoft Crew.',
     link: '/features/waiter-call-assistance',
     icon: <WaiterCallIcon sx={{ fontSize: 24 }} />,
     color: '#f59e0b'
@@ -161,7 +161,7 @@ const RECENTLY_SHIPPED_FEATURES = [
   {
     title: 'Omnichannel Coupon Engine',
     subtitle: 'Web, App, POS & Usage Reports',
-    description: 'Business/branch-scoped coupons across Website, Customer App, Owner POS & Employee App with Available Coupons drawers, audit logs, and Coupon Usage Reports.',
+    description: 'Business/branch-scoped coupons across Website, WeSoft 360, Owner POS & WeSoft Crew with Available Coupons drawers, audit logs, and Coupon Usage Reports.',
     link: '/features/coupon',
     icon: <CouponIcon sx={{ fontSize: 24 }} />,
     color: '#f59e0b'
@@ -193,7 +193,7 @@ const RECENTLY_SHIPPED_FEATURES = [
   {
     title: 'Loyalty & Rewards Program',
     subtitle: 'Points Earn, Catalog & POS Sync',
-    description: 'Award points per spend with branch rate overrides and let guests redeem free items or discounts across POS, Employee App, Customer App, and Website.',
+    description: 'Award points per spend with branch rate overrides and let guests redeem free items or discounts across POS, WeSoft Crew, WeSoft 360, and Website.',
     link: '/features/loyalty-rewards',
     icon: <RewardsIcon sx={{ fontSize: 24 }} />,
     color: '#f97316'
@@ -217,7 +217,7 @@ const RECENTLY_SHIPPED_FEATURES = [
   {
     title: 'Physical Stock Counts',
     subtitle: 'Blind Audits & Offline Camera',
-    description: 'Branch stock count sessions with blind-count permissions, variance approvals, USB scanning, and offline mobile camera counting in Employee App.',
+    description: 'Branch stock count sessions with blind-count permissions, variance approvals, USB scanning, and offline mobile camera counting in WeSoft Crew.',
     link: '/features/physical-stock-counts',
     icon: <StockCountIcon sx={{ fontSize: 24 }} />,
     color: '#6200EA'
@@ -225,7 +225,7 @@ const RECENTLY_SHIPPED_FEATURES = [
   {
     title: 'Customer 360° & Guest Insights',
     subtitle: 'Unified Timeline & Post-Order Bill Pay',
-    description: 'Full guest 360° timelines with PDF export, VIP/allergy tags, live Employee App Guest Insights, and online OrderPayBillModal bill settlement.',
+    description: 'Full guest 360° timelines with PDF export, VIP/allergy tags, live WeSoft Crew Guest Insights, and online OrderPayBillModal bill settlement.',
     link: '/features/customer-360-crm',
     icon: <Customer360Icon sx={{ fontSize: 24 }} />,
     color: '#ec4899'

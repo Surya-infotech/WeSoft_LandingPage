@@ -115,7 +115,7 @@ const FEATURES = [
     icon: <StockCountIcon />,
     title: 'Physical Stock Counts',
     description:
-      'Blind-count inventory audits, variance cost approvals, USB scanning, and offline-capable mobile camera counting in Employee App.',
+      'Blind-count inventory audits, variance cost approvals, USB scanning, and offline-capable mobile camera counting in WeSoft Crew.',
   },
 
   // Tier 2: Ordering & Customer Experience
@@ -140,7 +140,7 @@ const FEATURES = [
     icon: <WaiterCallIcon />,
     title: 'Table Waiter Call & Alerts',
     description:
-      'Guests tap Call Waiter for water, bill, cutlery, or cleaning—sending push alerts and live banners to Employee App waiters.',
+      'Guests tap Call Waiter for water, bill, cutlery, or cleaning—sending push alerts and live banners to WeSoft Crew waiters.',
   },
   {
     id: 'dedicated-restaurant-website',
