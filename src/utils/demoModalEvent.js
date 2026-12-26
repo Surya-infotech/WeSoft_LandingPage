@@ -1,4 +1,4 @@
-export const DEMO_MODAL_EVENT = 'savoryops:open-demo-modal';
+export const DEMO_MODAL_EVENT = 'wesoft:open-demo-modal';
 
 export const openDemoRequestModal = (source = 'landing_page') => {
   if (typeof window !== 'undefined') {
