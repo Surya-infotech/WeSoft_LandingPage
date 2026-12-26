@@ -192,9 +192,9 @@ const SEOHead = ({
         ],
         'sameAs': [
           'https://reviews.capterra.com/products/new/cd4941f7-7adc-4ad9-8652-6766cd4e284d/',
-          'https://www.trustpilot.com/review/savoryops.com',
-          'https://www.linkedin.com/company/savoryops/',
-          'https://www.instagram.com/savoryops'
+          'https://www.trustpilot.com/review/wesoft.az',
+          'https://www.linkedin.com/company/wesoft.az/',
+          'https://www.instagram.com/wesoft.az'
         ],
         'offers': {
           '@type': 'Offer',

@@ -166,7 +166,7 @@ const Footer = () => {
       name: 'Trustpilot',
       score: '4.8',
       badgeColor: '#00B67A',
-      href: 'https://www.trustpilot.com/review/savoryops.com'
+      href: 'https://www.trustpilot.com/review/wesoft.az'
     },
     {
       name: 'Google Profile',
