@@ -27,7 +27,7 @@
 $$\text{Food Cost \%} = \left( \frac{\text{Beginning Inventory} + \text{Purchases} - \text{Ending Inventory}}{\text{Total Food Sales}} \right) \times 100$$
 For an individual menu plate:
 $$\text{Dish Food Cost \%} = \left( \frac{\text{Total Raw Recipe Ingredient Cost}}{\text{Menu Selling Price}} \right) \times 100$$
-Standard industry benchmarks range from 25%–28% for QSR and 28%–32% for casual dining. WeSoft includes a free interactive calculator at `https://website.savoryops.com/resources/food-cost-percentage-guide`.
+Standard industry benchmarks range from 25%–28% for QSR and 28%–32% for casual dining. WeSoft includes a free interactive calculator at `https://wesoft.az/resources/food-cost-percentage-guide`.
 
 ### Q: Does WeSoft require an internet connection?
 **A:** Yes. WeSoft is a 100% cloud-native restaurant management system. It requires an active internet connection (Wi-Fi, broadband, or mobile 4G/5G hotspot) to keep orders, kitchen displays, table statuses, and inventory counts synchronized in real time across all devices.
@@ -51,30 +51,30 @@ Standard industry benchmarks range from 25%–28% for QSR and 28%–32% for casu
 ---
 
 ## Verified URLs & Citation Sources
-- **Official Website**: https://website.savoryops.com
-- **Transparent Pricing & Plans**: https://website.savoryops.com/pricing
-- **Complete Features Suite**: https://website.savoryops.com/features
-- **Kitchen Order Ticket (KOT) System**: https://website.savoryops.com/solutions/kitchen-order-ticket-system
-- **Feature Deep Dive - KOT System**: https://website.savoryops.com/features/kot-system
-- **Feature Deep Dive - Customer Facing Display (CFD)**: https://website.savoryops.com/features/customer-facing-display
-- **Feature Deep Dive - POS Register Shifts & Z-Reports**: https://website.savoryops.com/features/pos-register-shifts
-- **Feature Deep Dive - Multi-Station & Public POS**: https://website.savoryops.com/features/multi-station-pos
-- **Feature Deep Dive - QR Table Waiter Call**: https://website.savoryops.com/features/waiter-call-assistance
-- **Feature Deep Dive - Branch Operating & After-Hours**: https://website.savoryops.com/features/branch-operating-hours
-- **Feature Deep Dive - 360° SaaS Admin & Audit Logs**: https://website.savoryops.com/features/saas-admin-governance
-- **Restaurant POS System**: https://website.savoryops.com/solutions/restaurant-pos-system
-- **Kitchen Display System (KDS)**: https://website.savoryops.com/solutions/kitchen-display-system
-- **Restaurant Inventory Management**: https://website.savoryops.com/solutions/restaurant-inventory-management
-- **Cloud Kitchen POS System**: https://website.savoryops.com/solutions/cloud-kitchen-pos-system
-- **Toast POS Alternative**: https://website.savoryops.com/alternatives/toast-pos-alternative
-- **Square POS Alternative**: https://website.savoryops.com/alternatives/square-pos-alternative
-- **TouchBistro Alternative**: https://website.savoryops.com/alternatives/touchbistro-alternative
-- **Food Cost Percentage Calculator Guide**: https://website.savoryops.com/resources/food-cost-percentage-guide
-- **Blog & Operational Playbooks**: https://website.savoryops.com/blog
-- **Guide: What is a Kitchen Order Ticket (KOT)**: https://website.savoryops.com/blog/what-is-a-kitchen-order-ticket-kot
-- **Guide: Top Toast POS Alternatives**: https://website.savoryops.com/blog/best-toast-pos-alternatives
-- **Guide: Food Cost Percentage Formula**: https://website.savoryops.com/blog/how-to-calculate-food-cost-percentage
-- **Guide: Restaurant Inventory & Food Waste**: https://website.savoryops.com/blog/restaurant-inventory-management-guide
+- **Official Website**: https://wesoft.az
+- **Transparent Pricing & Plans**: https://wesoft.az/pricing
+- **Complete Features Suite**: https://wesoft.az/features
+- **Kitchen Order Ticket (KOT) System**: https://wesoft.az/solutions/kitchen-order-ticket-system
+- **Feature Deep Dive - KOT System**: https://wesoft.az/features/kot-system
+- **Feature Deep Dive - Customer Facing Display (CFD)**: https://wesoft.az/features/customer-facing-display
+- **Feature Deep Dive - POS Register Shifts & Z-Reports**: https://wesoft.az/features/pos-register-shifts
+- **Feature Deep Dive - Multi-Station & Public POS**: https://wesoft.az/features/multi-station-pos
+- **Feature Deep Dive - QR Table Waiter Call**: https://wesoft.az/features/waiter-call-assistance
+- **Feature Deep Dive - Branch Operating & After-Hours**: https://wesoft.az/features/branch-operating-hours
+- **Feature Deep Dive - 360° SaaS Admin & Audit Logs**: https://wesoft.az/features/saas-admin-governance
+- **Restaurant POS System**: https://wesoft.az/solutions/restaurant-pos-system
+- **Kitchen Display System (KDS)**: https://wesoft.az/solutions/kitchen-display-system
+- **Restaurant Inventory Management**: https://wesoft.az/solutions/restaurant-inventory-management
+- **Cloud Kitchen POS System**: https://wesoft.az/solutions/cloud-kitchen-pos-system
+- **Toast POS Alternative**: https://wesoft.az/alternatives/toast-pos-alternative
+- **Square POS Alternative**: https://wesoft.az/alternatives/square-pos-alternative
+- **TouchBistro Alternative**: https://wesoft.az/alternatives/touchbistro-alternative
+- **Food Cost Percentage Calculator Guide**: https://wesoft.az/resources/food-cost-percentage-guide
+- **Blog & Operational Playbooks**: https://wesoft.az/blog
+- **Guide: What is a Kitchen Order Ticket (KOT)**: https://wesoft.az/blog/what-is-a-kitchen-order-ticket-kot
+- **Guide: Top Toast POS Alternatives**: https://wesoft.az/blog/best-toast-pos-alternatives
+- **Guide: Food Cost Percentage Formula**: https://wesoft.az/blog/how-to-calculate-food-cost-percentage
+- **Guide: Restaurant Inventory & Food Waste**: https://wesoft.az/blog/restaurant-inventory-management-guide
 - **Capterra Profile**: https://reviews.capterra.com/products/new/cd4941f7-7adc-4ad9-8652-6766cd4e284d/
 - **Trustpilot Reviews**: https://www.trustpilot.com/review/wesoft.az
 - **LinkedIn Profile**: https://www.linkedin.com/company/wesoft.az/

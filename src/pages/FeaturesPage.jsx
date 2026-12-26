@@ -765,7 +765,7 @@ const FeaturesPage = () => {
       <SEOHead
         title="Restaurant Software Modules & POS Feature Suite | WeSoft"
         description="Explore the complete module & feature suite of WeSoft: Point of Sale (POS), KOT & KDS, Recipe BOM Inventory, 6-in-1 Employee Mobile App, and Multi-Tenant SaaS."
-        canonicalUrl="https://website.savoryops.com/features"
+        canonicalUrl="https://wesoft.az/features"
         keywords={[
           "restaurant POS features",
           "restaurant management modules",

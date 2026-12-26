@@ -39,7 +39,7 @@ const TermsAndConditions = () => {
       <SEOHead
         title={`Terms and Conditions | ${softwareName || 'WeSoft'} SaaS Restaurant OS`}
         description={`Read the official Terms and Conditions for ${softwareName || 'WeSoft'} SaaS platform. Review subscription terms, Razorpay payment gateway processing, merchant obligations, and data rights.`}
-        canonicalUrl="https://website.savoryops.com/terms-and-conditions"
+        canonicalUrl="https://wesoft.az/terms-and-conditions"
         keywords={[
           "WeSoft terms and conditions",
           "restaurant SaaS terms of service",

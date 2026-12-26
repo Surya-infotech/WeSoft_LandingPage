@@ -353,7 +353,7 @@ export const FEATURES_DATA = {
     overview: 'Unlike shared legacy systems where noisy neighbors can slow down performance or risk cross-account data leaks, WeSoft is architected with modern multi-tenant isolation. Each restaurant brand enjoys dedicated data boundaries, high-availability caching, and seamless multi-branch expansion.',
     benefits: [
       { title: 'Data Isolation', desc: 'Your recipes, sales, customer records, and employee data remain strictly partitioned.' },
-      { title: 'Custom Subdomain', desc: 'Brand your administrative URL (e.g. yourbrand.savoryops.com) for professional access.' },
+      { title: 'Custom Subdomain', desc: 'Brand your administrative URL (e.g. yourbrand.wesoft.co.az) for professional access.' },
       { title: '99.9% High Availability', desc: 'Redundant cloud infrastructure eliminates downtime during peak dining hours.' },
       { title: 'Instant Scaling', desc: 'Add new branches and terminals on demand with zero manual database re-provisioning.' }
     ],
@@ -657,7 +657,7 @@ export const FEATURES_DATA = {
     primaryKeyword: 'Custom Subdomain Restaurant Software',
     secondaryKeywords: ['custom subdomain', 'isolated tenant infrastructure', 'restaurant management pos'],
     h1: 'Custom Branded Subdomains for Your Restaurant Entity',
-    subtitle: 'Elevate your brand presence with personalized URLs (e.g., yourrestaurant.savoryops.com) for management and staff access.',
+    subtitle: 'Elevate your brand presence with personalized URLs (e.g., yourrestaurant.wesoft.co.az) for management and staff access.',
     overview: 'Give your restaurant operation a professional corporate identity. WeSoft provisions isolated subdomains for your business account, allowing team members and franchise partners to log in through your customized portal.',
     benefits: [
       { title: 'Professional Identity', desc: 'Staff log in to your dedicated brand URL rather than a generic portal.' },
@@ -1537,10 +1537,10 @@ export const FEATURES_DATA = {
     ],
     h1: 'Automated Tenant Subdomain & Custom Domain DNS Routing Engine',
     subtitle: 'Provision custom branded subdomains and custom restaurant domains instantly with programmatic cloud routing.',
-    overview: 'In enterprise hospitality platforms, restaurant chains and premium operators demand their own customized web address (e.g., pos.myrestaurant.com or branch1.savoryops.com). WeSoft includes integrated cloud DNS automation that programmatically registers and routes restaurant hostnames the instant an account is created or upgraded.',
+    overview: 'In enterprise hospitality platforms, restaurant chains and premium operators demand their own customized web address (e.g., pos.myrestaurant.com or branch1.wesoft.co.az). WeSoft includes integrated cloud DNS automation that programmatically registers and routes restaurant hostnames the instant an account is created or upgraded.',
     benefits: [
       { title: 'Zero Manual DNS Configuration', desc: 'No manual DNS record adding or server restarts needed when new restaurant locations register.' },
-      { title: 'Branded Restaurant Subdomains', desc: 'Tenants instantly receive a dedicated, secure subdomain (e.g. pizzapalace.savoryops.com).' },
+      { title: 'Branded Restaurant Subdomains', desc: 'Tenants instantly receive a dedicated, secure subdomain (e.g. pizzapalace.wesoft.co.az).' },
       { title: 'Custom Branded Domains', desc: 'Enterprise restaurant groups can connect their own branded root or subdomains.' },
       { title: 'High-Availability Cloud Scalability', desc: 'Built on redundant cloud infrastructure for 100% DNS availability and global low latency routing.' },
       { title: 'Automated SSL & Security', desc: 'Enforces HTTPS encryption across all tenant endpoints to safeguard billing and payment transactions.' }
@@ -1838,7 +1838,7 @@ export const FEATURES_DATA = {
     benefits: [
       { title: '100% White-Label Brand Identity', desc: 'Your own logo, custom colors, brand story, chef philosophy, and hero banners. No third-party marketplace logos or competitor dish suggestions.' },
       { title: 'Zero Commission Fees (Save 15-30%)', desc: 'Accept direct online delivery and takeaway orders without paying crippling commissions to food delivery aggregators.' },
-      { title: 'Custom Subdomain & Custom Domains', desc: 'Host on a dedicated subdomain (yourbrand.savoryops.com) or map your own custom domain (order.yourbrand.com) with automated SSL.' },
+      { title: 'Custom Subdomain & Custom Domains', desc: 'Host on a dedicated subdomain (yourbrand.wesoft.az) or map your own custom domain (order.yourbrand.com) with automated SSL.' },
       { title: 'Online Table Reservations Engine', desc: 'Guests can reserve dining tables in advance with date, time slot, party size, seating preferences, and special celebration notes.' },
       { title: 'Direct Customer Data Ownership', desc: 'Build your own diner database with guest names, verified emails, phone numbers, delivery addresses, and ordering habits for direct marketing.' },
       { title: 'Complete Owner Control via Owner Panel', desc: 'Manage your website status (Online/Maintenance), customize homepage showcases, announcement marquees, and About Us pillars directly from the Owner Web portal.' }
@@ -1858,7 +1858,7 @@ export const FEATURES_DATA = {
     ],
     faqs: [
       { question: 'Is this a shared marketplace or my restaurant’s own dedicated website?', answer: 'It is 100% your own dedicated separate website! Only your restaurant’s menu, brand, photos, and policies are shown. Unlike third-party delivery apps, your customers will never see competitor restaurants or distracting ads.' },
-      { question: 'Can I use my own custom domain for the website?', answer: 'Yes. You can use your own custom domain (such as order.yourrestaurant.com or yourrestaurant.com) or use a free branded subdomain (yourbrand.savoryops.com) with automated SSL encryption.' },
+      { question: 'Can I use my own custom domain for the website?', answer: 'Yes. You can use your own custom domain (such as order.yourrestaurant.com or yourrestaurant.com) or use a free branded subdomain (yourbrand.wesoft.az) with automated SSL encryption.' },
       { question: 'Do I need web design or coding skills to manage my website?', answer: 'Not at all. You can easily manage your website from the WeSoft Owner Panel: toggle website visibility, update About Us stories, add top announcement banners, and feature special dishes in minutes without touching any code.' },
       { question: 'Does the dedicated website connect directly to the kitchen KOT and POS?', answer: 'Yes! Every order placed on your dedicated website instantly rings into your WeSoft POS and automatically prints or streams directly to your kitchen KDS / KOT screens in real time.' },
       { question: 'Are table reservations integrated with the dining floor plan?', answer: 'Absolutely. When a customer books a table through your dedicated website, the reservation immediately syncs with your Host Stand on the Employee Mobile App and the Owner Panel floor plan.' }

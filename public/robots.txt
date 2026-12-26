@@ -23,4 +23,4 @@ User-agent: Applebot
 Allow: /
 
 # Directives
-Sitemap: https://website.savoryops.com/sitemap.xml
+Sitemap: https://wesoft.az/sitemap.xml

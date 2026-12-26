@@ -339,7 +339,7 @@ const FeatureDetailPage = () => {
         keywords={[feature.primaryKeyword, ...(feature.secondaryKeywords || [])]}
         primaryKeyword={feature.primaryKeyword}
         faqs={feature.faqs}
-        canonicalUrl={`https://website.savoryops.com/features/${feature.id}`}
+        canonicalUrl={`https://wesoft.az/features/${feature.id}`}
         ogImage={featureImage}
       />
 

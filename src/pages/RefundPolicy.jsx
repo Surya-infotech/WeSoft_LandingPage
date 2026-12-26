@@ -39,7 +39,7 @@ const RefundPolicy = () => {
       <SEOHead
         title={`Refund and Cancellation Policy | ${brand} SaaS Platform`}
         description={`Official Refund and Cancellation Policy for ${brand} cloud restaurant POS and management SaaS. Clear terms on subscriptions, free trial, cancellation workflow, and 5-7 business days Razorpay refund turnaround.`}
-        canonicalUrl="https://website.savoryops.com/refund-and-cancellation-policy"
+        canonicalUrl="https://wesoft.az/refund-and-cancellation-policy"
         keywords={[
           "WeSoft refund policy",
           "cancellation policy",
