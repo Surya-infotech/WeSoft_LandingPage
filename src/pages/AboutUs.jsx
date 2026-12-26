@@ -118,7 +118,7 @@ const AboutUs = () => {
         title={`About Us - ${name} | Our Mission, Story & Team`}
         description={`Learn how ${name} empowers restaurants worldwide with an all-in-one cloud POS, multi-branch kitchen display, and real-time inventory management platform.`}
         keywords={[
-          'about savoryops',
+          'about wesoft',
           'restaurant management team',
           'cloud pos software company',
           'restaurant technology mission'

@@ -38,7 +38,7 @@ export const BLOG_POSTS = [
       { id: 'five-pillars-cost-control', text: '5 Pillars of Modern Restaurant Cost Control' },
       { id: 'recipe-standardization', text: 'Standardized Recipes and Prep Audits' },
       { id: 'fifo-and-real-time-inventory', text: 'FIFO & Real-Time Stock Depletion' },
-      { id: 'how-savoryops-solves-waste', text: 'Automating Inventory with WeSoft' }
+      { id: 'how-wesoft-solves-waste', text: 'Automating Inventory with WeSoft' }
     ],
     keyTakeaways: [
       'Food waste represents between 4% and 10% of purchased inventory before it ever reaches a customer plate.',
@@ -90,7 +90,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'how-savoryops-solves-waste',
+        id: 'how-wesoft-solves-waste',
         heading: 'Automating Inventory with WeSoft',
         paragraphs: [
           'WeSoft was engineered specifically to automate ingredient-level tracking with our dedicated <a href="/solutions/restaurant-inventory-management">restaurant inventory management system</a>. With automatic ingredient depletion linked directly to your POS and KOT orders, you get instant low-stock alerts before a key item runs out mid-service.',
@@ -123,7 +123,7 @@ export const BLOG_POSTS = [
       { id: 'how-kds-works', text: 'How Intelligent Kitchen Routing Works' },
       { id: 'reducing-ticket-times', text: 'Slashing Ticket Times and Eliminating Bottlenecks' },
       { id: 'front-back-harmony', text: 'Synchronizing Front-of-House and Back-of-House' },
-      { id: 'savoryops-kds-power', text: 'The WeSoft KDS Advantage' }
+      { id: 'wesoft-kds-power', text: 'The WeSoft KDS Advantage' }
     ],
     keyTakeaways: [
       'Digital KDS screens route items automatically to grill, fry, salad, and dessert stations without manual tearing or confusion.',
@@ -169,7 +169,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'savoryops-kds-power',
+        id: 'wesoft-kds-power',
         heading: 'The WeSoft KDS Advantage',
         paragraphs: [
           'WeSoft includes an enterprise-grade <a href="/solutions/kitchen-display-system">Kitchen Display System (KDS)</a> and <a href="/features/kot-system">smart KOT routing software</a> that runs seamlessly on standard tablets, Android touchscreens, or commercial kitchen monitors. With sub-second updates, sound notifications, and seamless split-station routing, WeSoft keeps your culinary team synchronized under any volume.',
@@ -202,7 +202,7 @@ export const BLOG_POSTS = [
       { id: 'cloud-pos-advantages', text: 'Core Advantages of Cloud-Native Architecture' },
       { id: 'cloud-connectivity-reliability', text: 'Addressing Connectivity: Cloud Reliability & Network Setup' },
       { id: 'cost-breakdown', text: 'Total Cost of Ownership Comparison' },
-      { id: 'why-savoryops-pos', text: 'Why Operators Choose WeSoft Cloud POS' }
+      { id: 'why-wesoft-pos', text: 'Why Operators Choose WeSoft Cloud POS' }
     ],
     keyTakeaways: [
       'Legacy POS systems require expensive proprietary hardware and clunky local servers prone to hard drive failure.',
@@ -248,7 +248,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'why-savoryops-pos',
+        id: 'why-wesoft-pos',
         heading: 'Why Operators Choose WeSoft Cloud POS',
         paragraphs: [
           'WeSoft combines blazing fast order-taking interfaces with robust cloud multi-tenancy in our <a href="/solutions/restaurant-pos-system">cloud-based restaurant POS system</a>. Whether you run a bustling urban cafe, a full-service gastro-pub, or a multi-unit fast casual brand, WeSoft gives you lightning speed on the floor and actionable executive analytics on your phone.',
@@ -281,7 +281,7 @@ export const BLOG_POSTS = [
       { id: 'centralized-menu-management', text: 'Centralized Master Menus with Local Overrides' },
       { id: 'cross-store-inventory', text: 'Cross-Store Inventory Transfers and Commissary Kitchens' },
       { id: 'consolidated-financials', text: 'Consolidated Executive Dashboards' },
-      { id: 'savoryops-enterprise-features', text: 'Scale Smoothly with WeSoft Enterprise' }
+      { id: 'wesoft-enterprise-features', text: 'Scale Smoothly with WeSoft Enterprise' }
     ],
     keyTakeaways: [
       'Multi-branch operators must centralize recipe formulas and menu taxonomies to maintain brand fidelity across locations.',
@@ -327,7 +327,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'savoryops-enterprise-features',
+        id: 'wesoft-enterprise-features',
         heading: 'Scale Smoothly with WeSoft Enterprise',
         paragraphs: [
           'WeSoft was built from day one with multi-tenant, multi-branch architecture. Create unlimited branch profiles, assign granular staff role permissions (cashier, head chef, store GM, regional supervisor, corporate auditor), and toggle between locations with a single click.',
@@ -360,7 +360,7 @@ export const BLOG_POSTS = [
       { id: 'visual-upselling-power', text: 'The Psychology of High-Definition Food Photography' },
       { id: 'instant-reordering-drinks', text: 'Frictionless Second Rounds and Desserts' },
       { id: 'easing-labor-pressures', text: 'Empowering Servers Rather Than Replacing Them' },
-      { id: 'savoryops-qr-experience', text: 'Designing Dynamic QR Experiences with WeSoft' }
+      { id: 'wesoft-qr-experience', text: 'Designing Dynamic QR Experiences with WeSoft' }
     ],
     keyTakeaways: [
       'Interactive QR menus with vibrant food photos increase appetizer and dessert conversion by over 30%.',
@@ -406,7 +406,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'savoryops-qr-experience',
+        id: 'wesoft-qr-experience',
         heading: 'Designing Dynamic QR Experiences with WeSoft',
         paragraphs: [
           'WeSoft provides custom QR code generation linked directly to designated table zones, bar seats, or poolside lounges. Customize digital menus with your brand colors, fonts, and photography.',
@@ -439,7 +439,7 @@ export const BLOG_POSTS = [
       { id: 'how-cloud-native-architecture-works', text: 'How Real-Time Cloud Architecture Works' },
       { id: 'critical-cloud-benefits-restaurants-need', text: 'Critical Cloud Capabilities Every Restaurant Needs' },
       { id: 'network-best-practices-for-cloud-pos', text: 'Network Best Practices for Cloud Reliability' },
-      { id: 'savoryops-cloud-pos-for-modern-dining', text: 'WeSoft: High-Speed Cloud POS Built for Real Kitchens' }
+      { id: 'wesoft-cloud-pos-for-modern-dining', text: 'WeSoft: High-Speed Cloud POS Built for Real Kitchens' }
     ],
     keyTakeaways: [
       'Legacy on-premise servers are expensive single-points-of-failure prone to hard drive crashes and data loss.',
@@ -492,7 +492,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'savoryops-cloud-pos-for-modern-dining',
+        id: 'wesoft-cloud-pos-for-modern-dining',
         heading: 'WeSoft: High-Speed Cloud POS Built for Real Kitchens',
         paragraphs: [
           'WeSoft was engineered from the ground up for high-volume dining as a resilient <a href="/features/cloud-based-system">cloud-based restaurant POS system</a>. Whether you operate a quick-service cafe, a bustling bar, or a multi-location dining franchise, WeSoft keeps your team synchronized with <a href="/pricing">transparent subscription plans</a>.',
@@ -525,7 +525,7 @@ export const BLOG_POSTS = [
       { id: 'how-tableside-ordering-transforms-service', text: 'How Tableside Tablets Transform Floor Service' },
       { id: 'instant-kds-order-dispatch', text: 'Instant KDS Dispatch and Modifier Clarity' },
       { id: 'pay-at-table-and-digital-split-bills', text: 'Pay-at-Table and Painless Bill Splitting' },
-      { id: 'empowering-servers-with-savoryops-mobile', text: 'Empowering Servers with WeSoft Mobile POS' }
+      { id: 'empowering-servers-with-wesoft-mobile', text: 'Empowering Servers with WeSoft Mobile POS' }
     ],
     keyTakeaways: [
       'Stationary terminals create a major floor bottleneck where waitstaff stand in line just to punch in handwritten order pads.',
@@ -576,7 +576,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'empowering-servers-with-savoryops-mobile',
+        id: 'empowering-servers-with-wesoft-mobile',
         heading: 'Empowering Servers with WeSoft Mobile POS',
         paragraphs: [
           'WeSoft turns standard Android and iOS tablets into enterprise-grade handheld POS stations with zero proprietary lock-in. Give your floor staff the speed, confidence, and tools of our <a href="/solutions/restaurant-pos-system">cloud restaurant POS system</a> and <a href="/features/pos-system">handheld order terminals</a> to deliver world-class dining experiences that keep customers returning week after week.'
@@ -609,7 +609,7 @@ export const BLOG_POSTS = [
       { id: 'the-bcg-menu-engineering-matrix-explained', text: 'The BCG Menu Engineering Matrix Explained' },
       { id: 'calculating-accurate-dish-contribution-margins', text: 'Calculating Accurate Dish Contribution Margins' },
       { id: 'tactical-menu-redesign-and-item-positioning', text: 'Tactical Menu Redesign and Item Positioning' },
-      { id: 'automated-recipe-costing-with-savoryops', text: 'Real-Time Recipe Cost Tracking with WeSoft' }
+      { id: 'automated-recipe-costing-with-wesoft', text: 'Real-Time Recipe Cost Tracking with WeSoft' }
     ],
     keyTakeaways: [
       'Gross revenue and popularity are misleading metrics: high-volume dishes with poor contribution margins drain kitchen profits.',
@@ -660,7 +660,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'automated-recipe-costing-with-savoryops',
+        id: 'automated-recipe-costing-with-wesoft',
         heading: 'Real-Time Recipe Cost Tracking with WeSoft',
         paragraphs: [
           'WeSoft eliminates manual menu engineering spreadsheets with our automated <a href="/solutions/restaurant-inventory-management">restaurant inventory management</a> and live recipe costing. By tying purchase orders and supplier invoices directly into recipe cards and POS sales velocity, WeSoft generates an automated live Menu Matrix report with real-time <a href="/resources/food-cost-percentage-guide">food cost percentage tracking</a>.',
@@ -693,7 +693,7 @@ export const BLOG_POSTS = [
       { id: 'centralized-menu-and-price-catalog', text: 'One Centralized Menu Master Catalog' },
       { id: 'multi-warehouse-and-inter-branch-transfers', text: 'Multi-Warehouse & Inter-Branch Stock Transfers' },
       { id: 'consolidated-executive-reporting', text: 'Consolidated Executive Dashboards vs Branch Views' },
-      { id: 'scaling-with-savoryops-enterprise', text: 'Scaling Seamlessly with WeSoft Enterprise' }
+      { id: 'scaling-with-wesoft-enterprise', text: 'Scaling Seamlessly with WeSoft Enterprise' }
     ],
     keyTakeaways: [
       'Managing multiple restaurant branches on siloed POS databases leads to pricing discrepancies, brand inconsistency, and reporting nightmares.',
@@ -739,7 +739,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'scaling-with-savoryops-enterprise',
+        id: 'scaling-with-wesoft-enterprise',
         heading: 'Scaling Seamlessly with WeSoft Enterprise',
         paragraphs: [
           'WeSoft was crafted to scale with your ambition. Whether you are adding your second outlet or onboarding a new franchise partner across state lines, our <a href="/solutions/restaurant-pos-system">enterprise restaurant POS platform</a> provides the operational stability, control, and visibility required for sustainable restaurant growth.'
@@ -790,7 +790,7 @@ export const BLOG_POSTS = [
       { id: 'paper-vs-digital-kot', text: '6. Paper KOT vs Digital KOT Systems (Apps & KDS)' },
       { id: 'kot-roles-and-expediter', text: '7. KOT Roles & Responsibilities: Staff to KOT Manager' },
       { id: 'the-void-kot-problem', text: '8. Managing Void KOTs: Stopping Revenue Leakage' },
-      { id: 'savoryops-smart-kot', text: '9. Streamlining Back-of-House with WeSoft Smart KOT' },
+      { id: 'wesoft-smart-kot', text: '9. Streamlining Back-of-House with WeSoft Smart KOT' },
       { id: 'frequently-asked-questions', text: '10. Frequently Asked Questions (KOT FAQ)' }
     ],
     keyTakeaways: [
@@ -922,7 +922,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'savoryops-smart-kot',
+        id: 'wesoft-smart-kot',
         heading: '9. Streamlining Back-of-House with WeSoft Smart KOT & KDS Software',
         paragraphs: [
           'WeSoft was built from the ground up to solve kitchen bottlenecks with an enterprise-grade <a href="/features/kot-system">smart KOT system</a> tailored for single-location eateries, busy bars, and multi-branch restaurant chains alike.',
@@ -994,7 +994,7 @@ export const BLOG_POSTS = [
       { id: 'why-operators-leave-toast', text: 'Why Restaurant Operators are Leaving Toast POS' },
       { id: 'criteria-for-best-alternatives', text: 'Key Evaluation Criteria: Open Hardware & Transparent Pricing' },
       { id: 'top-alternatives-comparison', text: 'The Top Toast POS Competitors Compared' },
-      { id: 'savoryops-the-independent-choice', text: 'Why WeSoft is the #1 Hardware-Agnostic Alternative' },
+      { id: 'wesoft-the-independent-choice', text: 'Why WeSoft is the #1 Hardware-Agnostic Alternative' },
       { id: 'making-the-switch', text: 'How to Migrate from Toast with Zero Downtime' }
     ],
     keyTakeaways: [
@@ -1039,7 +1039,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'savoryops-the-independent-choice',
+        id: 'wesoft-the-independent-choice',
         heading: 'Why WeSoft is the #1 Hardware-Agnostic Alternative',
         paragraphs: [
           'WeSoft was built from the ground up to solve the hardware trap. Our <a href="/solutions/restaurant-pos-system">cloud-based restaurant POS system</a> runs directly inside modern web browsers, tablet apps, and touch PCs with lightning sub-second sync.',
@@ -1168,7 +1168,7 @@ export const BLOG_POSTS = [
       { id: 'fifo-and-walk-in-organization', text: 'FIFO, Labeling & Walk-In Organization Best Practices' },
       { id: 'calculating-par-levels', text: 'How to Calculate Accurate Pars & Safety Stock' },
       { id: 'theoretical-vs-actual-variance', text: 'Theoretical vs Actual (AvT) Variance Audits' },
-      { id: 'automating-inventory-savoryops', text: 'Perpetual Inventory Tracking with WeSoft' }
+      { id: 'automating-inventory-wesoft', text: 'Perpetual Inventory Tracking with WeSoft' }
     ],
     keyTakeaways: [
       'Uncontrolled inventory leaks cash through three channels: food spoilage, uncalibrated portioning, and unaccounted shrinkage.',
@@ -1220,7 +1220,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'automating-inventory-savoryops',
+        id: 'automating-inventory-wesoft',
         heading: 'Perpetual Inventory Tracking with WeSoft',
         paragraphs: [
           'WeSoft transforms inventory management from an exhausting chore into an automated profit machine with our dedicated <a href="/solutions/restaurant-inventory-management">restaurant inventory management system</a>. Every dish rung up on our <a href="/solutions/restaurant-pos-system">cloud restaurant POS</a> deducts ingredients in real time.',
@@ -1262,7 +1262,7 @@ export const BLOG_POSTS = [
       { id: 'how-smart-pos-permissions-stop-theft', text: '3. Role-Based Permissions & PIN-Protected Manager Overrides' },
       { id: 'blind-cash-drops-and-drawer-reconciliation', text: '4. Blind Cash Drawer Drops & Shift Reconciliation' },
       { id: 'automated-inventory-void-reconciliation', text: '5. Automated Inventory Waste Recalibration on Voids' },
-      { id: 'loss-prevention-with-savoryops-security', text: '6. Bulletproof Restaurant Security with WeSoft' },
+      { id: 'loss-prevention-with-wesoft-security', text: '6. Bulletproof Restaurant Security with WeSoft' },
       { id: 'theft-prevention-faq', text: '7. Frequently Asked Questions (FAQ)' }
     ],
     keyTakeaways: [
@@ -1340,7 +1340,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'loss-prevention-with-savoryops-security',
+        id: 'loss-prevention-with-wesoft-security',
         heading: '6. Bulletproof Restaurant Security with WeSoft',
         paragraphs: [
           'Protecting your restaurant from internal shrinkage doesn’t mean creating a culture of distrust; it means giving your team crystal-clear operational boundaries and empowering managers with modern tools. Explore how WeSoft combines secure <a href="/features/pos-system">cloud POS software</a>, real-time audit logs, and <a href="/features/advanced-reports">financial loss prevention reports</a> to keep your margins safe.',
@@ -1396,7 +1396,7 @@ export const BLOG_POSTS = [
       { id: 'tableside-handheld-ordering-speed', text: '3. Handheld Tableside Tablets: Instant Kitchen & Bar Dispatch' },
       { id: 'visual-table-status-floor-pacing', text: '4. Visual Floor Maps & Real-Time Dining Stage Tracking' },
       { id: 'contactless-pay-at-table-and-bill-splitting', text: '5. 45-Second Pay-at-Table & Frictionless Bill Splitting' },
-      { id: 'accelerating-table-turns-savoryops', text: '6. Double Your Table Turns with WeSoft' },
+      { id: 'accelerating-table-turns-wesoft', text: '6. Double Your Table Turns with WeSoft' },
       { id: 'table-turnover-faq', text: '7. Frequently Asked Questions (FAQ)' }
     ],
     keyTakeaways: [
@@ -1471,7 +1471,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'accelerating-table-turns-savoryops',
+        id: 'accelerating-table-turns-wesoft',
         heading: '6. Double Your Table Turns with WeSoft',
         paragraphs: [
           'By eliminating ordering delays, kitchen communication gaps, and checkout bottlenecks, WeSoft helps high-volume restaurants turn an extra 1.5 to 2 table turns every Friday and Saturday night. That translates directly into tens of thousands of dollars in incremental high-margin revenue.',
@@ -1527,7 +1527,7 @@ export const BLOG_POSTS = [
       { id: 'inter-branch-transfers-commissary', text: '3. Inter-Branch Stock Transfers & Central Commissary Tracking' },
       { id: 'consolidated-live-pl-reporting', text: '4. Live Consolidated P&L Dashboards vs Branch-Specific Views' },
       { id: 'automated-owner-exception-alerts', text: '5. Real-Time Mobile Exception Alerts for Owners' },
-      { id: 'scaling-chains-with-savoryops-enterprise', text: '6. Build a Scalable Multi-Branch Empire with WeSoft' },
+      { id: 'scaling-chains-with-wesoft-enterprise', text: '6. Build a Scalable Multi-Branch Empire with WeSoft' },
       { id: 'multi-branch-faq', text: '7. Frequently Asked Questions (FAQ)' }
     ],
     keyTakeaways: [
@@ -1608,7 +1608,7 @@ export const BLOG_POSTS = [
         ]
       },
       {
-        id: 'scaling-chains-with-savoryops-enterprise',
+        id: 'scaling-chains-with-wesoft-enterprise',
         heading: '6. Build a Scalable Multi-Branch Empire with WeSoft',
         paragraphs: [
           'WeSoft was engineered from day one on a multi-tenant cloud architecture designed to grow with your vision. Whether you are operating two busy bistros or scaling a 50-unit franchise network, our <a href="/features/cloud-based-system">cloud-based restaurant POS system</a>, <a href="/features/finance-management">integrated finance tools</a>, and multi-location controls provide the rock-solid foundation your business needs.',

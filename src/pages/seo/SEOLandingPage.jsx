@@ -252,7 +252,7 @@ const SEOLandingPage = ({ clusterId }) => {
                   {cluster.comparisonItems.map((item, idx) => (
                     <tr key={idx}>
                       <td><strong>{item.feature}</strong></td>
-                      <td className="highlight-col">{item.savoryOps}</td>
+                      <td className="highlight-col">{item.weSoft}</td>
                       <td>{item.legacy}</td>
                     </tr>
                   ))}

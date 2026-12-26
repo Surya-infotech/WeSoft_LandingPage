@@ -110,7 +110,6 @@ const AppContent = () => {
           <Route path="/features" element={<FeaturesPage />} />
           <Route path="/features/:featureId" element={<FeatureDetailPage />} />
           <Route path="/why-wesoft" element={<WhyWeSoft />} />
-          <Route path="/why-savoryops" element={<Navigate to="/why-wesoft" replace />} />
           <Route path="/why-us" element={<WhyWeSoft />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/partnership" element={<Navigate to="/" replace />} />

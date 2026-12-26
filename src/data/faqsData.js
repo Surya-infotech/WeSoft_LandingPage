@@ -1,6 +1,6 @@
 export const faqsData = [
   {
-    id: 'what-is-savoryops',
+    id: 'what-is-wesoft',
     category: 'General',
     question: 'What is WeSoft?',
     shortAnswer: 'WeSoft is a complete cloud-based Restaurant Operating System (OS) and Point of Sale (POS) software engine engineered for restaurants, cafes, QSRs, bars, and multi-branch food enterprises.',

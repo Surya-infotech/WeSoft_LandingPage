@@ -26,7 +26,7 @@ const FAQPage = () => {
   const { softwareName } = useAppSettings();
   const [activeCategory, setActiveCategory] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
-  const [expanded, setExpanded] = useState('what-is-savoryops');
+  const [expanded, setExpanded] = useState('what-is-wesoft');
 
   const handleChange = (panel) => (_, isExpanded) => {
     setExpanded(isExpanded ? panel : false);

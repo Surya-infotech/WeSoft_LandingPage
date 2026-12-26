@@ -61,7 +61,7 @@ const BlogPage = () => {
         schemaType="Blog"
       />
 
-      {/* Hero Section - Matching WhySavoryOps, FeaturesPage, and AboutUs style */}
+      {/* Hero Section - Matching WhyWeSoft, FeaturesPage, and AboutUs style */}
       <Box className="why-hero-section">
         <Container maxWidth="lg">
           <Box className="why-hero-badge">

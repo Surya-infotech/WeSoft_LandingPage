@@ -95,32 +95,32 @@
       "comparisonItems": [
         {
           "feature": "Hardware Flexibility",
-          "savoryOps": "Runs on any iPad, Android, Windows, Mac",
+          "weSoft": "Runs on any iPad, Android, Windows, Mac",
           "legacy": "Mandatory expensive proprietary terminals"
         },
         {
           "feature": "Payment Gateway Lock-in",
-          "savoryOps": "100% Freedom of Choice (No penalty)",
+          "weSoft": "100% Freedom of Choice (No penalty)",
           "legacy": "Forced high-rate processing contracts"
         },
         {
           "feature": "Cloud Sync Speed",
-          "savoryOps": "Real-time sub-second cloud synchronization",
+          "weSoft": "Real-time sub-second cloud synchronization",
           "legacy": "Slow batch syncs or local server crashes"
         },
         {
           "feature": "Kitchen Display System (KDS)",
-          "savoryOps": "Included natively at zero extra cost",
+          "weSoft": "Included natively at zero extra cost",
           "legacy": "$25 – $50 extra per screen/month"
         },
         {
           "feature": "Ingredient Recipe Costing",
-          "savoryOps": "Real-time automated deduction included",
+          "weSoft": "Real-time automated deduction included",
           "legacy": "Requires expensive 3rd party add-ons ($100+/mo)"
         },
         {
           "feature": "Contract Term",
-          "savoryOps": "Month-to-month, cancel anytime",
+          "weSoft": "Month-to-month, cancel anytime",
           "legacy": "Binding 2 to 3 year contracts"
         }
       ],
@@ -255,32 +255,32 @@
       "comparisonItems": [
         {
           "feature": "Depletion Tracking",
-          "savoryOps": "Instant automatic deduction per POS sale",
+          "weSoft": "Instant automatic deduction per POS sale",
           "legacy": "Painful end-of-month manual tallying"
         },
         {
           "feature": "Variance & Theft Detection",
-          "savoryOps": "Real-time Actual vs. Theoretical reporting",
+          "weSoft": "Real-time Actual vs. Theoretical reporting",
           "legacy": "Undetected shrinkage until year-end"
         },
         {
           "feature": "Purchase Orders",
-          "savoryOps": "Automated PO generation on min thresholds",
+          "weSoft": "Automated PO generation on min thresholds",
           "legacy": "Late-night manual counting & frantic texts"
         },
         {
           "feature": "Recipe Cost Accuracy",
-          "savoryOps": "Dynamic live costing updated with invoice prices",
+          "weSoft": "Dynamic live costing updated with invoice prices",
           "legacy": "Static spreadsheets with outdated prices"
         },
         {
           "feature": "Food Waste Logging",
-          "savoryOps": "Dedicated kitchen tablet waste tracker",
+          "weSoft": "Dedicated kitchen tablet waste tracker",
           "legacy": "Unrecorded scrap and culinary losses"
         },
         {
           "feature": "Multi-Branch Support",
-          "savoryOps": "Centralized commissary & transfer auditing",
+          "weSoft": "Centralized commissary & transfer auditing",
           "legacy": "Messy disconnected spreadsheets"
         }
       ],
@@ -498,37 +498,37 @@
       "comparisonItems": [
         {
           "feature": "Quick Service (QSR) / Fast Food",
-          "savoryOps": "25% – 28% Target Benchmark",
+          "weSoft": "25% – 28% Target Benchmark",
           "legacy": "Exceeding 30% indicates portion drift or excessive drop waste"
         },
         {
           "feature": "Fast Casual",
-          "savoryOps": "26% – 30% Target Benchmark",
+          "weSoft": "26% – 30% Target Benchmark",
           "legacy": "Exceeding 32% indicates high prep spoilage on fresh produce"
         },
         {
           "feature": "Full-Service Casual Dining",
-          "savoryOps": "28% – 32% Target Benchmark",
+          "weSoft": "28% – 32% Target Benchmark",
           "legacy": "Exceeding 34% indicates loose portioning or unrecorded kitchen comps"
         },
         {
           "feature": "Fine Dining & Steakhouses",
-          "savoryOps": "30% – 35% Target Benchmark",
+          "weSoft": "30% – 35% Target Benchmark",
           "legacy": "High prime meat and fresh seafood costs require strict recipe tracking"
         },
         {
           "feature": "Pizzerias & Italian",
-          "savoryOps": "18% – 24% Target Benchmark",
+          "weSoft": "18% – 24% Target Benchmark",
           "legacy": "Cheese over-portioning is the #1 driver of pizzeria cost inflation"
         },
         {
           "feature": "Coffee Shops, Cafes & Bakeries",
-          "savoryOps": "16% – 22% Target Benchmark",
+          "weSoft": "16% – 22% Target Benchmark",
           "legacy": "Dairy expiration and un-sold pastry waste degrade gross margins"
         },
         {
           "feature": "Bars, Taverns & Taprooms",
-          "savoryOps": "15% – 22% Target (Liquor / Draft)",
+          "weSoft": "15% – 22% Target (Liquor / Draft)",
           "legacy": "Draft beer foam waste and unmetered over-pouring often exceed 26%"
         }
       ],
@@ -670,32 +670,32 @@
       "comparisonItems": [
         {
           "feature": "Order Accuracy",
-          "savoryOps": "100% digital, zero lost tickets or misreads",
+          "weSoft": "100% digital, zero lost tickets or misreads",
           "legacy": "Grease-stained, lost, or dropped paper slips"
         },
         {
           "feature": "Preparation Velocity",
-          "savoryOps": "Color-coded timers & automated pacing",
+          "weSoft": "Color-coded timers & automated pacing",
           "legacy": "Manual ticket shuffle & kitchen shouting"
         },
         {
           "feature": "Station Routing",
-          "savoryOps": "Automated multi-screen routing (Grill, Fry, Bar)",
+          "weSoft": "Automated multi-screen routing (Grill, Fry, Bar)",
           "legacy": "Manual ticket passing across line stations"
         },
         {
           "feature": "Server Notification",
-          "savoryOps": "Instant digital alert when tray is ready",
+          "weSoft": "Instant digital alert when tray is ready",
           "legacy": "Chefs ringing bells or shouting order numbers"
         },
         {
           "feature": "Hardware Flexibility",
-          "savoryOps": "Runs on any tablet or touchscreen monitor",
+          "weSoft": "Runs on any tablet or touchscreen monitor",
           "legacy": "Expensive proprietary hardware screens"
         },
         {
           "feature": "Paper & Ribbon Cost",
-          "savoryOps": "$0 paper cost (eco-friendly)",
+          "weSoft": "$0 paper cost (eco-friendly)",
           "legacy": "Hundreds of dollars spent annually on thermal rolls"
         }
       ],
@@ -828,32 +828,32 @@
       "comparisonItems": [
         {
           "feature": "Payment Gateway Choice",
-          "savoryOps": "100% Processor Freedom (No penalty)",
+          "weSoft": "100% Processor Freedom (No penalty)",
           "legacy": "Mandatory locked Toast Processing"
         },
         {
           "feature": "Hardware Compatibility",
-          "savoryOps": "Runs on iOS, Android, Windows & Mac",
+          "weSoft": "Runs on iOS, Android, Windows & Mac",
           "legacy": "Proprietary Toast-only hardware"
         },
         {
           "feature": "Kitchen Display System (KDS)",
-          "savoryOps": "Included natively at $0 extra",
+          "weSoft": "Included natively at $0 extra",
           "legacy": "$25 – $50 extra per screen/month"
         },
         {
           "feature": "Ingredient Inventory Tracking",
-          "savoryOps": "Built-in recipe-level stock control",
+          "weSoft": "Built-in recipe-level stock control",
           "legacy": "$75 – $150/mo third-party add-on"
         },
         {
           "feature": "Contract Commitment",
-          "savoryOps": "Month-to-month, cancel anytime",
+          "weSoft": "Month-to-month, cancel anytime",
           "legacy": "Strict 2 to 3-year binding contracts"
         },
         {
           "feature": "Customer Processing Surcharge",
-          "savoryOps": "$0 forced customer surcharge",
+          "weSoft": "$0 forced customer surcharge",
           "legacy": "Controversial $0.99 guest checkout fee history"
         }
       ],
@@ -983,32 +983,32 @@
       "comparisonItems": [
         {
           "feature": "Kitchen Display Routing",
-          "savoryOps": "Multi-station prep routing & expeditor master",
+          "weSoft": "Multi-station prep routing & expeditor master",
           "legacy": "Basic single ticket listing"
         },
         {
           "feature": "Inventory Tracking",
-          "savoryOps": "Recipe-level ingredient depletion & variance",
+          "weSoft": "Recipe-level ingredient depletion & variance",
           "legacy": "Basic whole-item unit counts only"
         },
         {
           "feature": "Cloud Reliability",
-          "savoryOps": "99.99% cloud uptime with automated failover",
+          "weSoft": "99.99% cloud uptime with automated failover",
           "legacy": "Prone to local hard drive crashes"
         },
         {
           "feature": "Table-Side Coursing",
-          "savoryOps": "Hold & fire coursing with visual timers",
+          "weSoft": "Hold & fire coursing with visual timers",
           "legacy": "Basic order entry without fine pacing"
         },
         {
           "feature": "Multi-Location Scaling",
-          "savoryOps": "Centralized multi-tenant catalog & reports",
+          "weSoft": "Centralized multi-tenant catalog & reports",
           "legacy": "Requires manual per-location setup"
         },
         {
           "feature": "Cost Predictability",
-          "savoryOps": "Fixed flat pricing with no tier gouging",
+          "weSoft": "Fixed flat pricing with no tier gouging",
           "legacy": "Costs climb rapidly with Plus modules"
         }
       ],
@@ -1150,32 +1150,32 @@
       "comparisonItems": [
         {
           "feature": "Order Transmission",
-          "savoryOps": "Instant millisecond digital routing",
+          "weSoft": "Instant millisecond digital routing",
           "legacy": "Physical slips carried by hand across dining room"
         },
         {
           "feature": "Handwriting Misreads",
-          "savoryOps": "Zero errors (crystal-clear digital font)",
+          "weSoft": "Zero errors (crystal-clear digital font)",
           "legacy": "Frequent chef mistakes decoding rushed handwriting"
         },
         {
           "feature": "Void KOT Auditing",
-          "savoryOps": "Strict manager PIN & audit logs",
+          "weSoft": "Strict manager PIN & audit logs",
           "legacy": "Crumbled paper tickets in the trash without tracking"
         },
         {
           "feature": "Bar Order Separation",
-          "savoryOps": "Automatic KOT & BOT split routing",
+          "weSoft": "Automatic KOT & BOT split routing",
           "legacy": "Manual double-writing by servers"
         },
         {
           "feature": "Table Running Summary",
-          "savoryOps": "Live digital overview of all tickets",
+          "weSoft": "Live digital overview of all tickets",
           "legacy": "Piles of paper tickets clipped to table rails"
         },
         {
           "feature": "Hardware Flexibility",
-          "savoryOps": "Any tablet, screen, or standard printer",
+          "weSoft": "Any tablet, screen, or standard printer",
           "legacy": "Expensive proprietary hardware boxes"
         }
       ],
@@ -1224,7 +1224,7 @@
         "ipad pos alternative",
         "restaurant pos without ipad lock-in",
         "hardware agnostic restaurant software",
-        "touchbistro vs savoryops"
+        "touchbistro vs wesoft"
       ],
       "searchIntent": "Transactional",
       "metaTitle": "Top TouchBistro Alternative (No iPad Hardware Lock-In) | WeSoft",
@@ -1306,27 +1306,27 @@
       "comparisonItems": [
         {
           "feature": "Hardware Compatibility",
-          "savoryOps": "iOS, Android, Windows, Mac, Web Browsers",
+          "weSoft": "iOS, Android, Windows, Mac, Web Browsers",
           "legacy": "Apple iPad Only"
         },
         {
           "feature": "Local Server Requirement",
-          "savoryOps": "Zero (100% Pure Cloud Native Architecture)",
+          "weSoft": "Zero (100% Pure Cloud Native Architecture)",
           "legacy": "Requires dedicated Mac mini for multi-terminal"
         },
         {
           "feature": "Kitchen Display System (KDS)",
-          "savoryOps": "Native KDS Included at $0 Extra Cost",
+          "weSoft": "Native KDS Included at $0 Extra Cost",
           "legacy": "Paid add-on ($25-$50 per screen/month)"
         },
         {
           "feature": "Ingredient-Level Inventory",
-          "savoryOps": "Real-time automated recipe BOM included",
+          "weSoft": "Real-time automated recipe BOM included",
           "legacy": "Basic counts only; requires paid integrations"
         },
         {
           "feature": "Contract Freedom",
-          "savoryOps": "Transparent month-to-month, cancel anytime",
+          "weSoft": "Transparent month-to-month, cancel anytime",
           "legacy": "Binding annual contracts with early exit fees"
         }
       ],
@@ -1448,27 +1448,27 @@
       "comparisonItems": [
         {
           "feature": "Multi-Brand Management",
-          "savoryOps": "Native multi-brand support from a single unified login",
+          "weSoft": "Native multi-brand support from a single unified login",
           "legacy": "Requires separate subscriptions and accounts per brand"
         },
         {
           "feature": "Station Routing for Shared Lines",
-          "savoryOps": "Intelligent station routing by cook zone across all brands",
+          "weSoft": "Intelligent station routing by cook zone across all brands",
           "legacy": "Tickets print separately by brand, causing cook confusion"
         },
         {
           "feature": "Shared Recipe Inventory",
-          "savoryOps": "Depletes common raw ingredients from one central inventory",
+          "weSoft": "Depletes common raw ingredients from one central inventory",
           "legacy": "Fragmented inventory or requires manual multi-sheet spreadsheets"
         },
         {
           "feature": "Kitchen Display System (KDS)",
-          "savoryOps": "Native high-speed KDS included with zero extra module fees",
+          "weSoft": "Native high-speed KDS included with zero extra module fees",
           "legacy": "Requires expensive third-party KDS hardware leases"
         },
         {
           "feature": "Multi-Brand P&L Reporting",
-          "savoryOps": "Consolidated and per-brand margin analysis in real-time",
+          "weSoft": "Consolidated and per-brand margin analysis in real-time",
           "legacy": "Manual spreadsheet consolidation required each month"
         }
       ],
