@@ -5,7 +5,6 @@ import PhoneInput, { isValidPhoneNumber, parsePhoneNumber } from "react-phone-nu
 import 'react-phone-number-input/style.css';
 import StorefrontIcon from '@mui/icons-material/Storefront';
 import BadgeIcon from '@mui/icons-material/Badge';
-import AdminPanelSettingsIcon from '@mui/icons-material/AdminPanelSettings';
 import { useLanguage } from '../../context/LanguageContext';
 import { getLanguageOptions } from '../../constants/languages';
 import { useAppSettings } from '../../context/AppSettingsContext.jsx';
@@ -23,12 +22,6 @@ const OwnerLogin = () => {
     const host = import.meta.env.VITE_HOST;
     const hosturl = import.meta.env.VITE_HOST_URL;
     const HOME_URL = import.meta.env.VITE_HOME_URL || '/';
-    const IS_DEMO_ENABLED = true;
-    const demoOwnerEmail = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_OWNER_EMAIL : '';
-    const demoOwnerPassword = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_OWNER_PASSWORD : '';
-    const demoManagerEmail = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_MANAGER_EMAIL : '';
-    const demoManagerPassword = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_MANAGER_PASSWORD : '';
-    const superAdminUrl = import.meta.env.VITE_SUPERADMIN_URL;
     const [alertMessage, setAlertMessage] = useState("");
     const [isLanguageDropdownVisible, setLanguageDropdownVisible] = useState(false);
     const { language: selectedLanguage, translations, changeLanguage } = useLanguage();
@@ -36,7 +29,6 @@ const OwnerLogin = () => {
     const [formError, setFormError] = useState('');
     const [warningMessage, setWarningMessage] = useState("");
     const [showWarning, setShowWarning] = useState(false);
-    const [activeDemoType, setActiveDemoType] = useState(null); // 'owner' | 'manager' | null
     const { logoUrl, softwareName, setLogoUrl } = useAppSettings();
 
     // Forgot Password States
@@ -172,45 +164,12 @@ const OwnerLogin = () => {
             setShowWarning(true);
         } finally {
             setIsLoading(false);
-            setActiveDemoType(null);
         }
     };
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        setActiveDemoType(null);
         await performLogin(loginType, email, password);
-    };
-
-    // Direct Demo Login Handlers
-    const handleDemoOwnerLogin = async () => {
-        if (!demoOwnerEmail || !demoOwnerPassword) {
-            setFormError(translations.demoOwnerNotConfigured);
-            return;
-        }
-        setLoginType('owner');
-        setEmail(demoOwnerEmail);
-        setPassword(demoOwnerPassword);
-        setFormError('');
-        setActiveDemoType('owner');
-        await performLogin('owner', demoOwnerEmail, demoOwnerPassword);
-    };
-
-    const handleDemoManagerLogin = async () => {
-        if (!demoManagerEmail || !demoManagerPassword) {
-            setFormError(translations.demoManagerNotConfigured);
-            return;
-        }
-        setLoginType('manager');
-        setEmail(demoManagerEmail);
-        setPassword(demoManagerPassword);
-        setFormError('');
-        setActiveDemoType('manager');
-        await performLogin('manager', demoManagerEmail, demoManagerPassword);
-    };
-
-    const handleRedirectSuperAdmin = () => {
-        window.location.href = superAdminUrl;
     };
 
     // Forgot Password Handlers
@@ -895,72 +854,6 @@ const OwnerLogin = () => {
                         <span className="divider-line"></span>
                     </div>
                 </div>
-
-                {IS_DEMO_ENABLED && (demoOwnerEmail || demoManagerEmail) && (
-                    <div className="demo-credentials-section">
-                        <div className="demo-section-header">
-                            <span className="divider-line"></span>
-                            <span className="demo-badge">{translations.demoLogin}</span>
-                            <span className="divider-line"></span>
-                        </div>
-                        <div className="demo-buttons-grid">
-                            {loginType === 'manager' ? (
-                                <button
-                                    type="button"
-                                    id="demo-manager-button"
-                                    className="demo-btn demo-manager-btn"
-                                    onClick={handleDemoManagerLogin}
-                                    disabled={isLoading}
-                                    title={translations.demoManagerTitle}
-                                >
-                                    {isLoading && activeDemoType === 'manager' ? (
-                                        <>
-                                            <span className="demo-spinner"></span>
-                                            <span>{translations.signingin}</span>
-                                        </>
-                                    ) : (
-                                        <>
-                                            <BadgeIcon className="demo-btn-icon" />
-                                            <span>{translations.demoManager}</span>
-                                        </>
-                                    )}
-                                </button>
-                            ) : (
-                                <button
-                                    type="button"
-                                    id="demo-owner-button"
-                                    className="demo-btn demo-owner-btn"
-                                    onClick={handleDemoOwnerLogin}
-                                    disabled={isLoading}
-                                    title={translations.demoOwnerTitle}
-                                >
-                                    {isLoading && activeDemoType === 'owner' ? (
-                                        <>
-                                            <span className="demo-spinner"></span>
-                                            <span>{translations.signingin}</span>
-                                        </>
-                                    ) : (
-                                        <>
-                                            <StorefrontIcon className="demo-btn-icon" />
-                                            <span>{translations.demoOwner}</span>
-                                        </>
-                                    )}
-                                </button>
-                            )}
-                            <button
-                                type="button"
-                                id="demo-superadmin-button"
-                                className="demo-btn demo-superadmin-btn"
-                                onClick={handleRedirectSuperAdmin}
-                                disabled={isLoading}
-                                title={translations.demoSuperAdminTitle}
-                            >
-                                <AdminPanelSettingsIcon className="demo-btn-icon" />
-                                <span>{translations.demoSuperAdmin}</span>
-                            </button>
-                        </div>
-                    </div>
-                )}
             </div>
         </div>
     </>);
