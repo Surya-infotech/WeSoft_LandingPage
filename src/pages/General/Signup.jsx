@@ -384,7 +384,7 @@ const OwnerSignUp = () => {
                                         <div className={`phone-input-wrapper ${phoneError ? 'has-phone-error' : ''}`}>
                                             <PhoneInput
                                                 international
-                                                defaultCountry="US"
+                                                defaultCountry="AZ"
                                                 value={phone}
                                                 onChange={handlePhoneChange}
                                                 placeholder={translations.phone}

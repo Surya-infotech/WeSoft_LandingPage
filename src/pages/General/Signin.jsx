@@ -533,7 +533,7 @@ const OwnerLogin = () => {
                                 <div className={`phone-input-wrapper ${forgotPhoneError ? 'has-phone-error' : ''}`}>
                                     <PhoneInput
                                         international
-                                        defaultCountry="US"
+                                        defaultCountry="AZ"
                                         value={forgotPhone}
                                         onChange={handleForgotPhoneChange}
                                         placeholder={translations.phone}
