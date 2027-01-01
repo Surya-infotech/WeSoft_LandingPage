@@ -4,6 +4,7 @@ export const LANGUAGE_SOURCE_KEY = 'selectedLanguageSource';
 
 const LANGUAGE_OPTIONS = [
     { name: 'Arabic', code: 'SA', bcp47: 'ar' },
+    { name: 'Azerbaijani', code: 'AZ', bcp47: 'az' },
     { name: 'Chinese (S)', code: 'CN', bcp47: 'zh-CN' },
     { name: 'Chinese (T)', code: 'TW', bcp47: 'zh-TW' },
     { name: 'Dutch', code: 'NL', bcp47: 'nl' },
@@ -25,6 +26,7 @@ const LANGUAGE_OPTIONS = [
 
 const LOCALE_BASE_TO_LANGUAGE = {
     ar: 'Arabic',
+    az: 'Azerbaijani',
     nl: 'Dutch',
     en: 'English',
     et: 'Estonian',

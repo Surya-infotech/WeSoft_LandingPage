@@ -87,9 +87,9 @@ const RECENTLY_SHIPPED_FEATURES = [
     color: '#f59e0b'
   },
   {
-    title: '18 Global Languages',
+    title: '19 Global Languages',
     subtitle: 'Auto-Detect + Native RTL',
-    description: 'Comprehensive localization across 18 languages with browser language auto-detection (English fallback) and native Arabic & Farsi RTL support.',
+    description: 'Comprehensive localization across 19 languages with browser language auto-detection (English fallback) and native Arabic & Farsi RTL support.',
     link: '/features/multiple-languages',
     icon: <LanguageIcon sx={{ fontSize: 24 }} />,
     color: '#06b6d4'

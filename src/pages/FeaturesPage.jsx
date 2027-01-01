@@ -671,10 +671,10 @@ const DETAILED_FEATURES = [
     priority: 35,
     category: 'multi-tenant-saas',
     icon: <LanguageIcon sx={ICON_SIZE} />,
-    title: '18 Global Languages (Arabic & Farsi RTL)',
+    title: '19 Global Languages (Arabic & Farsi RTL)',
     subtitle: 'Native Right-to-Left Layout',
     description:
-      'Full localization into 18 international languages with complete native Right-to-Left (RTL) layout across POS, KOT, and QR menus.'
+      'Full localization into 19 international languages with complete native Right-to-Left (RTL) layout across POS, KOT, and QR menus.'
   },
   {
     id: 'multiple-currency',

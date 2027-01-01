@@ -186,20 +186,20 @@ export const FEATURES_DATA = {
     subtitle: 'Break down language barriers in front-of-house service, back-of-house kitchen prep, and dynamic customer QR digital menus.',
     overview: 'WeSoft supports international dining venues, tourist hotspots, and diverse restaurant teams with multi-language interfaces. Staff and owners can work in their native languages, while customer portals and auth screens automatically detect the visitor’s browser language (falling back to English if unsupported) and allow instant manual switching.',
     benefits: [
-      { title: '18 Global Languages Supported', desc: 'Full native interface support for Arabic, Chinese (S), Chinese (T), Dutch, English, Estonian, Farsi, French, German, Greek, Italian, Polish, Portuguese, Portuguese (Brazil), Romanian, Russian, Spanish, and Turkish.' },
+      { title: '19 Global Languages Supported', desc: 'Full native interface support for Arabic, Azerbaijani, Chinese (S), Chinese (T), Dutch, English, Estonian, Farsi, French, German, Greek, Italian, Polish, Portuguese, Portuguese (Brazil), Romanian, Russian, Spanish, and Turkish.' },
       { title: 'Native Arabic & Farsi RTL', desc: 'Seamless bidirectional Right-to-Left (RTL) interface for Arabic and Farsi across Admin, Owner, Employee, and Customer portals.' },
       { title: 'Browser Auto-Detection & Fallback', desc: 'Automatically detects the visitor’s primary browser language across web portals and falls back cleanly to English when a browser language is not in the suite.' },
       { title: 'International Franchise Ready', desc: 'Deploy across multiple countries with localized menus, branch currencies, and unified corporate analytics.' }
     ],
     features: [
-      '18 built-in language packs: Arabic, Chinese (S), Chinese (T), Dutch, English, Estonian, Farsi, French, German, Greek, Italian, Polish, Portuguese, Portuguese (Brazil), Romanian, Russian, Spanish, and Turkish',
+      '19 built-in language packs: Arabic, Azerbaijani, Chinese (S), Chinese (T), Dutch, English, Estonian, Farsi, French, German, Greek, Italian, Polish, Portuguese, Portuguese (Brazil), Romanian, Russian, Spanish, and Turkish',
       'Native Right-to-Left (RTL) directional layout rendering for Arabic and Farsi across web and mobile apps',
       'Automatic browser language detection with English fallback and persistent manual language selector',
       'Multilingual receipts, digital PDF invoices, and thermal Bluetooth/ESC-POS printing',
       'Centralized catalog translation for food items, modifiers, and allergy warnings'
     ],
     faqs: [
-      { question: 'Which languages does WeSoft support?', answer: 'WeSoft supports 18 global languages: Arabic, Chinese (Simplified), Chinese (Traditional), Dutch, English, Estonian, Farsi, French, German, Greek, Italian, Polish, Portuguese, Portuguese (Brazil), Romanian, Russian, Spanish, and Turkish.' },
+      { question: 'Which languages does WeSoft support?', answer: 'WeSoft supports 19 global languages: Arabic, Azerbaijani, Chinese (Simplified), Chinese (Traditional), Dutch, English, Estonian, Farsi, French, German, Greek, Italian, Polish, Portuguese, Portuguese (Brazil), Romanian, Russian, Spanish, and Turkish.' },
       { question: 'Does WeSoft support Right-to-Left (RTL) languages like Arabic and Farsi?', answer: 'Yes! WeSoft features native RTL layout rendering for both Arabic and Farsi across administrative dashboards, POS counters, mobile apps, and customer-facing storefronts.' },
       { question: 'Does WeSoft automatically detect the user’s browser language?', answer: 'Yes. Web portals automatically detect the browser’s primary language and select the matching language pack—or fall back to English if that browser language is not supported—while still allowing manual switching.' },
       { question: 'Can the kitchen print KOTs in a different language than the customer menu?', answer: 'Yes. WeSoft allows bilingual catalog mapping. For example, guests can order in Arabic or English while your thermal printer or KDS displays items in another preferred tongue for kitchen staff.' },

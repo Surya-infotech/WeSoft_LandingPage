@@ -166,5 +166,26 @@
     ],
     "metaTitle": "WeSoft - Программа для Ресторана и Кассовая POS Система",
     "metaDescription": "Автоматизация ресторанов и кафе с WeSoft. Облачная касса POS, кухонные экраны KDS, складской учет, калькуляционные карты и бронирование столов."
+  },
+  "Azerbaijani": {
+    "langCode": "az",
+    "primaryKeywords": [
+      "restoran idarəetmə sistemi",
+      "kafe və restoran üçün POS sistemi",
+      "ən yaxşı restoran proqramı 2026",
+      "mətbəx ekranı KDS",
+      "rəqəmsal mətbəx sifarişi KOT",
+      "restoran anbar uçotu proqramı",
+      "resept və maya dəyəri hesablanması",
+      "QR menyu və masadan sifariş",
+      "restoran masa rezervasiya proqramı",
+      "çoxfiliallı restoran və françayzinq sistemi",
+      "işçi növbə cədvəli və bəxşiş bölüşdürülməsi",
+      "Toast POS alternativi",
+      "Square restoran alternativi",
+      "bulud əsaslı restoran POS kassa proqramı"
+    ],
+    "metaTitle": "WeSoft - Restoran İdarəetmə Proqramı və Bulud POS Kassa Sistemi",
+    "metaDescription": "Restoran və kafenizi WeSoft ilə idarə edin. Bulud POS kassa, KDS mətbəx ekranı, anbar uçotu, QR menyu, masa rezervasiyası və işçi heyətinin idarə edilməsi."
   }
 }

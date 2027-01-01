@@ -361,8 +361,8 @@ const FEATURES = [
     id: 'multiple-languages',
     priority: 25,
     icon: <LanguageIcon />,
-    title: '18 Languages (Arabic & Farsi RTL)',
-    description: 'Support for 18 global languages including full native Arabic and Farsi with complete Right-to-Left (RTL) support.',
+    title: '19 Languages (Arabic & Farsi RTL)',
+    description: 'Support for 19 global languages including full native Arabic and Farsi with complete Right-to-Left (RTL) support.',
   },
   {
     id: 'multiple-currency',

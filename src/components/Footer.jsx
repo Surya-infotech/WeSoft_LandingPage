@@ -117,7 +117,7 @@ const Footer = () => {
     { name: 'Staff & HRMS (Shifts & Payroll)', icon: <PeopleIcon />, href: '/features/hrms-management' },
     { name: 'Coupons, Loyalty & Gift Cards', icon: <AttachMoneyIcon />, href: '/features/gift-cards-cashback' },
     { name: 'Membership & VIP Perks', icon: <StarIcon />, href: '/features/membership-system' },
-    { name: '18 Languages (Arabic & Farsi RTL)', icon: <LanguageIcon />, href: '/features/multiple-languages' },
+    { name: '19 Languages (Arabic & Farsi RTL)', icon: <LanguageIcon />, href: '/features/multiple-languages' },
     { name: 'WhatsApp & Push Alerts', icon: <WhatsAppIcon />, href: '/features/whatsapp-notifications' }
   ];
 

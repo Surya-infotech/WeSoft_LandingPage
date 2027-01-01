@@ -260,8 +260,8 @@ const WhyWeSoft = () => {
     },
     {
       feature: 'Arabic & Multi-Language RTL',
-      hint: '18 global languages with native Arabic & Farsi Right-to-Left (RTL) alignment',
-      wesoft: '18 Languages (Arabic & Farsi RTL)',
+      hint: '19 global languages with native Arabic & Farsi Right-to-Left (RTL) alignment',
+      wesoft: '19 Languages (Arabic & Farsi RTL)',
       toast: 'No Arabic / RTL support',
       square: 'English & Spanish only',
       legacy: 'English single-language only'
